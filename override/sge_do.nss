@@ -1,5 +1,7 @@
 // The rules ask for something that only a script can do. They cast this like a power at a
 // place: the first number says what, the second how much, and the third for how many seconds.
+#include "sge_who"
+
 // The number of a companion in the list NAMES of src/kjk.h, or 0.
 int Known(string sTag)
 {
@@ -41,6 +43,18 @@ void Spell(object oWho, string sName, int nFrom, int nBase)
         ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectSkillIncrease(n, nBase + 1 + 70 * nOne + nTwo), oWho, 0.1);
     }
     ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDamage(1, DAMAGE_TYPE_UNIVERSAL), oWho);
+}
+
+// Says a number to the rules the way of an ability (sge_act): bits as immunities that do not exist.
+void Tell(int nRow, float fTime)
+{
+    int nBit;
+    ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectImmunity(45), OBJECT_SELF, fTime);
+    for (nBit = 0; nBit < 9; nBit++)
+    {
+        if (nRow % 2 == 1) ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectImmunity(36 + nBit), OBJECT_SELF, fTime);
+        nRow = nRow / 2;
+    }
 }
 
 void main()
@@ -93,14 +107,14 @@ void main()
     if (nWhat == 10)
     {
         // Who is this? The answer goes the way of an ability (sge_act), as a number that no ability has.
-        int nRow = 1 + Known(GetTag(OBJECT_SELF));
-        int nBit;
-        ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectImmunity(45), OBJECT_SELF, 0.5);
-        for (nBit = 0; nBit < 9; nBit++)
-        {
-            if (nRow % 2 == 1) ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectImmunity(36 + nBit), OBJECT_SELF, 0.5);
-            nRow = nRow / 2;
-        }
+        Tell(1 + Known(GetTag(OBJECT_SELF)), 0.5);
+    }
+    if (nWhat == 13) Tell(Who(OBJECT_SELF), 1.2);  // somebody whom the rules see for the first time
+    if (nWhat == 14)
+    {
+        // The classes of somebody give more vitality. The power that nobody sees says that it has it.
+        GrantSpell(FloatToInt(fTime + 0.5), OBJECT_SELF);
+        SetMaxHitPoints(OBJECT_SELF, GetMaxHitPoints(OBJECT_SELF) + nMuch);
     }
     if (nWhat == 6) AdjustAlignment(OBJECT_SELF, ALIGNMENT_DARK_SIDE, nMuch);
     if (nWhat == 11)

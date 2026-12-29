@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+- Everybody in the game now gets classes of Saga Edition: enemies, bosses and those who fight at your side. The mod builds them when it sees them for the first time, so it also works for characters from other mods.
+- Enemies use abilities of their classes. Bosses have a second wind.
+- LAST FIGHT shows the classes of everybody and what they know.
+- The setting "Classes for enemies" from 0 (none) to 3 (hard) takes the place of "Enemies have talents".
+
 ## 1.1.0
 - New page LAST FIGHT on the character page: everybody who fought, each attack with its rolls and damage, and what the damage and the bonuses were made of.
 

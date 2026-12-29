@@ -75,6 +75,18 @@ typedef struct {
     u32 moved;       // when it last moved down the condition track
     u32 next_alone;  // when a companion may use the next ability
 } Talents;
+// A character that the player does not lead has its classes here, in place of `learns`: the rules give
+// it some when they see it for the first time (build in src/rules.c), and it keeps them.
+typedef struct {
+    u8 state, hint;         // BUILD_*, and what the script says about it plus 1
+    u8 kind[3], levels[3];  // KIND_*, or 255
+    u8 boss, heroic;        // the levels that count, without those of a minion
+    u16 pad;
+    u32 at;                 // until when the rules wait for the script
+} Build;
+_Static_assert(sizeof(Build) == QUEUE * 2, "Build");
+enum { BUILD_NONE, BUILD_ASKED, BUILD_READY };
+enum { SG_BUILT = SG_TALENT };  // only the party has something to choose
 enum { TL_OPEN = 1, TL_DARK = 2, TL_FELL = 4, TL_SPARED = 8, TL_FAITH = 16, TL_ZEAL = 32, TL_DROID = 64, TL_ASKED = 128 };
 enum { TM_SABER = 1, TM_SLOW = 2, TM_RUNS = 4, TM_EXTRA = 8, TM_PARTY = 16, TM_MELEE_HIT = 32, TM_FIGHTS = 64, TM_HEARD = 128 };
 enum { OW_FAVOR = 1, OW_REDIRECT = 2, OW_WARRIOR = 4 };
@@ -148,15 +160,17 @@ enum { MOST_ROLLS = 6, ROLL_MISS = 0, ROLL_HIT, ROLL_CRITICAL };
 typedef struct { u32 count; Roll roll[MOST_ROLLS]; } Rolls;
 // 8: somebody in the fight: the weapon, and what the bonuses to attack and damage are made of.
 typedef struct { u16 feat; i8 attack, damage; } Part;
-enum { MOST_PARTS = 22, FIGHTER_PARTY = 1 };
+enum { MOST_PARTS = 22, FIGHTER_PARTY = 1, FIGHTER_BOSS = 2, MOST_KNOWS = 9 };
 typedef struct {
     u32 id;
     u8 level, class, flags, count, weapon, dice, die, bonus_dice, bonus_die, threat, times, bab;
     i16 defense, effects;  // all changes to the attack that run on the character
     i8 strength, dexterity, plus_damage, plus_attack, attack, damage, pad[2];
+    u8 kind[3], levels[3];   // the classes, KIND_* or 255
+    u16 knows[MOST_KNOWS];   // talents, feats and powers of this mod plus 1
     Part part[MOST_PARTS];
 } Fighter;
-_Static_assert(sizeof(Fighter) == 28 + 4 * MOST_PARTS, "Fighter");
+_Static_assert(sizeof(Fighter) == 52 + 4 * MOST_PARTS, "Fighter");
 // 9: a name, two letters in each number (override/sge_do.nss).
 typedef struct { u32 id; u16 part, pad, two[8]; } Called;
 enum { WHY_LEVEL = 3000, WHY_TRACK, WHY_MARK, WHY_PARTY, WHY_RANK, WHY_SOAK, WHY_CROWD, WHY_END };

@@ -212,6 +212,19 @@ static void add_parts(const Fighter *f, int damage)
     }
     if (!n) add("none");
 }
+// "Soldier 7, Elite Trooper 4": KIND_NAMES has capitals only.
+static void add_classes(const Fighter *f)
+{
+    int n = 0;
+    for (int i = 0; i < 3; i++) {
+        if (f->kind[i] >= ALL_KINDS || !f->levels[i]) continue;
+        if (n++) add(", ");
+        const char *s = KIND_NAMES[f->kind[i]];
+        for (int k = 0; s[k] && line_end < 110; k++) line[line_end++] = (char)(k && s[k - 1] != ' ' && s[k] >= 'A' && s[k] <= 'Z' ? s[k] + 32 : s[k]);
+        add(" "), add_number(f->levels[i]);
+    }
+    if (n) add(f->flags & FIGHTER_BOSS ? " (boss). " : ". ");
+}
 // How good the attack of somebody is, as kjk counts it in Jedi Academy combat, without a few rare feats.
 static int attack_of(const Fighter *f) { return f->bab + (f->weapon == 5 ? f->dexterity : max(f->strength, f->weapon == 4 ? f->dexterity : -9)) + f->plus_attack + f->effects; }
 
@@ -359,7 +372,12 @@ static void draw_fight(void)
                 add("bonuses of this mod "), add_signed(f->damage), add(".");
             }
             if (f && i == 2 && f->times > 1) add("Critical hit on "), add_number(21 - max(f->threat, 1)), add(f->threat > 1 ? " to 20" : ""), add(", times "), add_number(f->times), add(".");
-            if (f && i == 3) add("Defense "), add_number(f->defense), add(", level "), add_number(f->level), add(".");
+            if (f && i == 3) add_classes(f), add("Defense "), add_number(f->defense), add(", level "), add_number(f->level), add(".");
+            if (f && i == 4 && f->knows[0]) {
+                add("Knows ");
+                for (int k = 0; k < MOST_KNOWS && f->knows[k] && line_end < 95; k++) { if (k) add(", "); add(why_name(f->knows[k] - 1)); }
+                add(".");
+            }
             if (!f && i == 0) add("Nothing is known about this one.");
             put_e(i);
         }

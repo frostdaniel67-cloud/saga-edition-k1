@@ -1,7 +1,7 @@
 [mod]
 id = "saga-edition"
 name = "Saga Edition Rules (KOTOR I)"
-version = "1.1.0"
+version = "1.2.0"
 game = "k1"
 engine_api = "0.3"
 description = "Brings rules of Star Wars Saga Edition to KOTOR: the condition track, defenses that grow with the level, the second wind, talents and feats, the noble, and all classes of the book, with a choice at every level."
@@ -852,10 +852,10 @@ label = "Companions use their abilities"
 description = "Companions use the abilities on their own in a fight, those that help the party and those that attack."
 sim_relevant = true
 
-[settings.enemy_talents]
-kind = "bool"
-default = true
-label = "Enemies have talents"
-description = "About half of the strong enemies have a talent of their class too, and can push you down the condition track faster."
+[settings.enemy_classes]
+kind = "int"
+default = 2
+label = "Classes for enemies (0 to 3)"
+description = "0: enemies have no classes of Saga Edition. 1: they have classes, talents and feats. 2: they also use abilities, and bosses have a second wind. 3: hard, with more vitality, talents and abilities."
 sim_relevant = true
 

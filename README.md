@@ -88,7 +88,7 @@ An ability that is an attack is a move of its own. You press it once, and your c
 - **Over the heads of others** are the icons of what runs on them. An enemy who is marked or weakened also has red brackets.
 - **Every ability has a flash.** Talents that work on their own, such as Hunter's Mark, Deflect or Sneak Attack, show their name and icon over the one they worked on.
 
-Some talents push an enemy more than one step down the condition track at once. One attack can move somebody three steps at most. About half of the strong enemies have a talent of their class, too.
+Some talents push an enemy more than one step down the condition track at once. One attack can move somebody three steps at most. Enemies have such talents, too.
 
 ### The last fight
 
@@ -102,6 +102,22 @@ Click on LAST FIGHT on the character page. On the left is everybody who fought: 
 Which rolls you see depends on how you fight. Attacks of this mod, such as Double Attack, always roll, and you see the roll. An ordinary swing or shot in Jedi Academy combat has no attack roll: when the blade touches, it hits, and Attack against Defense decides how much of the damage gets through. The page shows that share, but not swings that were parried or went past. In Classic combat the game rolls, and kjk does not tell a mod the number. The page shows what was needed, and the roll itself is in the game under Messages, Combat.
 
 The page keeps the last 500 attacks and 32 characters of one fight, until the next fight begins or you close the game or load a save.
+
+### Enemies and other characters
+
+Everybody whom you do not lead gets classes, talents, feats and sometimes Force powers of this mod, too. That happens when somebody is close enough for the first time. Nothing in the files of a character has to change, so it works for characters of other mods without a patch.
+
+- **Class.** The mod looks at the class, the level, the weapon and the alignment that the game gives, and at words in the tag and the name. A dark Jedi becomes a Jedi and a Sith Apprentice, and from level 13 on perhaps a Sith Lord. A Sith assassin becomes an Assassin, a bounty hunter a Bounty Hunter and a captain an Officer.
+- **Prestige classes** begin at level 8, as they do for you.
+- **Minions** are people without a name. Only a third of their levels count, unless they are something special.
+- **Animals, turrets and mines** have no class.
+- **Vitality.** A character with a prestige class has a little more of it.
+- **Abilities.** Enemies use them every 9 seconds or more, and less often when there are many of them. They cannot stop you for more than 2 seconds.
+- **Bosses** have one more talent and ability, more vitality and a second wind.
+
+Two characters with the same class are not the same. To see the classes of somebody, open LAST FIGHT, click on the name and then on BONUSES.
+
+The setting **Classes for enemies** has four steps: 0 for none, 1 for classes and talents without abilities, 2 for everything, and 3 for a hard game. A character keeps what it got, so a change counts for those whom you meet after it.
 
 ## What is different from the book
 
