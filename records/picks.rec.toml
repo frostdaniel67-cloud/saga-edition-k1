@@ -1,0 +1,542 @@
+# The level-up screen gives no feats and no Force powers. The menus of this mod do (src/rules.c),
+# because kjk does not know which feat a level gives as a bonus of the class.
+
+[[records]]
+record = "k1:2da/featgain/1"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/1"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/2"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/2"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/3"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/3"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/4"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/4"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/5"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/5"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/6"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/6"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/7"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/7"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/8"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/8"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/9"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/9"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/10"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/10"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/11"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/11"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/12"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/12"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/13"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/13"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/14"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/14"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/15"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/15"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/16"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/16"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/17"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/17"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/18"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/18"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/19"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/19"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0
+
+[[records]]
+record = "k1:2da/featgain/20"
+[records.fields]
+scd_reg = 0
+scd_bon = 0
+sol_reg = 0
+sol_bon = 0
+sct_reg = 0
+sct_bon = 0
+jcn_reg = 0
+jcn_bon = 0
+jgd_reg = 0
+jgd_bon = 0
+jsn_reg = 0
+jsn_bon = 0
+drx_reg = 0
+drx_bon = 0
+drc_reg = 0
+drc_bon = 0
+
+[[records]]
+record = "k1:2da/classpowergain/20"
+[records.fields]
+jcn = 0
+jgd = 0
+jsn = 0

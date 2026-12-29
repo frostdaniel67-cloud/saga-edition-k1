@@ -1,0 +1,9080 @@
+# The feats and talents of Saga Edition. A talent is a row like a feat, but no class can pick
+# it on the level-up screen. The talent menu gives it. src/rules.c does what they do, in the same order.
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_DEFENSES"
+[records.fields]
+label = "SGE_IMPROVED_DEFENSES"
+name = "@saga-edition.f_improved_defenses"
+description = "@saga-edition.d_improved_defenses"
+icon = "i_gstance"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_DEFENSES"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_THRESHOLD"
+[records.fields]
+label = "SGE_IMPROVED_THRESHOLD"
+name = "@saga-edition.f_improved_threshold"
+description = "@saga-edition.d_improved_threshold"
+icon = "i_toughn02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_THRESHOLD"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXTRA_SECOND_WIND"
+[records.fields]
+label = "SGE_EXTRA_SECOND_WIND"
+name = "@saga-edition.f_extra_second_wind"
+description = "@saga-edition.d_extra_second_wind"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXTRA_SECOND_WIND"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_VITALITY_SURGE"
+[records.fields]
+label = "SGE_VITALITY_SURGE"
+name = "@saga-edition.f_vitality_surge"
+description = "@saga-edition.d_vitality_surge"
+icon = "i_fortitude"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_VITALITY_SURGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RECOVERING_SURGE"
+[records.fields]
+label = "SGE_RECOVERING_SURGE"
+name = "@saga-edition.f_recovering_surge"
+description = "@saga-edition.d_recovering_surge"
+icon = "i_gstance01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RECOVERING_SURGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHAKE_IT_OFF"
+[records.fields]
+label = "SGE_SHAKE_IT_OFF"
+name = "@saga-edition.f_shake_it_off"
+description = "@saga-edition.d_shake_it_off"
+icon = "i_toughn01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHAKE_IT_OFF"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MILITARY_TRAINING"
+[records.fields]
+label = "SGE_MILITARY_TRAINING"
+name = "@saga-edition.f_military_training"
+description = "@saga-edition.d_military_training"
+icon = "i_toughn03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MILITARY_TRAINING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_POINT_BLANK_SHOT"
+[records.fields]
+label = "SGE_POINT_BLANK_SHOT"
+name = "@saga-edition.f_point_blank_shot"
+description = "@saga-edition.d_point_blank_shot"
+icon = "if_target01"
+successor = { ref_row = "feat:SGE_TRIGGER_WORK" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_POINT_BLANK_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DODGE"
+[records.fields]
+label = "SGE_DODGE"
+name = "@saga-edition.f_dodge"
+description = "@saga-edition.d_dodge"
+icon = "i_dodge01"
+mindex = 13
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DODGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MARTIAL_ARTS_1"
+[records.fields]
+label = "SGE_MARTIAL_ARTS_1"
+name = "@saga-edition.f_martial_arts_1"
+description = "@saga-edition.d_martial_arts_1"
+icon = "if_unarmspec01"
+successor = { ref_row = "feat:SGE_MARTIAL_ARTS_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MARTIAL_ARTS_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MARTIAL_ARTS_2"
+[records.fields]
+label = "SGE_MARTIAL_ARTS_2"
+name = "@saga-edition.f_martial_arts_2"
+description = "@saga-edition.d_martial_arts_2"
+icon = "if_unarmspec02"
+minattackbonus = 3
+prereqfeat1 = { ref_row = "feat:SGE_MARTIAL_ARTS_1" }
+successor = { ref_row = "feat:SGE_MARTIAL_ARTS_3" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MARTIAL_ARTS_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_MARTIAL_ARTS_3"
+[records.fields]
+label = "SGE_MARTIAL_ARTS_3"
+name = "@saga-edition.f_martial_arts_3"
+description = "@saga-edition.d_martial_arts_3"
+icon = "if_unarmspec03"
+minattackbonus = 6
+prereqfeat1 = { ref_row = "feat:SGE_MARTIAL_ARTS_1" }
+prereqfeat2 = { ref_row = "feat:SGE_MARTIAL_ARTS_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MARTIAL_ARTS_3"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 3
+
+[[records]]
+record = "k1:2da/feat/SGE_LIGHTSABER_DEFENSE_1"
+[records.fields]
+label = "SGE_LIGHTSABER_DEFENSE_1"
+name = "@saga-edition.f_lightsaber_defense_1"
+description = "@saga-edition.d_lightsaber_defense_1"
+icon = "i_jedidef01"
+successor = { ref_row = "feat:SGE_MAKASHI" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LIGHTSABER_DEFENSE_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LIGHTSABER_DEFENSE_2"
+[records.fields]
+label = "SGE_LIGHTSABER_DEFENSE_2"
+name = "@saga-edition.f_lightsaber_defense_2"
+description = "@saga-edition.d_lightsaber_defense_2"
+icon = "i_jedidef01"
+mincharlevel = 5
+prereqfeat1 = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_1" }
+successor = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_3" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LIGHTSABER_DEFENSE_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_LIGHTSABER_DEFENSE_3"
+[records.fields]
+label = "SGE_LIGHTSABER_DEFENSE_3"
+name = "@saga-edition.f_lightsaber_defense_3"
+description = "@saga-edition.d_lightsaber_defense_3"
+icon = "i_jedidef01"
+mincharlevel = 9
+prereqfeat1 = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_1" }
+prereqfeat2 = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LIGHTSABER_DEFENSE_3"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 3
+
+[[records]]
+record = "k1:2da/feat/SGE_SEVERING_STRIKE"
+[records.fields]
+label = "SGE_SEVERING_STRIKE"
+name = "@saga-edition.f_severing_strike"
+description = "@saga-edition.d_severing_strike"
+icon = "i_weapfoc03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SEVERING_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXPOSING_STRIKE"
+[records.fields]
+label = "SGE_EXPOSING_STRIKE"
+name = "@saga-edition.f_exposing_strike"
+description = "@saga-edition.d_exposing_strike"
+icon = "i_duel01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXPOSING_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RESILIENCE"
+[records.fields]
+label = "SGE_RESILIENCE"
+name = "@saga-edition.f_resilience"
+description = "@saga-edition.d_resilience"
+icon = "i_gstance02"
+mincharlevel = 3
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RESILIENCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ADEPT_NEGOTIATOR"
+[records.fields]
+label = "SGE_ADEPT_NEGOTIATOR"
+name = "@saga-edition.f_adept_negotiator"
+description = "@saga-edition.d_adept_negotiator"
+icon = "i_empathy03"
+successor = { ref_row = "feat:SGE_FORCE_PERSUASION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ADEPT_NEGOTIATOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MASTER_NEGOTIATOR"
+[records.fields]
+label = "SGE_MASTER_NEGOTIATOR"
+name = "@saga-edition.f_master_negotiator"
+description = "@saga-edition.d_master_negotiator"
+icon = "i_battlemed"
+mincharlevel = 5
+prereqfeat1 = { ref_row = "feat:SGE_ADEPT_NEGOTIATOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MASTER_NEGOTIATOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_SIDE_SCOURGE"
+[records.fields]
+label = "SGE_DARK_SIDE_SCOURGE"
+name = "@saga-edition.f_dark_side_scourge"
+description = "@saga-edition.d_dark_side_scourge"
+icon = "ip_lsthrow"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_SIDE_SCOURGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RESIST_DARK_SIDE"
+[records.fields]
+label = "SGE_RESIST_DARK_SIDE"
+name = "@saga-edition.f_resist_dark_side"
+description = "@saga-edition.d_resist_dark_side"
+icon = "i_immun01"
+mincharlevel = 3
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RESIST_DARK_SIDE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ARMORED_DEFENSE"
+[records.fields]
+label = "SGE_ARMORED_DEFENSE"
+name = "@saga-edition.f_armored_defense"
+description = "@saga-edition.d_armored_defense"
+icon = "i_armprof01"
+successor = { ref_row = "feat:SGE_JUGGERNAUT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ARMORED_DEFENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_ARMORED_DEFENSE"
+[records.fields]
+label = "SGE_IMPROVED_ARMORED_DEFENSE"
+name = "@saga-edition.f_improved_armored_defense"
+description = "@saga-edition.d_improved_armored_defense"
+icon = "i_armprof02"
+mincharlevel = 5
+prereqfeat1 = { ref_row = "feat:SGE_ARMORED_DEFENSE" }
+successor = { ref_row = "feat:SGE_SECOND_SKIN" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_ARMORED_DEFENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_SECOND_SKIN"
+[records.fields]
+label = "SGE_SECOND_SKIN"
+name = "@saga-edition.f_second_skin"
+description = "@saga-edition.d_second_skin"
+icon = "i_armprof03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_ARMORED_DEFENSE" }
+prereqfeat2 = { ref_row = "feat:SGE_IMPROVED_ARMORED_DEFENSE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SECOND_SKIN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 3
+
+[[records]]
+record = "k1:2da/feat/SGE_DEVASTATING_ATTACK"
+[records.fields]
+label = "SGE_DEVASTATING_ATTACK"
+name = "@saga-edition.f_devastating_attack"
+description = "@saga-edition.d_devastating_attack"
+icon = "i_pattack02"
+successor = { ref_row = "feat:SGE_GREATER_DEVASTATING" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEVASTATING_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MELEE_SMASH"
+[records.fields]
+label = "SGE_MELEE_SMASH"
+name = "@saga-edition.f_melee_smash"
+description = "@saga-edition.d_melee_smash"
+icon = "i_weapspec04"
+successor = { ref_row = "feat:SGE_STUNNING_STRIKE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MELEE_SMASH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_STUNNING_STRIKE"
+[records.fields]
+label = "SGE_STUNNING_STRIKE"
+name = "@saga-edition.f_stunning_strike"
+description = "@saga-edition.d_stunning_strike"
+icon = "i_weapspec05"
+mincharlevel = 3
+prereqfeat1 = { ref_row = "feat:SGE_MELEE_SMASH" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_STUNNING_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_TOUGH_AS_NAILS"
+[records.fields]
+label = "SGE_TOUGH_AS_NAILS"
+name = "@saga-edition.f_tough_as_nails"
+description = "@saga-edition.d_tough_as_nails"
+icon = "i_toughn02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TOUGH_AS_NAILS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TRIGGER_WORK"
+[records.fields]
+label = "SGE_TRIGGER_WORK"
+name = "@saga-edition.f_trigger_work"
+description = "@saga-edition.d_trigger_work"
+icon = "i_rshot02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_POINT_BLANK_SHOT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TRIGGER_WORK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_DEBILITATING_SHOT"
+[records.fields]
+label = "SGE_DEBILITATING_SHOT"
+name = "@saga-edition.f_debilitating_shot"
+description = "@saga-edition.d_debilitating_shot"
+icon = "i_sshot02"
+mincharlevel = 7
+minattackbonus = 5
+successor = { ref_row = "feat:SGE_LINGERING_DEBILITATION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEBILITATING_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LINGERING_DEBILITATION"
+[records.fields]
+label = "SGE_LINGERING_DEBILITATION"
+name = "@saga-edition.f_lingering_debilitation"
+description = "@saga-edition.d_lingering_debilitation"
+icon = "i_sshot03"
+mincharlevel = 9
+prereqfeat1 = { ref_row = "feat:SGE_DEBILITATING_SHOT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LINGERING_DEBILITATION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_KNOCKDOWN_SHOT"
+[records.fields]
+label = "SGE_KNOCKDOWN_SHOT"
+name = "@saga-edition.f_knockdown_shot"
+description = "@saga-edition.d_knockdown_shot"
+icon = "i_pshot02"
+mincharlevel = 7
+minattackbonus = 5
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_KNOCKDOWN_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LONG_STRIDE"
+[records.fields]
+label = "SGE_LONG_STRIDE"
+name = "@saga-edition.f_long_stride"
+description = "@saga-edition.d_long_stride"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LONG_STRIDE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SUREFOOTED"
+[records.fields]
+label = "SGE_SUREFOOTED"
+name = "@saga-edition.f_surefooted"
+description = "@saga-edition.d_surefooted"
+icon = "if_stlhrun"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SUREFOOTED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DASTARDLY_STRIKE"
+[records.fields]
+label = "SGE_DASTARDLY_STRIKE"
+name = "@saga-edition.f_dastardly_strike"
+description = "@saga-edition.d_dastardly_strike"
+icon = "i_sneak01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DASTARDLY_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SKIRMISHER"
+[records.fields]
+label = "SGE_SKIRMISHER"
+name = "@saga-edition.f_skirmisher"
+description = "@saga-edition.d_skirmisher"
+icon = "i_dodge02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SKIRMISHER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BORN_LEADER"
+[records.fields]
+label = "SGE_BORN_LEADER"
+name = "@saga-edition.f_born_leader"
+description = "@saga-edition.d_born_leader"
+icon = "i_battlemed"
+successor = { ref_row = "feat:SGE_FEARLESS_LEADER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BORN_LEADER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BOLSTER_ALLY"
+[records.fields]
+label = "SGE_BOLSTER_ALLY"
+name = "@saga-edition.f_bolster_ally"
+description = "@saga-edition.d_bolster_ally"
+icon = "i_empathy01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BOLSTER_ALLY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_CONFIDENCE"
+[records.fields]
+label = "SGE_INSPIRE_CONFIDENCE"
+name = "@saga-edition.f_inspire_confidence"
+description = "@saga-edition.d_inspire_confidence"
+icon = "i_battlemed"
+successor = { ref_row = "feat:SGE_IGNITE_FERVOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_CONFIDENCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IGNITE_FERVOR"
+[records.fields]
+label = "SGE_IGNITE_FERVOR"
+name = "@saga-edition.f_ignite_fervor"
+description = "@saga-edition.d_ignite_fervor"
+icon = "i_battlemed"
+mincharlevel = 4
+prereqfeat1 = { ref_row = "feat:SGE_INSPIRE_CONFIDENCE" }
+successor = { ref_row = "feat:SGE_INSPIRE_ZEAL" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IGNITE_FERVOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 2
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_ZEAL"
+[records.fields]
+label = "SGE_INSPIRE_ZEAL"
+name = "@saga-edition.f_inspire_zeal"
+description = "@saga-edition.d_inspire_zeal"
+icon = "i_battlemed"
+mincharlevel = 8
+prereqfeat1 = { ref_row = "feat:SGE_INSPIRE_CONFIDENCE" }
+prereqfeat2 = { ref_row = "feat:SGE_IGNITE_FERVOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_ZEAL"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 3
+
+# Which classes a character has, because scripts and rules only see the first few.
+[[records]]
+record = "k1:2da/feat/SGE_WAS_SOLDIER"
+[records.fields]
+label = "SGE_WAS_SOLDIER"
+name = "@saga-edition.f_was_soldier"
+description = "@saga-edition.d_was_soldier"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WAS_SOLDIER"
+toolscategories = 1
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+# Which classes a character has, because scripts and rules only see the first few.
+[[records]]
+record = "k1:2da/feat/SGE_WAS_SCOUT"
+[records.fields]
+label = "SGE_WAS_SCOUT"
+name = "@saga-edition.f_was_scout"
+description = "@saga-edition.d_was_scout"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WAS_SCOUT"
+toolscategories = 1
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+# Which classes a character has, because scripts and rules only see the first few.
+[[records]]
+record = "k1:2da/feat/SGE_WAS_SCOUNDREL"
+[records.fields]
+label = "SGE_WAS_SCOUNDREL"
+name = "@saga-edition.f_was_scoundrel"
+description = "@saga-edition.d_was_scoundrel"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WAS_SCOUNDREL"
+toolscategories = 1
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+# Which classes a character has, because scripts and rules only see the first few.
+[[records]]
+record = "k1:2da/feat/SGE_WAS_NOBLE"
+[records.fields]
+label = "SGE_WAS_NOBLE"
+name = "@saga-edition.f_was_noble"
+description = "@saga-edition.d_was_noble"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WAS_NOBLE"
+toolscategories = 1
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+# Which classes a character has, because scripts and rules only see the first few.
+[[records]]
+record = "k1:2da/feat/SGE_WAS_TECH"
+[records.fields]
+label = "SGE_WAS_TECH"
+name = "@saga-edition.f_was_tech"
+description = "@saga-edition.d_was_tech"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WAS_TECH"
+toolscategories = 1
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_PERSUASION"
+[records.fields]
+label = "SGE_FORCE_PERSUASION"
+name = "@saga-edition.f_force_persuasion"
+description = "@saga-edition.d_force_persuasion"
+icon = "i_focsense"
+prereqfeat1 = { ref_row = "feat:SGE_ADEPT_NEGOTIATOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_PERSUASION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SKILLED_ADVISOR"
+[records.fields]
+label = "SGE_SKILLED_ADVISOR"
+name = "@saga-edition.f_skilled_advisor"
+description = "@saga-edition.d_skilled_advisor"
+icon = "i_foccomp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SKILLED_ADVISOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ACROBATIC_RECOVERY"
+[records.fields]
+label = "SGE_ACROBATIC_RECOVERY"
+name = "@saga-edition.f_acrobatic_recovery"
+description = "@saga-edition.d_acrobatic_recovery"
+icon = "i_jump01"
+successor = { ref_row = "feat:SGE_SOKAN" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ACROBATIC_RECOVERY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BATTLE_MEDITATION"
+[records.fields]
+label = "SGE_BATTLE_MEDITATION"
+name = "@saga-edition.f_battle_meditation"
+description = "@saga-edition.d_battle_meditation"
+icon = "i_battlemed"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BATTLE_MEDITATION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ELUSIVE_TARGET"
+[records.fields]
+label = "SGE_ELUSIVE_TARGET"
+name = "@saga-edition.f_elusive_target"
+description = "@saga-edition.d_elusive_target"
+icon = "i_dodge02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ELUSIVE_TARGET"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_INTUITION"
+[records.fields]
+label = "SGE_FORCE_INTUITION"
+name = "@saga-edition.f_force_intuition"
+description = "@saga-edition.d_force_intuition"
+icon = "i_focsense"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_INTUITION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CLEAR_MIND"
+[records.fields]
+label = "SGE_CLEAR_MIND"
+name = "@saga-edition.f_clear_mind"
+description = "@saga-edition.d_clear_mind"
+icon = "i_focstlth"
+successor = { ref_row = "feat:SGE_FORCE_HAZE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CLEAR_MIND"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_SIDE_SENSE"
+[records.fields]
+label = "SGE_DARK_SIDE_SENSE"
+name = "@saga-edition.f_dark_side_sense"
+description = "@saga-edition.d_dark_side_sense"
+icon = "i_focaware"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_SIDE_SENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_HAZE"
+[records.fields]
+label = "SGE_FORCE_HAZE"
+name = "@saga-edition.f_force_haze"
+description = "@saga-edition.d_force_haze"
+icon = "i_frccamo"
+prereqfeat1 = { ref_row = "feat:SGE_CLEAR_MIND" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_HAZE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BLOCK"
+[records.fields]
+label = "SGE_BLOCK"
+name = "@saga-edition.f_block"
+description = "@saga-edition.d_block"
+icon = "i_jedidef01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BLOCK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEFLECT"
+[records.fields]
+label = "SGE_DEFLECT"
+name = "@saga-edition.f_deflect"
+description = "@saga-edition.d_deflect"
+icon = "i_jedidef01"
+successor = { ref_row = "feat:SGE_SORESU" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEFLECT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_REDIRECT_SHOT"
+[records.fields]
+label = "SGE_REDIRECT_SHOT"
+name = "@saga-edition.f_redirect_shot"
+description = "@saga-edition.d_redirect_shot"
+icon = "i_jedidef01"
+minattackbonus = 5
+prereqfeat1 = { ref_row = "feat:SGE_DEFLECT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_REDIRECT_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LIGHTSABER_THROW"
+[records.fields]
+label = "SGE_LIGHTSABER_THROW"
+name = "@saga-edition.f_lightsaber_throw"
+description = "@saga-edition.d_lightsaber_throw"
+icon = "i_weapspec03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LIGHTSABER_THROW"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LIGHTSABER_SPECIALIZATION"
+[records.fields]
+label = "SGE_LIGHTSABER_SPECIALIZATION"
+name = "@saga-edition.f_lightsaber_specialization"
+description = "@saga-edition.d_lightsaber_specialization"
+icon = "i_weapspec05"
+mincharlevel = 3
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LIGHTSABER_SPECIALIZATION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_FORTIFICATION"
+[records.fields]
+label = "SGE_FORCE_FORTIFICATION"
+name = "@saga-edition.f_force_fortification"
+description = "@saga-edition.d_force_fortification"
+icon = "i_gstance03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_FORTIFICATION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_FOCUS_SABER"
+[records.fields]
+label = "SGE_GREATER_FOCUS_SABER"
+name = "@saga-edition.f_greater_focus_saber"
+description = "@saga-edition.d_greater_focus_saber"
+icon = "i_weapfoc05"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_GREATER_SPEC_SABER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_FOCUS_SABER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_SPEC_SABER"
+[records.fields]
+label = "SGE_GREATER_SPEC_SABER"
+name = "@saga-edition.f_greater_spec_saber"
+description = "@saga-edition.d_greater_spec_saber"
+icon = "i_weapspec05"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_GREATER_FOCUS_SABER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_SPEC_SABER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MULTIATTACK_SABER"
+[records.fields]
+label = "SGE_MULTIATTACK_SABER"
+name = "@saga-edition.f_multiattack_saber"
+description = "@saga-edition.d_multiattack_saber"
+icon = "i_2weap03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MULTIATTACK_SABER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ATARU"
+[records.fields]
+label = "SGE_ATARU"
+name = "@saga-edition.f_ataru"
+description = "@saga-edition.d_ataru"
+icon = "i_jump03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ATARU"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DJEM_SO"
+[records.fields]
+label = "SGE_DJEM_SO"
+name = "@saga-edition.f_djem_so"
+description = "@saga-edition.d_djem_so"
+icon = "i_weapfoc03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DJEM_SO"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_JARKAI"
+[records.fields]
+label = "SGE_JARKAI"
+name = "@saga-edition.f_jarkai"
+description = "@saga-edition.d_jarkai"
+icon = "i_2weap02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_1" }
+prereqfeat2 = { ref_row = "feat:SGE_NIMAN" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_JARKAI"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_JUYO"
+[records.fields]
+label = "SGE_JUYO"
+name = "@saga-edition.f_juyo"
+description = "@saga-edition.d_juyo"
+icon = "i_wookieend"
+mincharlevel = 7
+minattackbonus = 10
+successor = { ref_row = "feat:SGE_VAAPAD" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_JUYO"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MAKASHI"
+[records.fields]
+label = "SGE_MAKASHI"
+name = "@saga-edition.f_makashi"
+description = "@saga-edition.d_makashi"
+icon = "i_duel03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_LIGHTSABER_DEFENSE_1" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MAKASHI"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_NIMAN"
+[records.fields]
+label = "SGE_NIMAN"
+name = "@saga-edition.f_niman"
+description = "@saga-edition.d_niman"
+icon = "i_duel02"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_JARKAI" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_NIMAN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHIEN"
+[records.fields]
+label = "SGE_SHIEN"
+name = "@saga-edition.f_shien"
+description = "@saga-edition.d_shien"
+icon = "i_jedidef01"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DEFLECT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHIEN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHII_CHO"
+[records.fields]
+label = "SGE_SHII_CHO"
+name = "@saga-edition.f_shii_cho"
+description = "@saga-edition.d_shii_cho"
+icon = "i_jedidef02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_BLOCK" }
+prereqfeat2 = { ref_row = "feat:SGE_DEFLECT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHII_CHO"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SOKAN"
+[records.fields]
+label = "SGE_SOKAN"
+name = "@saga-edition.f_sokan"
+description = "@saga-edition.d_sokan"
+icon = "i_jump02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_ACROBATIC_RECOVERY" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SOKAN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SORESU"
+[records.fields]
+label = "SGE_SORESU"
+name = "@saga-edition.f_soresu"
+description = "@saga-edition.d_soresu"
+icon = "i_jedidef03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_BLOCK" }
+prereqfeat2 = { ref_row = "feat:SGE_DEFLECT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SORESU"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TRAKATA"
+[records.fields]
+label = "SGE_TRAKATA"
+name = "@saga-edition.f_trakata"
+description = "@saga-edition.d_trakata"
+icon = "if_finesse02"
+mincharlevel = 7
+minattackbonus = 12
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TRAKATA"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_VAAPAD"
+[records.fields]
+label = "SGE_VAAPAD"
+name = "@saga-edition.f_vaapad"
+description = "@saga-edition.d_vaapad"
+icon = "i_wookieend"
+mincharlevel = 7
+minattackbonus = 12
+prereqfeat1 = { ref_row = "feat:SGE_JUYO" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_VAAPAD"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TELEKINETIC_POWER"
+[records.fields]
+label = "SGE_TELEKINETIC_POWER"
+name = "@saga-edition.f_telekinetic_power"
+description = "@saga-edition.d_telekinetic_power"
+icon = "i_focalter"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TELEKINETIC_POWER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TELEKINETIC_SAVANT"
+[records.fields]
+label = "SGE_TELEKINETIC_SAVANT"
+name = "@saga-edition.f_telekinetic_savant"
+description = "@saga-edition.d_telekinetic_savant"
+icon = "i_focmaster"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TELEKINETIC_SAVANT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DISCIPLINED_STRIKE"
+[records.fields]
+label = "SGE_DISCIPLINED_STRIKE"
+name = "@saga-edition.f_disciplined_strike"
+description = "@saga-edition.d_disciplined_strike"
+icon = "i_foccontr"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DISCIPLINED_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DAMAGE_REDUCTION"
+[records.fields]
+label = "SGE_DAMAGE_REDUCTION"
+name = "@saga-edition.f_damage_reduction"
+description = "@saga-edition.d_damage_reduction"
+icon = "i_toughn03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DAMAGE_REDUCTION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EQUILIBRIUM"
+[records.fields]
+label = "SGE_EQUILIBRIUM"
+name = "@saga-edition.f_equilibrium"
+description = "@saga-edition.d_equilibrium"
+icon = "i_gstance02"
+successor = { ref_row = "feat:SGE_FORTIFIED_BODY" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EQUILIBRIUM"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_FOCUS"
+[records.fields]
+label = "SGE_FORCE_FOCUS"
+name = "@saga-edition.f_force_focus"
+description = "@saga-edition.d_force_focus"
+icon = "i_focboost"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_FOCUS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_RECOVERY"
+[records.fields]
+label = "SGE_FORCE_RECOVERY"
+name = "@saga-edition.f_force_recovery"
+description = "@saga-edition.d_force_recovery"
+icon = "if_regenfp"
+prereqfeat1 = { ref_row = "feat:SGE_EQUILIBRIUM" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_RECOVERY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_PERCEPTION"
+[records.fields]
+label = "SGE_FORCE_PERCEPTION"
+name = "@saga-edition.f_force_perception"
+description = "@saga-edition.d_force_perception"
+icon = "i_focaware"
+successor = { ref_row = "feat:SGE_GAUGE_POTENTIAL" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_PERCEPTION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORESIGHT"
+[records.fields]
+label = "SGE_FORESIGHT"
+name = "@saga-edition.f_foresight"
+description = "@saga-edition.d_foresight"
+icon = "i_focsense"
+prereqfeat1 = { ref_row = "feat:SGE_FORCE_PERCEPTION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORESIGHT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GAUGE_POTENTIAL"
+[records.fields]
+label = "SGE_GAUGE_POTENTIAL"
+name = "@saga-edition.f_gauge_potential"
+description = "@saga-edition.d_gauge_potential"
+icon = "i_jediac02"
+prereqfeat1 = { ref_row = "feat:SGE_FORCE_PERCEPTION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GAUGE_POTENTIAL"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_POWER_DARK_SIDE"
+[records.fields]
+label = "SGE_POWER_DARK_SIDE"
+name = "@saga-edition.f_power_dark_side"
+description = "@saga-edition.d_power_dark_side"
+icon = "ip_choke"
+successor = { ref_row = "feat:SGE_DARK_PRESENCE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_POWER_DARK_SIDE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SWIFT_POWER"
+[records.fields]
+label = "SGE_SWIFT_POWER"
+name = "@saga-edition.f_swift_power"
+description = "@saga-edition.d_swift_power"
+icon = "ip_lightning"
+prereqfeat1 = { ref_row = "feat:SGE_POWER_DARK_SIDE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SWIFT_POWER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_PRESENCE"
+[records.fields]
+label = "SGE_DARK_PRESENCE"
+name = "@saga-edition.f_dark_presence"
+description = "@saga-edition.d_dark_presence"
+icon = "ip_choke"
+prereqfeat1 = { ref_row = "feat:SGE_POWER_DARK_SIDE" }
+successor = { ref_row = "feat:SGE_REVENGE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_PRESENCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_REVENGE"
+[records.fields]
+label = "SGE_REVENGE"
+name = "@saga-edition.f_revenge"
+description = "@saga-edition.d_revenge"
+icon = "i_wookieend"
+prereqfeat1 = { ref_row = "feat:SGE_POWER_DARK_SIDE" }
+prereqfeat2 = { ref_row = "feat:SGE_DARK_PRESENCE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_REVENGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_POWER_ADEPT"
+[records.fields]
+label = "SGE_FORCE_POWER_ADEPT"
+name = "@saga-edition.f_force_power_adept"
+description = "@saga-edition.d_force_power_adept"
+icon = "i_focmaster"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_POWER_ADEPT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_TREATMENT"
+[records.fields]
+label = "SGE_FORCE_TREATMENT"
+name = "@saga-edition.f_force_treatment"
+description = "@saga-edition.d_force_treatment"
+icon = "i_focmed"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_TREATMENT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORTIFIED_BODY"
+[records.fields]
+label = "SGE_FORTIFIED_BODY"
+name = "@saga-edition.f_fortified_body"
+description = "@saga-edition.d_fortified_body"
+icon = "i_fortitude"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_EQUILIBRIUM" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORTIFIED_BODY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ATTUNE_WEAPON"
+[records.fields]
+label = "SGE_ATTUNE_WEAPON"
+name = "@saga-edition.f_attune_weapon"
+description = "@saga-edition.d_attune_weapon"
+icon = "i_weapprof01"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ATTUNE_WEAPON"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EMPOWER_WEAPON"
+[records.fields]
+label = "SGE_EMPOWER_WEAPON"
+name = "@saga-edition.f_empower_weapon"
+description = "@saga-edition.d_empower_weapon"
+icon = "i_weapprof02"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EMPOWER_WEAPON"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_TALISMAN"
+[records.fields]
+label = "SGE_FORCE_TALISMAN"
+name = "@saga-edition.f_force_talisman"
+description = "@saga-edition.d_force_talisman"
+icon = "i_armprof01"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_GREATER_TALISMAN" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_TALISMAN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_TALISMAN"
+[records.fields]
+label = "SGE_GREATER_TALISMAN"
+name = "@saga-edition.f_greater_talisman"
+description = "@saga-edition.d_greater_talisman"
+icon = "i_armprof02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_FORCE_TALISMAN" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_TALISMAN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CHANNEL_AGGRESSION"
+[records.fields]
+label = "SGE_CHANNEL_AGGRESSION"
+name = "@saga-edition.f_channel_aggression"
+description = "@saga-edition.d_channel_aggression"
+icon = "i_crtstrk02"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_CRIPPLING_STRIKE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CHANNEL_AGGRESSION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CHANNEL_ANGER"
+[records.fields]
+label = "SGE_CHANNEL_ANGER"
+name = "@saga-edition.f_channel_anger"
+description = "@saga-edition.d_channel_anger"
+icon = "i_wookieend"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_CHANNEL_AGGRESSION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CHANNEL_ANGER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CRIPPLING_STRIKE"
+[records.fields]
+label = "SGE_CRIPPLING_STRIKE"
+name = "@saga-edition.f_crippling_strike"
+description = "@saga-edition.d_crippling_strike"
+icon = "i_crtstrk03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_CHANNEL_AGGRESSION" }
+successor = { ref_row = "feat:SGE_EMBRACE_DARK_SIDE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CRIPPLING_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EMBRACE_DARK_SIDE"
+[records.fields]
+label = "SGE_EMBRACE_DARK_SIDE"
+name = "@saga-edition.f_embrace_dark_side"
+description = "@saga-edition.d_embrace_dark_side"
+icon = "ip_choke"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_CHANNEL_AGGRESSION" }
+prereqfeat2 = { ref_row = "feat:SGE_CRIPPLING_STRIKE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EMBRACE_DARK_SIDE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_HEALING"
+[records.fields]
+label = "SGE_DARK_HEALING"
+name = "@saga-edition.f_dark_healing"
+description = "@saga-edition.d_dark_healing"
+icon = "if_regenvp"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_IMPROVED_DARK_HEALING" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_HEALING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_DARK_HEALING"
+[records.fields]
+label = "SGE_IMPROVED_DARK_HEALING"
+name = "@saga-edition.f_improved_dark_healing"
+description = "@saga-edition.d_improved_dark_healing"
+icon = "if_regenvp"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DARK_HEALING" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_DARK_HEALING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_SCOURGE"
+[records.fields]
+label = "SGE_DARK_SCOURGE"
+name = "@saga-edition.f_dark_scourge"
+description = "@saga-edition.d_dark_scourge"
+icon = "ip_choke"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_SCOURGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_SIDE_ADEPT"
+[records.fields]
+label = "SGE_DARK_SIDE_ADEPT"
+name = "@saga-edition.f_dark_side_adept"
+description = "@saga-edition.d_dark_side_adept"
+icon = "i_focboost"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_DARK_SIDE_MASTER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_SIDE_ADEPT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DARK_SIDE_MASTER"
+[records.fields]
+label = "SGE_DARK_SIDE_MASTER"
+name = "@saga-edition.f_dark_side_master"
+description = "@saga-edition.d_dark_side_master"
+icon = "i_focmaster"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DARK_SIDE_ADEPT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DARK_SIDE_MASTER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_DECEPTION"
+[records.fields]
+label = "SGE_FORCE_DECEPTION"
+name = "@saga-edition.f_force_deception"
+description = "@saga-edition.d_force_deception"
+icon = "i_focpers"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_DECEPTION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WICKED_STRIKE"
+[records.fields]
+label = "SGE_WICKED_STRIKE"
+name = "@saga-edition.f_wicked_strike"
+description = "@saga-edition.d_wicked_strike"
+icon = "i_crtstrk03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WICKED_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ARMOR_MASTERY"
+[records.fields]
+label = "SGE_ARMOR_MASTERY"
+name = "@saga-edition.f_armor_mastery"
+description = "@saga-edition.d_armor_mastery"
+icon = "i_armprof03"
+prereqfeat1 = { ref_row = "feat:SGE_ARMORED_DEFENSE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ARMOR_MASTERY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_JUGGERNAUT"
+[records.fields]
+label = "SGE_JUGGERNAUT"
+name = "@saga-edition.f_juggernaut"
+description = "@saga-edition.d_juggernaut"
+icon = "i_armprof02"
+prereqfeat1 = { ref_row = "feat:SGE_ARMORED_DEFENSE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_JUGGERNAUT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXPERT_GRAPPLER"
+[records.fields]
+label = "SGE_EXPERT_GRAPPLER"
+name = "@saga-edition.f_expert_grappler"
+description = "@saga-edition.d_expert_grappler"
+icon = "if_ccombat01"
+successor = { ref_row = "feat:SGE_UNBALANCE_OPPONENT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXPERT_GRAPPLER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GUN_CLUB"
+[records.fields]
+label = "SGE_GUN_CLUB"
+name = "@saga-edition.f_gun_club"
+description = "@saga-edition.d_gun_club"
+icon = "if_ccombat02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GUN_CLUB"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNBALANCE_OPPONENT"
+[records.fields]
+label = "SGE_UNBALANCE_OPPONENT"
+name = "@saga-edition.f_unbalance_opponent"
+description = "@saga-edition.d_unbalance_opponent"
+icon = "i_pattack01"
+prereqfeat1 = { ref_row = "feat:SGE_EXPERT_GRAPPLER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNBALANCE_OPPONENT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BATTLE_ANALYSIS"
+[records.fields]
+label = "SGE_BATTLE_ANALYSIS"
+name = "@saga-edition.f_battle_analysis"
+description = "@saga-edition.d_battle_analysis"
+icon = "i_percept"
+successor = { ref_row = "feat:SGE_COVER_FIRE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BATTLE_ANALYSIS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_COVER_FIRE"
+[records.fields]
+label = "SGE_COVER_FIRE"
+name = "@saga-edition.f_cover_fire"
+description = "@saga-edition.d_cover_fire"
+icon = "i_rshot03"
+prereqfeat1 = { ref_row = "feat:SGE_BATTLE_ANALYSIS" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_COVER_FIRE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEMOLITIONIST"
+[records.fields]
+label = "SGE_DEMOLITIONIST"
+name = "@saga-edition.f_demolitionist"
+description = "@saga-edition.d_demolitionist"
+icon = "i_focdemo"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEMOLITIONIST"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DRAW_FIRE"
+[records.fields]
+label = "SGE_DRAW_FIRE"
+name = "@saga-edition.f_draw_fire"
+description = "@saga-edition.d_draw_fire"
+icon = "i_gstance"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DRAW_FIRE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HARMS_WAY"
+[records.fields]
+label = "SGE_HARMS_WAY"
+name = "@saga-edition.f_harms_way"
+description = "@saga-edition.d_harms_way"
+icon = "i_gstance"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HARMS_WAY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INDOMITABLE"
+[records.fields]
+label = "SGE_INDOMITABLE"
+name = "@saga-edition.f_indomitable"
+description = "@saga-edition.d_indomitable"
+icon = "i_ironwill"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INDOMITABLE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PENETRATING_ATTACK"
+[records.fields]
+label = "SGE_PENETRATING_ATTACK"
+name = "@saga-edition.f_penetrating_attack"
+description = "@saga-edition.d_penetrating_attack"
+icon = "i_pattack01"
+successor = { ref_row = "feat:SGE_GREATER_PENETRATING" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PENETRATING_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WEAPON_SPECIALIZATION"
+[records.fields]
+label = "SGE_WEAPON_SPECIALIZATION"
+name = "@saga-edition.f_weapon_specialization"
+description = "@saga-edition.d_weapon_specialization"
+icon = "i_weapspec02"
+successor = { ref_row = "feat:SGE_GREATER_SPEC" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WEAPON_SPECIALIZATION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CONTROLLED_BURST"
+[records.fields]
+label = "SGE_CONTROLLED_BURST"
+name = "@saga-edition.f_controlled_burst"
+description = "@saga-edition.d_controlled_burst"
+icon = "i_rshot03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CONTROLLED_BURST"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXOTIC_MASTERY"
+[records.fields]
+label = "SGE_EXOTIC_MASTERY"
+name = "@saga-edition.f_exotic_mastery"
+description = "@saga-edition.d_exotic_mastery"
+icon = "i_weapfoc06"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXOTIC_MASTERY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_DEVASTATING"
+[records.fields]
+label = "SGE_GREATER_DEVASTATING"
+name = "@saga-edition.f_greater_devastating"
+description = "@saga-edition.d_greater_devastating"
+icon = "i_pattack03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_GREATER_FOCUS" }
+prereqfeat2 = { ref_row = "feat:SGE_DEVASTATING_ATTACK" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_DEVASTATING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_PENETRATING"
+[records.fields]
+label = "SGE_GREATER_PENETRATING"
+name = "@saga-edition.f_greater_penetrating"
+description = "@saga-edition.d_greater_penetrating"
+icon = "i_pattack03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_GREATER_FOCUS" }
+prereqfeat2 = { ref_row = "feat:SGE_PENETRATING_ATTACK" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_PENETRATING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_FOCUS"
+[records.fields]
+label = "SGE_GREATER_FOCUS"
+name = "@saga-edition.f_greater_focus"
+description = "@saga-edition.d_greater_focus"
+icon = "i_weapfoc02"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_FOCUS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREATER_SPEC"
+[records.fields]
+label = "SGE_GREATER_SPEC"
+name = "@saga-edition.f_greater_spec"
+description = "@saga-edition.d_greater_spec"
+icon = "i_weapspec04"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_GREATER_FOCUS" }
+prereqfeat2 = { ref_row = "feat:SGE_WEAPON_SPECIALIZATION" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREATER_SPEC"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MULTIATTACK_RIFLES"
+[records.fields]
+label = "SGE_MULTIATTACK_RIFLES"
+name = "@saga-edition.f_multiattack_rifles"
+description = "@saga-edition.d_multiattack_rifles"
+icon = "i_rshot01"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MULTIATTACK_RIFLES"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ACUTE_SENSES"
+[records.fields]
+label = "SGE_ACUTE_SENSES"
+name = "@saga-edition.f_acute_senses"
+description = "@saga-edition.d_acute_senses"
+icon = "i_percept"
+successor = { ref_row = "feat:SGE_KEEN_SHOT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ACUTE_SENSES"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXPERT_TRACKER"
+[records.fields]
+label = "SGE_EXPERT_TRACKER"
+name = "@saga-edition.f_expert_tracker"
+description = "@saga-edition.d_expert_tracker"
+icon = "if_target03"
+prereqfeat1 = { ref_row = "feat:SGE_ACUTE_SENSES" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXPERT_TRACKER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_INITIATIVE"
+[records.fields]
+label = "SGE_IMPROVED_INITIATIVE"
+name = "@saga-edition.f_improved_initiative"
+description = "@saga-edition.d_improved_initiative"
+icon = "i_cautious01"
+prereqfeat1 = { ref_row = "feat:SGE_ACUTE_SENSES" }
+successor = { ref_row = "feat:SGE_UNCANNY_DODGE_1" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_INITIATIVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_KEEN_SHOT"
+[records.fields]
+label = "SGE_KEEN_SHOT"
+name = "@saga-edition.f_keen_shot"
+description = "@saga-edition.d_keen_shot"
+icon = "i_sshot01"
+prereqfeat1 = { ref_row = "feat:SGE_ACUTE_SENSES" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_KEEN_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNCANNY_DODGE_1"
+[records.fields]
+label = "SGE_UNCANNY_DODGE_1"
+name = "@saga-edition.f_uncanny_dodge_1"
+description = "@saga-edition.d_uncanny_dodge_1"
+icon = "i_dodge01"
+prereqfeat1 = { ref_row = "feat:SGE_ACUTE_SENSES" }
+prereqfeat2 = { ref_row = "feat:SGE_IMPROVED_INITIATIVE" }
+successor = { ref_row = "feat:SGE_UNCANNY_DODGE_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNCANNY_DODGE_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNCANNY_DODGE_2"
+[records.fields]
+label = "SGE_UNCANNY_DODGE_2"
+name = "@saga-edition.f_uncanny_dodge_2"
+description = "@saga-edition.d_uncanny_dodge_2"
+icon = "i_dodge02"
+prereqfeat1 = { ref_row = "feat:SGE_IMPROVED_INITIATIVE" }
+prereqfeat2 = { ref_row = "feat:SGE_UNCANNY_DODGE_1" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNCANNY_DODGE_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HIDDEN_MOVEMENT"
+[records.fields]
+label = "SGE_HIDDEN_MOVEMENT"
+name = "@saga-edition.f_hidden_movement"
+description = "@saga-edition.d_hidden_movement"
+icon = "if_stlhrun"
+prereqfeat1 = { ref_row = "feat:SGE_IMPROVED_STEALTH" }
+successor = { ref_row = "feat:SGE_TOTAL_CONCEALMENT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HIDDEN_MOVEMENT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_STEALTH"
+[records.fields]
+label = "SGE_IMPROVED_STEALTH"
+name = "@saga-edition.f_improved_stealth"
+description = "@saga-edition.d_improved_stealth"
+icon = "i_focstlth"
+successor = { ref_row = "feat:SGE_HIDDEN_MOVEMENT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_STEALTH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TOTAL_CONCEALMENT"
+[records.fields]
+label = "SGE_TOTAL_CONCEALMENT"
+name = "@saga-edition.f_total_concealment"
+description = "@saga-edition.d_total_concealment"
+icon = "i_mistealth1"
+prereqfeat1 = { ref_row = "feat:SGE_IMPROVED_STEALTH" }
+prereqfeat2 = { ref_row = "feat:SGE_HIDDEN_MOVEMENT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TOTAL_CONCEALMENT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BARTER"
+[records.fields]
+label = "SGE_BARTER"
+name = "@saga-edition.f_barter"
+description = "@saga-edition.d_barter"
+icon = "i_focpers"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BARTER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FRINGE_SAVANT"
+[records.fields]
+label = "SGE_FRINGE_SAVANT"
+name = "@saga-edition.f_fringe_savant"
+description = "@saga-edition.d_fringe_savant"
+icon = "i_fortitude"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FRINGE_SAVANT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_JURY_RIGGER"
+[records.fields]
+label = "SGE_JURY_RIGGER"
+name = "@saga-edition.f_jury_rigger"
+description = "@saga-edition.d_jury_rigger"
+icon = "i_focrepair"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_JURY_RIGGER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EVASION"
+[records.fields]
+label = "SGE_EVASION"
+name = "@saga-edition.f_evasion"
+description = "@saga-edition.d_evasion"
+icon = "if_evasion"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EVASION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EXTREME_EFFORT"
+[records.fields]
+label = "SGE_EXTREME_EFFORT"
+name = "@saga-edition.f_extreme_effort"
+description = "@saga-edition.d_extreme_effort"
+icon = "i_pattack02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EXTREME_EFFORT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SPRINT"
+[records.fields]
+label = "SGE_SPRINT"
+name = "@saga-edition.f_sprint"
+description = "@saga-edition.d_sprint"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SPRINT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FOOLS_LUCK"
+[records.fields]
+label = "SGE_FOOLS_LUCK"
+name = "@saga-edition.f_fools_luck"
+description = "@saga-edition.d_fools_luck"
+icon = "i_scdac01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FOOLS_LUCK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORTUNES_FAVOR"
+[records.fields]
+label = "SGE_FORTUNES_FAVOR"
+name = "@saga-edition.f_fortunes_favor"
+description = "@saga-edition.d_fortunes_favor"
+icon = "i_scdac02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORTUNES_FAVOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GAMBLER"
+[records.fields]
+label = "SGE_GAMBLER"
+name = "@saga-edition.f_gambler"
+description = "@saga-edition.d_gambler"
+icon = "i_scdac01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GAMBLER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_KNACK"
+[records.fields]
+label = "SGE_KNACK"
+name = "@saga-edition.f_knack"
+description = "@saga-edition.d_knack"
+icon = "i_scdac02"
+successor = { ref_row = "feat:SGE_LUCKY_SHOT" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_KNACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_LUCKY_SHOT"
+[records.fields]
+label = "SGE_LUCKY_SHOT"
+name = "@saga-edition.f_lucky_shot"
+description = "@saga-edition.d_lucky_shot"
+icon = "i_scdac03"
+prereqfeat1 = { ref_row = "feat:SGE_KNACK" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_LUCKY_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DISRUPTIVE"
+[records.fields]
+label = "SGE_DISRUPTIVE"
+name = "@saga-edition.f_disruptive"
+description = "@saga-edition.d_disruptive"
+icon = "i_scdac03"
+successor = { ref_row = "feat:SGE_WALK_THE_LINE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DISRUPTIVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WALK_THE_LINE"
+[records.fields]
+label = "SGE_WALK_THE_LINE"
+name = "@saga-edition.f_walk_the_line"
+description = "@saga-edition.d_walk_the_line"
+icon = "i_scdac03"
+prereqfeat1 = { ref_row = "feat:SGE_DISRUPTIVE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WALK_THE_LINE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SNEAK_ATTACK_1"
+[records.fields]
+label = "SGE_SNEAK_ATTACK_1"
+name = "@saga-edition.f_sneak_attack_1"
+description = "@saga-edition.d_sneak_attack_1"
+icon = "i_sneak02"
+successor = { ref_row = "feat:SGE_SNEAK_ATTACK_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SNEAK_ATTACK_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SNEAK_ATTACK_2"
+[records.fields]
+label = "SGE_SNEAK_ATTACK_2"
+name = "@saga-edition.f_sneak_attack_2"
+description = "@saga-edition.d_sneak_attack_2"
+icon = "i_sneak04"
+mincharlevel = 5
+prereqfeat1 = { ref_row = "feat:SGE_SNEAK_ATTACK_1" }
+successor = { ref_row = "feat:SGE_SNEAK_ATTACK_3" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SNEAK_ATTACK_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SNEAK_ATTACK_3"
+[records.fields]
+label = "SGE_SNEAK_ATTACK_3"
+name = "@saga-edition.f_sneak_attack_3"
+description = "@saga-edition.d_sneak_attack_3"
+icon = "i_sneak06"
+mincharlevel = 9
+prereqfeat1 = { ref_row = "feat:SGE_SNEAK_ATTACK_1" }
+prereqfeat2 = { ref_row = "feat:SGE_SNEAK_ATTACK_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SNEAK_ATTACK_3"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GIMMICK"
+[records.fields]
+label = "SGE_GIMMICK"
+name = "@saga-edition.f_gimmick"
+description = "@saga-edition.d_gimmick"
+icon = "i_foccomp"
+successor = { ref_row = "feat:SGE_MASTER_SLICER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GIMMICK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MASTER_SLICER"
+[records.fields]
+label = "SGE_MASTER_SLICER"
+name = "@saga-edition.f_master_slicer"
+description = "@saga-edition.d_master_slicer"
+icon = "i_foccomp"
+prereqfeat1 = { ref_row = "feat:SGE_GIMMICK" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MASTER_SLICER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TRACE"
+[records.fields]
+label = "SGE_TRACE"
+name = "@saga-edition.f_trace"
+description = "@saga-edition.d_trace"
+icon = "i_focsecur"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TRACE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HYPERDRIVEN"
+[records.fields]
+label = "SGE_HYPERDRIVEN"
+name = "@saga-edition.f_hyperdriven"
+description = "@saga-edition.d_hyperdriven"
+icon = "i_pattack01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HYPERDRIVEN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SPACEHOUND"
+[records.fields]
+label = "SGE_SPACEHOUND"
+name = "@saga-edition.f_spacehound"
+description = "@saga-edition.d_spacehound"
+icon = "i_ironwill"
+successor = { ref_row = "feat:SGE_STELLAR_WARRIOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SPACEHOUND"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_STARSHIP_RAIDER"
+[records.fields]
+label = "SGE_STARSHIP_RAIDER"
+name = "@saga-edition.f_starship_raider"
+description = "@saga-edition.d_starship_raider"
+icon = "i_pattack02"
+prereqfeat1 = { ref_row = "feat:SGE_SPACEHOUND" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_STARSHIP_RAIDER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_STELLAR_WARRIOR"
+[records.fields]
+label = "SGE_STELLAR_WARRIOR"
+name = "@saga-edition.f_stellar_warrior"
+description = "@saga-edition.d_stellar_warrior"
+icon = "i_pattack03"
+prereqfeat1 = { ref_row = "feat:SGE_SPACEHOUND" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_STELLAR_WARRIOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PRESENCE"
+[records.fields]
+label = "SGE_PRESENCE"
+name = "@saga-edition.f_presence"
+description = "@saga-edition.d_presence"
+icon = "i_empathy03"
+successor = { ref_row = "feat:SGE_WEAKEN_RESOLVE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PRESENCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEMAND_SURRENDER"
+[records.fields]
+label = "SGE_DEMAND_SURRENDER"
+name = "@saga-edition.f_demand_surrender"
+description = "@saga-edition.d_demand_surrender"
+icon = "i_ironwill"
+prereqfeat1 = { ref_row = "feat:SGE_PRESENCE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEMAND_SURRENDER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WEAKEN_RESOLVE"
+[records.fields]
+label = "SGE_WEAKEN_RESOLVE"
+name = "@saga-edition.f_weaken_resolve"
+description = "@saga-edition.d_weaken_resolve"
+icon = "i_pattack02"
+prereqfeat1 = { ref_row = "feat:SGE_PRESENCE" }
+successor = { ref_row = "feat:SGE_IMPROVED_WEAKEN_RESOLVE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WEAKEN_RESOLVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_WEAKEN_RESOLVE"
+[records.fields]
+label = "SGE_IMPROVED_WEAKEN_RESOLVE"
+name = "@saga-edition.f_improved_weaken_resolve"
+description = "@saga-edition.d_improved_weaken_resolve"
+icon = "i_pattack02"
+prereqfeat1 = { ref_row = "feat:SGE_PRESENCE" }
+prereqfeat2 = { ref_row = "feat:SGE_WEAKEN_RESOLVE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_WEAKEN_RESOLVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_HASTE"
+[records.fields]
+label = "SGE_INSPIRE_HASTE"
+name = "@saga-edition.f_inspire_haste"
+description = "@saga-edition.d_inspire_haste"
+icon = "i_battlemed"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_HASTE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_COORDINATE"
+[records.fields]
+label = "SGE_COORDINATE"
+name = "@saga-edition.f_coordinate"
+description = "@saga-edition.d_coordinate"
+icon = "i_battlemed"
+successor = { ref_row = "feat:SGE_TRUST" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_COORDINATE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DISTANT_COMMAND"
+[records.fields]
+label = "SGE_DISTANT_COMMAND"
+name = "@saga-edition.f_distant_command"
+description = "@saga-edition.d_distant_command"
+icon = "i_battlemed"
+prereqfeat1 = { ref_row = "feat:SGE_BORN_LEADER" }
+successor = { ref_row = "feat:SGE_RALLY" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DISTANT_COMMAND"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FEARLESS_LEADER"
+[records.fields]
+label = "SGE_FEARLESS_LEADER"
+name = "@saga-edition.f_fearless_leader"
+description = "@saga-edition.d_fearless_leader"
+icon = "i_ironwill"
+prereqfeat1 = { ref_row = "feat:SGE_BORN_LEADER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FEARLESS_LEADER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RALLY"
+[records.fields]
+label = "SGE_RALLY"
+name = "@saga-edition.f_rally"
+description = "@saga-edition.d_rally"
+icon = "i_battlemed"
+prereqfeat1 = { ref_row = "feat:SGE_BORN_LEADER" }
+prereqfeat2 = { ref_row = "feat:SGE_DISTANT_COMMAND" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RALLY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TRUST"
+[records.fields]
+label = "SGE_TRUST"
+name = "@saga-edition.f_trust"
+description = "@saga-edition.d_trust"
+icon = "ip_knightmind"
+prereqfeat1 = { ref_row = "feat:SGE_BORN_LEADER" }
+prereqfeat2 = { ref_row = "feat:SGE_COORDINATE" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TRUST"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CONNECTIONS"
+[records.fields]
+label = "SGE_CONNECTIONS"
+name = "@saga-edition.f_connections"
+description = "@saga-edition.d_connections"
+icon = "i_focpers"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CONNECTIONS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_EDUCATED"
+[records.fields]
+label = "SGE_EDUCATED"
+name = "@saga-edition.f_educated"
+description = "@saga-edition.d_educated"
+icon = "i_gearhead01"
+successor = { ref_row = "feat:SGE_SPONTANEOUS_SKILL" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_EDUCATED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ENGINEER"
+[records.fields]
+label = "SGE_ENGINEER"
+name = "@saga-edition.f_engineer"
+description = "@saga-edition.d_engineer"
+icon = "i_gearhead02"
+prereqfeat1 = { ref_row = "feat:SGE_EDUCATED" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ENGINEER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SPONTANEOUS_SKILL"
+[records.fields]
+label = "SGE_SPONTANEOUS_SKILL"
+name = "@saga-edition.f_spontaneous_skill"
+description = "@saga-edition.d_spontaneous_skill"
+icon = "i_gearhead03"
+prereqfeat1 = { ref_row = "feat:SGE_EDUCATED" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SPONTANEOUS_SKILL"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WEALTH"
+[records.fields]
+label = "SGE_WEALTH"
+name = "@saga-edition.f_wealth"
+description = "@saga-edition.d_wealth"
+icon = "i_armprof03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WEALTH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FAST_REPAIRS"
+[records.fields]
+label = "SGE_FAST_REPAIRS"
+name = "@saga-edition.f_fast_repairs"
+description = "@saga-edition.d_fast_repairs"
+icon = "i_focrepair"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FAST_REPAIRS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HOTWIRE"
+[records.fields]
+label = "SGE_HOTWIRE"
+name = "@saga-edition.f_hotwire"
+description = "@saga-edition.d_hotwire"
+icon = "i_focsecur"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HOTWIRE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_QUICK_FIX"
+[records.fields]
+label = "SGE_QUICK_FIX"
+name = "@saga-edition.f_quick_fix"
+description = "@saga-edition.d_quick_fix"
+icon = "i_gearhead01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_QUICK_FIX"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PERSONALIZED_MODIFICATIONS"
+[records.fields]
+label = "SGE_PERSONALIZED_MODIFICATIONS"
+name = "@saga-edition.f_personalized_modifications"
+description = "@saga-edition.d_personalized_modifications"
+icon = "i_weapprof03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PERSONALIZED_MODIFICATIONS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DECEPTIVE_SHOT"
+[records.fields]
+label = "SGE_DECEPTIVE_SHOT"
+name = "@saga-edition.f_deceptive_shot"
+description = "@saga-edition.d_deceptive_shot"
+icon = "i_sshot01"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DECEPTIVE_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_QUICK_DRAW"
+[records.fields]
+label = "SGE_IMPROVED_QUICK_DRAW"
+name = "@saga-edition.f_improved_quick_draw"
+description = "@saga-edition.d_improved_quick_draw"
+icon = "i_rshot01"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_QUICK_DRAW"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MULTIATTACK_PISTOLS"
+[records.fields]
+label = "SGE_MULTIATTACK_PISTOLS"
+name = "@saga-edition.f_multiattack_pistols"
+description = "@saga-edition.d_multiattack_pistols"
+icon = "i_2weap01"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MULTIATTACK_PISTOLS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RANGED_DISARM"
+[records.fields]
+label = "SGE_RANGED_DISARM"
+name = "@saga-edition.f_ranged_disarm"
+description = "@saga-edition.d_ranged_disarm"
+icon = "i_sshot02"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RANGED_DISARM"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HUNTERS_MARK"
+[records.fields]
+label = "SGE_HUNTERS_MARK"
+name = "@saga-edition.f_hunters_mark"
+description = "@saga-edition.d_hunters_mark"
+icon = "if_target06"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_HUNTERS_TARGET" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HUNTERS_MARK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_HUNTERS_TARGET"
+[records.fields]
+label = "SGE_HUNTERS_TARGET"
+name = "@saga-edition.f_hunters_target"
+description = "@saga-edition.d_hunters_target"
+icon = "if_target08"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_HUNTERS_MARK" }
+successor = { ref_row = "feat:SGE_RELENTLESS" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_HUNTERS_TARGET"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_NOTORIOUS"
+[records.fields]
+label = "SGE_NOTORIOUS"
+name = "@saga-edition.f_notorious"
+description = "@saga-edition.d_notorious"
+icon = "i_focpers"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_RUTHLESS_NEGOTIATOR" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_NOTORIOUS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_NOWHERE_TO_HIDE"
+[records.fields]
+label = "SGE_NOWHERE_TO_HIDE"
+name = "@saga-edition.f_nowhere_to_hide"
+description = "@saga-edition.d_nowhere_to_hide"
+icon = "i_focaware"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_NOWHERE_TO_HIDE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RELENTLESS"
+[records.fields]
+label = "SGE_RELENTLESS"
+name = "@saga-edition.f_relentless"
+description = "@saga-edition.d_relentless"
+icon = "i_toughn03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_HUNTERS_MARK" }
+prereqfeat2 = { ref_row = "feat:SGE_HUNTERS_TARGET" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RELENTLESS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RUTHLESS_NEGOTIATOR"
+[records.fields]
+label = "SGE_RUTHLESS_NEGOTIATOR"
+name = "@saga-edition.f_ruthless_negotiator"
+description = "@saga-edition.d_ruthless_negotiator"
+icon = "i_scdac02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_NOTORIOUS" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RUTHLESS_NEGOTIATOR"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ASSAULT_TACTICS"
+[records.fields]
+label = "SGE_ASSAULT_TACTICS"
+name = "@saga-edition.f_assault_tactics"
+description = "@saga-edition.d_assault_tactics"
+icon = "if_target05"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ASSAULT_TACTICS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEPLOYMENT_TACTICS"
+[records.fields]
+label = "SGE_DEPLOYMENT_TACTICS"
+name = "@saga-edition.f_deployment_tactics"
+description = "@saga-edition.d_deployment_tactics"
+icon = "i_droidac01"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_ONE_FOR_THE_TEAM" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEPLOYMENT_TACTICS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FIELD_TACTICS"
+[records.fields]
+label = "SGE_FIELD_TACTICS"
+name = "@saga-edition.f_field_tactics"
+description = "@saga-edition.d_field_tactics"
+icon = "i_droidac02"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DEPLOYMENT_TACTICS" }
+successor = { ref_row = "feat:SGE_OUTMANEUVER" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FIELD_TACTICS"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ONE_FOR_THE_TEAM"
+[records.fields]
+label = "SGE_ONE_FOR_THE_TEAM"
+name = "@saga-edition.f_one_for_the_team"
+description = "@saga-edition.d_one_for_the_team"
+icon = "i_gstance"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DEPLOYMENT_TACTICS" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ONE_FOR_THE_TEAM"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_OUTMANEUVER"
+[records.fields]
+label = "SGE_OUTMANEUVER"
+name = "@saga-edition.f_outmaneuver"
+description = "@saga-edition.d_outmaneuver"
+icon = "i_droidac03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_DEPLOYMENT_TACTICS" }
+prereqfeat2 = { ref_row = "feat:SGE_FIELD_TACTICS" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_OUTMANEUVER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHIFT_DEFENSE_1"
+[records.fields]
+label = "SGE_SHIFT_DEFENSE_1"
+name = "@saga-edition.f_shift_defense_1"
+description = "@saga-edition.d_shift_defense_1"
+icon = "i_gstance"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_SHIFT_DEFENSE_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHIFT_DEFENSE_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHIFT_DEFENSE_2"
+[records.fields]
+label = "SGE_SHIFT_DEFENSE_2"
+name = "@saga-edition.f_shift_defense_2"
+description = "@saga-edition.d_shift_defense_2"
+icon = "i_gstance"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_SHIFT_DEFENSE_1" }
+successor = { ref_row = "feat:SGE_SHIFT_DEFENSE_3" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHIFT_DEFENSE_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHIFT_DEFENSE_3"
+[records.fields]
+label = "SGE_SHIFT_DEFENSE_3"
+name = "@saga-edition.f_shift_defense_3"
+description = "@saga-edition.d_shift_defense_3"
+icon = "i_gstance"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_SHIFT_DEFENSE_1" }
+prereqfeat2 = { ref_row = "feat:SGE_SHIFT_DEFENSE_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHIFT_DEFENSE_3"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TACTICAL_EDGE"
+[records.fields]
+label = "SGE_TACTICAL_EDGE"
+name = "@saga-edition.f_tactical_edge"
+description = "@saga-edition.d_tactical_edge"
+icon = "i_percept"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TACTICAL_EDGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_FEAR_1"
+[records.fields]
+label = "SGE_INSPIRE_FEAR_1"
+name = "@saga-edition.f_inspire_fear_1"
+description = "@saga-edition.d_inspire_fear_1"
+icon = "i_pattack01"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_INSPIRE_FEAR_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_FEAR_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_FEAR_2"
+[records.fields]
+label = "SGE_INSPIRE_FEAR_2"
+name = "@saga-edition.f_inspire_fear_2"
+description = "@saga-edition.d_inspire_fear_2"
+icon = "i_pattack03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_INSPIRE_FEAR_1" }
+successor = { ref_row = "feat:SGE_INSPIRE_FEAR_3" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_FEAR_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_INSPIRE_FEAR_3"
+[records.fields]
+label = "SGE_INSPIRE_FEAR_3"
+name = "@saga-edition.f_inspire_fear_3"
+description = "@saga-edition.d_inspire_fear_3"
+icon = "i_pattack03"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_INSPIRE_FEAR_1" }
+prereqfeat2 = { ref_row = "feat:SGE_INSPIRE_FEAR_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_INSPIRE_FEAR_3"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SHARED_NOTORIETY"
+[records.fields]
+label = "SGE_SHARED_NOTORIETY"
+name = "@saga-edition.f_shared_notoriety"
+description = "@saga-edition.d_shared_notoriety"
+icon = "i_empathy03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SHARED_NOTORIETY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ATTRACT_MINION"
+[records.fields]
+label = "SGE_ATTRACT_MINION"
+name = "@saga-edition.f_attract_minion"
+description = "@saga-edition.d_attract_minion"
+icon = "i_empathy03"
+mincharlevel = 7
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ATTRACT_MINION"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPEL_ALLY_1"
+[records.fields]
+label = "SGE_IMPEL_ALLY_1"
+name = "@saga-edition.f_impel_ally_1"
+description = "@saga-edition.d_impel_ally_1"
+icon = "ip_mind"
+mincharlevel = 7
+successor = { ref_row = "feat:SGE_IMPEL_ALLY_2" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPEL_ALLY_1"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPEL_ALLY_2"
+[records.fields]
+label = "SGE_IMPEL_ALLY_2"
+name = "@saga-edition.f_impel_ally_2"
+description = "@saga-edition.d_impel_ally_2"
+icon = "ip_mastermind"
+mincharlevel = 7
+prereqfeat1 = { ref_row = "feat:SGE_IMPEL_ALLY_1" }
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPEL_ALLY_2"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CLEAVE"
+[records.fields]
+label = "SGE_CLEAVE"
+name = "@saga-edition.f_cleave"
+description = "@saga-edition.d_cleave"
+icon = "i_pattack01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CLEAVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GREAT_CLEAVE"
+[records.fields]
+label = "SGE_GREAT_CLEAVE"
+name = "@saga-edition.f_great_cleave"
+description = "@saga-edition.d_great_cleave"
+icon = "i_pattack02"
+minattackbonus = 4
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GREAT_CLEAVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ASSURED_STRIKE"
+[records.fields]
+label = "SGE_ASSURED_STRIKE"
+name = "@saga-edition.f_assured_strike"
+description = "@saga-edition.d_assured_strike"
+icon = "i_pattack01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ASSURED_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SAVAGE_ATTACK"
+[records.fields]
+label = "SGE_SAVAGE_ATTACK"
+name = "@saga-edition.f_savage_attack"
+description = "@saga-edition.d_savage_attack"
+icon = "i_pattack03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SAVAGE_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RAPID_STRIKE"
+[records.fields]
+label = "SGE_RAPID_STRIKE"
+name = "@saga-edition.f_rapid_strike"
+description = "@saga-edition.d_rapid_strike"
+icon = "i_flurry01"
+minattackbonus = 1
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RAPID_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_RAPID_STRIKE"
+[records.fields]
+label = "SGE_IMPROVED_RAPID_STRIKE"
+name = "@saga-edition.f_improved_rapid_strike"
+description = "@saga-edition.d_improved_rapid_strike"
+icon = "i_flurry02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_RAPID_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ACROBATIC_STRIKE"
+[records.fields]
+label = "SGE_ACROBATIC_STRIKE"
+name = "@saga-edition.f_acrobatic_strike"
+description = "@saga-edition.d_acrobatic_strike"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ACROBATIC_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RUNNING_ATTACK"
+[records.fields]
+label = "SGE_RUNNING_ATTACK"
+name = "@saga-edition.f_running_attack"
+description = "@saga-edition.d_running_attack"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RUNNING_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ATTACK_COMBO_MELEE"
+[records.fields]
+label = "SGE_ATTACK_COMBO_MELEE"
+name = "@saga-edition.f_attack_combo_melee"
+description = "@saga-edition.d_attack_combo_melee"
+icon = "i_flurry01"
+minattackbonus = 3
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ATTACK_COMBO_MELEE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TRIPLE_CRIT"
+[records.fields]
+label = "SGE_TRIPLE_CRIT"
+name = "@saga-edition.f_triple_crit"
+description = "@saga-edition.d_triple_crit"
+icon = "i_crtstrk03"
+minattackbonus = 8
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TRIPLE_CRIT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SADISTIC_STRIKE"
+[records.fields]
+label = "SGE_SADISTIC_STRIKE"
+name = "@saga-edition.f_sadistic_strike"
+description = "@saga-edition.d_sadistic_strike"
+icon = "i_crtstrk01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SADISTIC_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_COMBAT_REFLEXES"
+[records.fields]
+label = "SGE_COMBAT_REFLEXES"
+name = "@saga-edition.f_combat_reflexes"
+description = "@saga-edition.d_combat_reflexes"
+icon = "i_duel01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_COMBAT_REFLEXES"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MELEE_DEFENSE"
+[records.fields]
+label = "SGE_MELEE_DEFENSE"
+name = "@saga-edition.f_melee_defense"
+description = "@saga-edition.d_melee_defense"
+icon = "i_duel02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MELEE_DEFENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_POWER_UNARMED"
+[records.fields]
+label = "SGE_POWER_UNARMED"
+name = "@saga-edition.f_power_unarmed"
+description = "@saga-edition.d_power_unarmed"
+icon = "i_pattack01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_POWER_UNARMED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_BANTHA_RUSH"
+[records.fields]
+label = "SGE_IMPROVED_BANTHA_RUSH"
+name = "@saga-edition.f_improved_bantha_rush"
+description = "@saga-edition.d_improved_bantha_rush"
+icon = "i_wookieend"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_BANTHA_RUSH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_GRAPPLE_RESISTANCE"
+[records.fields]
+label = "SGE_GRAPPLE_RESISTANCE"
+name = "@saga-edition.f_grapple_resistance"
+description = "@saga-edition.d_grapple_resistance"
+icon = "i_toughn01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_GRAPPLE_RESISTANCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPROVED_CHARGE"
+[records.fields]
+label = "SGE_IMPROVED_CHARGE"
+name = "@saga-edition.f_improved_charge"
+description = "@saga-edition.d_improved_charge"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPROVED_CHARGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEFT_CHARGE"
+[records.fields]
+label = "SGE_DEFT_CHARGE"
+name = "@saga-edition.f_deft_charge"
+description = "@saga-edition.d_deft_charge"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEFT_CHARGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CAREFUL_SHOT"
+[records.fields]
+label = "SGE_CAREFUL_SHOT"
+name = "@saga-edition.f_careful_shot"
+description = "@saga-edition.d_careful_shot"
+icon = "i_sshot01"
+minattackbonus = 2
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CAREFUL_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEADEYE"
+[records.fields]
+label = "SGE_DEADEYE"
+name = "@saga-edition.f_deadeye"
+description = "@saga-edition.d_deadeye"
+icon = "i_sshot02"
+minattackbonus = 4
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEADEYE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FAR_SHOT"
+[records.fields]
+label = "SGE_FAR_SHOT"
+name = "@saga-edition.f_far_shot"
+description = "@saga-edition.d_far_shot"
+icon = "i_sshot01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FAR_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_SNIPER"
+[records.fields]
+label = "SGE_SNIPER"
+name = "@saga-edition.f_sniper"
+description = "@saga-edition.d_sniper"
+icon = "i_sshot03"
+minattackbonus = 4
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_SNIPER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEADLY_SNIPER"
+[records.fields]
+label = "SGE_DEADLY_SNIPER"
+name = "@saga-edition.f_deadly_sniper"
+description = "@saga-edition.d_deadly_sniper"
+icon = "i_sshot03"
+minattackbonus = 9
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEADLY_SNIPER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PRIME_SHOT"
+[records.fields]
+label = "SGE_PRIME_SHOT"
+name = "@saga-edition.f_prime_shot"
+description = "@saga-edition.d_prime_shot"
+icon = "i_sshot02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PRIME_SHOT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RIFLEMASTER"
+[records.fields]
+label = "SGE_RIFLEMASTER"
+name = "@saga-edition.f_riflemaster"
+description = "@saga-edition.d_riflemaster"
+icon = "i_weapfoc02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RIFLEMASTER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ATTACK_COMBO_RANGED"
+[records.fields]
+label = "SGE_ATTACK_COMBO_RANGED"
+name = "@saga-edition.f_attack_combo_ranged"
+description = "@saga-edition.d_attack_combo_ranged"
+icon = "i_rshot01"
+minattackbonus = 3
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ATTACK_COMBO_RANGED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_QUICK_DRAW"
+[records.fields]
+label = "SGE_QUICK_DRAW"
+name = "@saga-edition.f_quick_draw"
+description = "@saga-edition.d_quick_draw"
+icon = "i_rshot01"
+minattackbonus = 1
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_QUICK_DRAW"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RETURN_FIRE"
+[records.fields]
+label = "SGE_RETURN_FIRE"
+name = "@saga-edition.f_return_fire"
+description = "@saga-edition.d_return_fire"
+icon = "i_rshot02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RETURN_FIRE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ZERO_RANGE"
+[records.fields]
+label = "SGE_ZERO_RANGE"
+name = "@saga-edition.f_zero_range"
+description = "@saga-edition.d_zero_range"
+icon = "if_ccombat01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ZERO_RANGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PISTOLEER"
+[records.fields]
+label = "SGE_PISTOLEER"
+name = "@saga-edition.f_pistoleer"
+description = "@saga-edition.d_pistoleer"
+icon = "i_weapfoc01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PISTOLEER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_OPPORTUNISTIC_SHOOTER"
+[records.fields]
+label = "SGE_OPPORTUNISTIC_SHOOTER"
+name = "@saga-edition.f_opportunistic_shooter"
+description = "@saga-edition.d_opportunistic_shooter"
+icon = "if_ccombat02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_OPPORTUNISTIC_SHOOTER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FLOOD_OF_FIRE"
+[records.fields]
+label = "SGE_FLOOD_OF_FIRE"
+name = "@saga-edition.f_flood_of_fire"
+description = "@saga-edition.d_flood_of_fire"
+icon = "i_rshot01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FLOOD_OF_FIRE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DROID_HUNTER"
+[records.fields]
+label = "SGE_DROID_HUNTER"
+name = "@saga-edition.f_droid_hunter"
+description = "@saga-edition.d_droid_hunter"
+icon = "i_droidup01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DROID_HUNTER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_MOVING_TARGET"
+[records.fields]
+label = "SGE_MOVING_TARGET"
+name = "@saga-edition.f_moving_target"
+description = "@saga-edition.d_moving_target"
+icon = "i_dodge01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_MOVING_TARGET"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FLEET_FOOTED"
+[records.fields]
+label = "SGE_FLEET_FOOTED"
+name = "@saga-edition.f_fleet_footed"
+description = "@saga-edition.d_fleet_footed"
+icon = "i_lreflexes"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FLEET_FOOTED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TUMBLE_DEFENSE"
+[records.fields]
+label = "SGE_TUMBLE_DEFENSE"
+name = "@saga-edition.f_tumble_defense"
+description = "@saga-edition.d_tumble_defense"
+icon = "i_dodge02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TUMBLE_DEFENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RESILIENT_STRENGTH"
+[records.fields]
+label = "SGE_RESILIENT_STRENGTH"
+name = "@saga-edition.f_resilient_strength"
+description = "@saga-edition.d_resilient_strength"
+icon = "i_toughn01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RESILIENT_STRENGTH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_WARY_DEFENDER"
+[records.fields]
+label = "SGE_WARY_DEFENDER"
+name = "@saga-edition.f_wary_defender"
+description = "@saga-edition.d_wary_defender"
+icon = "i_gstance"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_WARY_DEFENDER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_PREDICTIVE_DEFENSE"
+[records.fields]
+label = "SGE_PREDICTIVE_DEFENSE"
+name = "@saga-edition.f_predictive_defense"
+description = "@saga-edition.d_predictive_defense"
+icon = "i_gstance"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_PREDICTIVE_DEFENSE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CORNERED"
+[records.fields]
+label = "SGE_CORNERED"
+name = "@saga-edition.f_cornered"
+description = "@saga-edition.d_cornered"
+icon = "i_fortitude"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CORNERED"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNWAVERING_RESOLVE"
+[records.fields]
+label = "SGE_UNWAVERING_RESOLVE"
+name = "@saga-edition.f_unwavering_resolve"
+description = "@saga-edition.d_unwavering_resolve"
+icon = "i_ironwill"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNWAVERING_RESOLVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNSTOPPABLE_FORCE"
+[records.fields]
+label = "SGE_UNSTOPPABLE_FORCE"
+name = "@saga-edition.f_unstoppable_force"
+description = "@saga-edition.d_unstoppable_force"
+icon = "i_ironwill"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNSTOPPABLE_FORCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORCE_OF_PERSONALITY"
+[records.fields]
+label = "SGE_FORCE_OF_PERSONALITY"
+name = "@saga-edition.f_force_of_personality"
+description = "@saga-edition.d_force_of_personality"
+icon = "i_empathy02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORCE_OF_PERSONALITY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_DEMORALIZING_STRIKE"
+[records.fields]
+label = "SGE_DEMORALIZING_STRIKE"
+name = "@saga-edition.f_demoralizing_strike"
+description = "@saga-edition.d_demoralizing_strike"
+icon = "i_empathy03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_DEMORALIZING_STRIKE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_ADVANTAGEOUS_ATTACK"
+[records.fields]
+label = "SGE_ADVANTAGEOUS_ATTACK"
+name = "@saga-edition.f_advantageous_attack"
+description = "@saga-edition.d_advantageous_attack"
+icon = "i_pattack02"
+minattackbonus = 1
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_ADVANTAGEOUS_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_CUNNING_ATTACK"
+[records.fields]
+label = "SGE_CUNNING_ATTACK"
+name = "@saga-edition.f_cunning_attack"
+description = "@saga-edition.d_cunning_attack"
+icon = "i_sneak01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_CUNNING_ATTACK"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RISK_TAKER"
+[records.fields]
+label = "SGE_RISK_TAKER"
+name = "@saga-edition.f_risk_taker"
+description = "@saga-edition.d_risk_taker"
+icon = "i_scdac01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RISK_TAKER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FIGHT_THROUGH_PAIN"
+[records.fields]
+label = "SGE_FIGHT_THROUGH_PAIN"
+name = "@saga-edition.f_fight_through_pain"
+description = "@saga-edition.d_fight_through_pain"
+icon = "i_toughn01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FIGHT_THROUGH_PAIN"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BAD_FEELING"
+[records.fields]
+label = "SGE_BAD_FEELING"
+name = "@saga-edition.f_bad_feeling"
+description = "@saga-edition.d_bad_feeling"
+icon = "i_percept"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BAD_FEELING"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FAST_SURGE"
+[records.fields]
+label = "SGE_FAST_SURGE"
+name = "@saga-edition.f_fast_surge"
+description = "@saga-edition.d_fast_surge"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FAST_SURGE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_IMPETUOUS_MOVE"
+[records.fields]
+label = "SGE_IMPETUOUS_MOVE"
+name = "@saga-edition.f_impetuous_move"
+description = "@saga-edition.d_impetuous_move"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_IMPETUOUS_MOVE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_RESURGENCE"
+[records.fields]
+label = "SGE_RESURGENCE"
+name = "@saga-edition.f_resurgence"
+description = "@saga-edition.d_resurgence"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_RESURGENCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_UNSTOPPABLE_COMBATANT"
+[records.fields]
+label = "SGE_UNSTOPPABLE_COMBATANT"
+name = "@saga-edition.f_unstoppable_combatant"
+description = "@saga-edition.d_unstoppable_combatant"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_UNSTOPPABLE_COMBATANT"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_FORTIFYING_RECOVERY"
+[records.fields]
+label = "SGE_FORTIFYING_RECOVERY"
+name = "@saga-edition.f_fortifying_recovery"
+description = "@saga-edition.d_fortifying_recovery"
+icon = "if_regenvp"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_FORTIFYING_RECOVERY"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_NEVER_SURRENDER"
+[records.fields]
+label = "SGE_NEVER_SURRENDER"
+name = "@saga-edition.f_never_surrender"
+description = "@saga-edition.d_never_surrender"
+icon = "i_toughn02"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_NEVER_SURRENDER"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BRINK_OF_DEATH"
+[records.fields]
+label = "SGE_BRINK_OF_DEATH"
+name = "@saga-edition.f_brink_of_death"
+description = "@saga-edition.d_brink_of_death"
+icon = "i_toughn03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BRINK_OF_DEATH"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_POISON_RESISTANCE"
+[records.fields]
+label = "SGE_POISON_RESISTANCE"
+name = "@saga-edition.f_poison_resistance"
+description = "@saga-edition.d_poison_resistance"
+icon = "i_toughn01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_POISON_RESISTANCE"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_BATTERING_THRESHOLD"
+[records.fields]
+label = "SGE_BATTERING_THRESHOLD"
+name = "@saga-edition.f_battering_threshold"
+description = "@saga-edition.d_battering_threshold"
+icon = "i_toughn03"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_BATTERING_THRESHOLD"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+[[records]]
+record = "k1:2da/feat/SGE_TECH_SPECIALIST"
+[records.fields]
+label = "SGE_TECH_SPECIALIST"
+name = "@saga-edition.f_tech_specialist"
+description = "@saga-edition.d_tech_specialist"
+icon = "i_weapprof01"
+gainmultiple = 0
+effectsstack = 0
+allclassescanuse = 0
+targetself = 1
+constant = "FEAT_SGE_TECH_SPECIALIST"
+toolscategories = 6
+hostilefeat = 0
+scd_list = 4
+scd_granted = -1
+sol_list = 4
+sol_granted = -1
+sct_list = 4
+sct_granted = -1
+jcn_list = 4
+jcn_granted = -1
+jgd_list = 4
+jgd_granted = -1
+jsn_list = 4
+jsn_granted = -1
+drx_list = 4
+drx_granted = -1
+drc_list = 4
+drc_granted = -1
+exclusion = "0x00"
+pips = 1
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_COMPUTER_USE"
+[records.fields]
+name = "@saga-edition.f_focus_computer"
+description = "@saga-edition.d_focus_computer"
+icon = "i_gearhead01"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_DEMOLITIONS"
+[records.fields]
+name = "@saga-edition.f_focus_demolitions"
+description = "@saga-edition.d_focus_demolitions"
+icon = "i_focdemo"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_STEALTH"
+[records.fields]
+name = "@saga-edition.f_focus_stealth"
+description = "@saga-edition.d_focus_stealth"
+icon = "if_stlhrun"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_AWARENESS"
+[records.fields]
+name = "@saga-edition.f_focus_awareness"
+description = "@saga-edition.d_focus_awareness"
+icon = "i_percept"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_PERSUADE"
+[records.fields]
+name = "@saga-edition.f_focus_persuade"
+description = "@saga-edition.d_focus_persuade"
+icon = "i_empathy01"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_REPAIR"
+[records.fields]
+name = "@saga-edition.f_focus_repair"
+description = "@saga-edition.d_focus_repair"
+icon = "i_gearhead02"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_SECURITY"
+[records.fields]
+name = "@saga-edition.f_focus_security"
+description = "@saga-edition.d_focus_security"
+icon = "i_gearhead01"
+
+# The game has this row and does not use it.
+[[records]]
+record = "k1:2da/feat/XXXX_SKILL_FOCUS_TREAT_INJURY"
+[records.fields]
+name = "@saga-edition.f_focus_treat"
+description = "@saga-edition.d_focus_treat"
+icon = "i_empathy02"

@@ -1,0 +1,1263 @@
+# What the class menu remembers about each character of the party (see override/sge_inc.nss).
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_0"
+[records.fields]
+name = "SGE_AT_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_0"
+[records.fields]
+name = "SGE_LAST_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_0"
+[records.fields]
+name = "SGE_A_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_0"
+[records.fields]
+name = "SGE_B_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_0"
+[records.fields]
+name = "SGE_C_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_0"
+[records.fields]
+name = "SGE_D_0"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_1"
+[records.fields]
+name = "SGE_AT_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_1"
+[records.fields]
+name = "SGE_LAST_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_1"
+[records.fields]
+name = "SGE_A_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_1"
+[records.fields]
+name = "SGE_B_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_1"
+[records.fields]
+name = "SGE_C_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_1"
+[records.fields]
+name = "SGE_D_1"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_2"
+[records.fields]
+name = "SGE_AT_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_2"
+[records.fields]
+name = "SGE_LAST_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_2"
+[records.fields]
+name = "SGE_A_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_2"
+[records.fields]
+name = "SGE_B_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_2"
+[records.fields]
+name = "SGE_C_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_2"
+[records.fields]
+name = "SGE_D_2"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_3"
+[records.fields]
+name = "SGE_AT_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_3"
+[records.fields]
+name = "SGE_LAST_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_3"
+[records.fields]
+name = "SGE_A_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_3"
+[records.fields]
+name = "SGE_B_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_3"
+[records.fields]
+name = "SGE_C_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_3"
+[records.fields]
+name = "SGE_D_3"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_4"
+[records.fields]
+name = "SGE_AT_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_4"
+[records.fields]
+name = "SGE_LAST_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_4"
+[records.fields]
+name = "SGE_A_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_4"
+[records.fields]
+name = "SGE_B_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_4"
+[records.fields]
+name = "SGE_C_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_4"
+[records.fields]
+name = "SGE_D_4"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_5"
+[records.fields]
+name = "SGE_AT_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_5"
+[records.fields]
+name = "SGE_LAST_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_5"
+[records.fields]
+name = "SGE_A_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_5"
+[records.fields]
+name = "SGE_B_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_5"
+[records.fields]
+name = "SGE_C_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_5"
+[records.fields]
+name = "SGE_D_5"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_6"
+[records.fields]
+name = "SGE_AT_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_6"
+[records.fields]
+name = "SGE_LAST_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_6"
+[records.fields]
+name = "SGE_A_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_6"
+[records.fields]
+name = "SGE_B_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_6"
+[records.fields]
+name = "SGE_C_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_6"
+[records.fields]
+name = "SGE_D_6"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_7"
+[records.fields]
+name = "SGE_AT_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_7"
+[records.fields]
+name = "SGE_LAST_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_7"
+[records.fields]
+name = "SGE_A_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_7"
+[records.fields]
+name = "SGE_B_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_7"
+[records.fields]
+name = "SGE_C_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_7"
+[records.fields]
+name = "SGE_D_7"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_8"
+[records.fields]
+name = "SGE_AT_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_8"
+[records.fields]
+name = "SGE_LAST_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_8"
+[records.fields]
+name = "SGE_A_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_8"
+[records.fields]
+name = "SGE_B_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_8"
+[records.fields]
+name = "SGE_C_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_8"
+[records.fields]
+name = "SGE_D_8"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_9"
+[records.fields]
+name = "SGE_AT_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_9"
+[records.fields]
+name = "SGE_LAST_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_9"
+[records.fields]
+name = "SGE_A_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_9"
+[records.fields]
+name = "SGE_B_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_9"
+[records.fields]
+name = "SGE_C_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_9"
+[records.fields]
+name = "SGE_D_9"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_10"
+[records.fields]
+name = "SGE_AT_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_10"
+[records.fields]
+name = "SGE_LAST_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_10"
+[records.fields]
+name = "SGE_A_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_10"
+[records.fields]
+name = "SGE_B_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_10"
+[records.fields]
+name = "SGE_C_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_10"
+[records.fields]
+name = "SGE_D_10"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_11"
+[records.fields]
+name = "SGE_AT_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_11"
+[records.fields]
+name = "SGE_LAST_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_11"
+[records.fields]
+name = "SGE_A_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_11"
+[records.fields]
+name = "SGE_B_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_11"
+[records.fields]
+name = "SGE_C_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_11"
+[records.fields]
+name = "SGE_D_11"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_12"
+[records.fields]
+name = "SGE_AT_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_12"
+[records.fields]
+name = "SGE_LAST_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_12"
+[records.fields]
+name = "SGE_A_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_12"
+[records.fields]
+name = "SGE_B_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_12"
+[records.fields]
+name = "SGE_C_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_12"
+[records.fields]
+name = "SGE_D_12"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_AT_13"
+[records.fields]
+name = "SGE_AT_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_LAST_13"
+[records.fields]
+name = "SGE_LAST_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_A_13"
+[records.fields]
+name = "SGE_A_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_B_13"
+[records.fields]
+name = "SGE_B_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_C_13"
+[records.fields]
+name = "SGE_C_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_D_13"
+[records.fields]
+name = "SGE_D_13"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_START"
+[records.fields]
+name = "SGE_START"
+type = "Number"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_BEGUN"
+[records.fields]
+name = "SGE_BEGUN"
+type = "Number"
+
+# Starting over (see override/sge_new.nss). KOTOR II has little room for more numbers, so these are booleans.
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_0"
+[records.fields]
+name = "SGE_JEDI_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_1"
+[records.fields]
+name = "SGE_JEDI_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_2"
+[records.fields]
+name = "SGE_JEDI_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_3"
+[records.fields]
+name = "SGE_JEDI_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_4"
+[records.fields]
+name = "SGE_JEDI_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_5"
+[records.fields]
+name = "SGE_JEDI_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_6"
+[records.fields]
+name = "SGE_JEDI_6"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_7"
+[records.fields]
+name = "SGE_JEDI_7"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_8"
+[records.fields]
+name = "SGE_JEDI_8"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_9"
+[records.fields]
+name = "SGE_JEDI_9"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_10"
+[records.fields]
+name = "SGE_JEDI_10"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_11"
+[records.fields]
+name = "SGE_JEDI_11"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_12"
+[records.fields]
+name = "SGE_JEDI_12"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_JEDI_13"
+[records.fields]
+name = "SGE_JEDI_13"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R0"
+[records.fields]
+name = "SGE_R0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R1"
+[records.fields]
+name = "SGE_R1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R2"
+[records.fields]
+name = "SGE_R2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R3"
+[records.fields]
+name = "SGE_R3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R4"
+[records.fields]
+name = "SGE_R4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R5"
+[records.fields]
+name = "SGE_R5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R6"
+[records.fields]
+name = "SGE_R6"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R7"
+[records.fields]
+name = "SGE_R7"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R8"
+[records.fields]
+name = "SGE_R8"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R9"
+[records.fields]
+name = "SGE_R9"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R10"
+[records.fields]
+name = "SGE_R10"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R11"
+[records.fields]
+name = "SGE_R11"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R12"
+[records.fields]
+name = "SGE_R12"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R13"
+[records.fields]
+name = "SGE_R13"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R14"
+[records.fields]
+name = "SGE_R14"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R15"
+[records.fields]
+name = "SGE_R15"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R16"
+[records.fields]
+name = "SGE_R16"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R17"
+[records.fields]
+name = "SGE_R17"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R18"
+[records.fields]
+name = "SGE_R18"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R19"
+[records.fields]
+name = "SGE_R19"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R20"
+[records.fields]
+name = "SGE_R20"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R21"
+[records.fields]
+name = "SGE_R21"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R22"
+[records.fields]
+name = "SGE_R22"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R23"
+[records.fields]
+name = "SGE_R23"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R24"
+[records.fields]
+name = "SGE_R24"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R25"
+[records.fields]
+name = "SGE_R25"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R26"
+[records.fields]
+name = "SGE_R26"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R27"
+[records.fields]
+name = "SGE_R27"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R28"
+[records.fields]
+name = "SGE_R28"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R29"
+[records.fields]
+name = "SGE_R29"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R30"
+[records.fields]
+name = "SGE_R30"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R31"
+[records.fields]
+name = "SGE_R31"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R32"
+[records.fields]
+name = "SGE_R32"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R33"
+[records.fields]
+name = "SGE_R33"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R34"
+[records.fields]
+name = "SGE_R34"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R35"
+[records.fields]
+name = "SGE_R35"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R36"
+[records.fields]
+name = "SGE_R36"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R37"
+[records.fields]
+name = "SGE_R37"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R38"
+[records.fields]
+name = "SGE_R38"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R39"
+[records.fields]
+name = "SGE_R39"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R40"
+[records.fields]
+name = "SGE_R40"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R41"
+[records.fields]
+name = "SGE_R41"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R42"
+[records.fields]
+name = "SGE_R42"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R43"
+[records.fields]
+name = "SGE_R43"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R44"
+[records.fields]
+name = "SGE_R44"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R45"
+[records.fields]
+name = "SGE_R45"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R46"
+[records.fields]
+name = "SGE_R46"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R47"
+[records.fields]
+name = "SGE_R47"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R48"
+[records.fields]
+name = "SGE_R48"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_R49"
+[records.fields]
+name = "SGE_R49"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_0"
+[records.fields]
+name = "SGE_RS_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_1"
+[records.fields]
+name = "SGE_RS_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_2"
+[records.fields]
+name = "SGE_RS_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_3"
+[records.fields]
+name = "SGE_RS_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_4"
+[records.fields]
+name = "SGE_RS_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_5"
+[records.fields]
+name = "SGE_RS_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_0"
+[records.fields]
+name = "SGE_RS_AT_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_1"
+[records.fields]
+name = "SGE_RS_AT_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_2"
+[records.fields]
+name = "SGE_RS_AT_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_3"
+[records.fields]
+name = "SGE_RS_AT_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_4"
+[records.fields]
+name = "SGE_RS_AT_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_RS_AT_5"
+[records.fields]
+name = "SGE_RS_AT_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_0"
+[records.fields]
+name = "SGE_ST_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_1"
+[records.fields]
+name = "SGE_ST_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_2"
+[records.fields]
+name = "SGE_ST_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_3"
+[records.fields]
+name = "SGE_ST_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_4"
+[records.fields]
+name = "SGE_ST_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_5"
+[records.fields]
+name = "SGE_ST_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_0"
+[records.fields]
+name = "SGE_ST_MAX_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_1"
+[records.fields]
+name = "SGE_ST_MAX_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_2"
+[records.fields]
+name = "SGE_ST_MAX_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_3"
+[records.fields]
+name = "SGE_ST_MAX_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_4"
+[records.fields]
+name = "SGE_ST_MAX_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_ST_MAX_5"
+[records.fields]
+name = "SGE_ST_MAX_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_0"
+[records.fields]
+name = "SGE_S0_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_1"
+[records.fields]
+name = "SGE_S0_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_2"
+[records.fields]
+name = "SGE_S0_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_3"
+[records.fields]
+name = "SGE_S0_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_4"
+[records.fields]
+name = "SGE_S0_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S0_5"
+[records.fields]
+name = "SGE_S0_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_0"
+[records.fields]
+name = "SGE_S1_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_1"
+[records.fields]
+name = "SGE_S1_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_2"
+[records.fields]
+name = "SGE_S1_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_3"
+[records.fields]
+name = "SGE_S1_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_4"
+[records.fields]
+name = "SGE_S1_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S1_5"
+[records.fields]
+name = "SGE_S1_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_0"
+[records.fields]
+name = "SGE_S2_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_1"
+[records.fields]
+name = "SGE_S2_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_2"
+[records.fields]
+name = "SGE_S2_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_3"
+[records.fields]
+name = "SGE_S2_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_4"
+[records.fields]
+name = "SGE_S2_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S2_5"
+[records.fields]
+name = "SGE_S2_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_0"
+[records.fields]
+name = "SGE_S3_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_1"
+[records.fields]
+name = "SGE_S3_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_2"
+[records.fields]
+name = "SGE_S3_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_3"
+[records.fields]
+name = "SGE_S3_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_4"
+[records.fields]
+name = "SGE_S3_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S3_5"
+[records.fields]
+name = "SGE_S3_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_0"
+[records.fields]
+name = "SGE_S4_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_1"
+[records.fields]
+name = "SGE_S4_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_2"
+[records.fields]
+name = "SGE_S4_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_3"
+[records.fields]
+name = "SGE_S4_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_4"
+[records.fields]
+name = "SGE_S4_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S4_5"
+[records.fields]
+name = "SGE_S4_5"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_0"
+[records.fields]
+name = "SGE_S5_0"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_1"
+[records.fields]
+name = "SGE_S5_1"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_2"
+[records.fields]
+name = "SGE_S5_2"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_3"
+[records.fields]
+name = "SGE_S5_3"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_4"
+[records.fields]
+name = "SGE_S5_4"
+type = "Boolean"
+
+[[records]]
+record = "k1:2da/globalcat/SGE_S5_5"
+[records.fields]
+name = "SGE_S5_5"
+type = "Boolean"

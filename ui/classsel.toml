@@ -1,0 +1,14 @@
+# The screen where a new game starts. kjk keeps its three classes, so this says what else there is.
+override = "classsel"
+
+[[control]]
+tag = "LBL_SAGA_NEXT"
+kind = "label"
+left = 76
+top = 384
+width = 648
+height = 26
+font = "font.small"
+align = "centre middle"
+text_color = "#ffd24a"
+text = "From level 2 on you choose a class for every level, from all of Saga Edition."

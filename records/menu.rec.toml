@@ -1,0 +1,5613 @@
+# These two are cast like a power, to start a script. Nobody can learn them, and they cost nothing.
+[[records]]
+record = "k1:2da/spells/SGE_CLASS_MENU"
+[records.fields]
+label = "SGE_CLASS_MENU"
+name = "@saga-edition.menu"
+spelldesc = "@saga-edition.menu"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+impactscript = "sge_menu"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGE_LEARN"
+[records.fields]
+label = "SGE_LEARN"
+name = "@saga-edition.menu"
+spelldesc = "@saga-edition.menu"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+impactscript = "sge_learn"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGE_DO"
+[records.fields]
+label = "SGE_DO"
+name = "@saga-edition.menu"
+spelldesc = "@saga-edition.menu"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+impactscript = "sge_do"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+# The abilities. Each one is a power without a level, and the talent menu gives it.
+
+[[records]]
+record = "k1:2da/spells/SGA_RESILIENCE"
+[records.fields]
+label = "SGA_RESILIENCE"
+name = "@saga-edition.f_resilience"
+spelldesc = "@saga-edition.a_resilience"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 100
+
+[[records]]
+record = "k1:2da/spells/SGA_ADEPT_NEGOTIATOR"
+[records.fields]
+label = "SGA_ADEPT_NEGOTIATOR"
+name = "@saga-edition.f_adept_negotiator"
+spelldesc = "@saga-edition.a_adept_negotiator"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 101
+
+[[records]]
+record = "k1:2da/spells/SGA_BORN_LEADER"
+[records.fields]
+label = "SGA_BORN_LEADER"
+name = "@saga-edition.f_born_leader"
+spelldesc = "@saga-edition.a_born_leader"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 102
+
+[[records]]
+record = "k1:2da/spells/SGA_BOLSTER_ALLY"
+[records.fields]
+label = "SGA_BOLSTER_ALLY"
+name = "@saga-edition.f_bolster_ally"
+spelldesc = "@saga-edition.a_bolster_ally"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 103
+
+[[records]]
+record = "k1:2da/spells/SGA_INSPIRE_CONFIDENCE"
+[records.fields]
+label = "SGA_INSPIRE_CONFIDENCE"
+name = "@saga-edition.f_inspire_confidence"
+spelldesc = "@saga-edition.a_inspire_confidence"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 104
+
+[[records]]
+record = "k1:2da/spells/SGA_SKILLED_ADVISOR"
+[records.fields]
+label = "SGA_SKILLED_ADVISOR"
+name = "@saga-edition.f_skilled_advisor"
+spelldesc = "@saga-edition.a_skilled_advisor"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_foccomp"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 105
+
+[[records]]
+record = "k1:2da/spells/SGA_BATTLE_MEDITATION"
+[records.fields]
+label = "SGA_BATTLE_MEDITATION"
+name = "@saga-edition.f_battle_meditation"
+spelldesc = "@saga-edition.a_battle_meditation"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 106
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_HAZE"
+[records.fields]
+label = "SGA_FORCE_HAZE"
+name = "@saga-edition.f_force_haze"
+spelldesc = "@saga-edition.a_force_haze"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_frccamo"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 107
+
+[[records]]
+record = "k1:2da/spells/SGA_LIGHTSABER_THROW"
+[records.fields]
+label = "SGA_LIGHTSABER_THROW"
+name = "@saga-edition.f_lightsaber_throw"
+spelldesc = "@saga-edition.a_lightsaber_throw"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_weapspec03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 108
+
+[[records]]
+record = "k1:2da/spells/SGA_JUYO"
+[records.fields]
+label = "SGA_JUYO"
+name = "@saga-edition.f_juyo"
+spelldesc = "@saga-edition.a_juyo"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_wookieend"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 109
+
+[[records]]
+record = "k1:2da/spells/SGA_TRAKATA"
+[records.fields]
+label = "SGA_TRAKATA"
+name = "@saga-edition.f_trakata"
+spelldesc = "@saga-edition.a_trakata"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_finesse02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 110
+
+[[records]]
+record = "k1:2da/spells/SGA_TELEKINETIC_SAVANT"
+[records.fields]
+label = "SGA_TELEKINETIC_SAVANT"
+name = "@saga-edition.f_telekinetic_savant"
+spelldesc = "@saga-edition.a_telekinetic_savant"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focmaster"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 111
+
+[[records]]
+record = "k1:2da/spells/SGA_DAMAGE_REDUCTION"
+[records.fields]
+label = "SGA_DAMAGE_REDUCTION"
+name = "@saga-edition.f_damage_reduction"
+spelldesc = "@saga-edition.a_damage_reduction"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_toughn03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 112
+
+[[records]]
+record = "k1:2da/spells/SGA_EQUILIBRIUM"
+[records.fields]
+label = "SGA_EQUILIBRIUM"
+name = "@saga-edition.f_equilibrium"
+spelldesc = "@saga-edition.a_equilibrium"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 113
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_FOCUS"
+[records.fields]
+label = "SGA_FORCE_FOCUS"
+name = "@saga-edition.f_force_focus"
+spelldesc = "@saga-edition.a_force_focus"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focboost"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 114
+
+[[records]]
+record = "k1:2da/spells/SGA_GAUGE_POTENTIAL"
+[records.fields]
+label = "SGA_GAUGE_POTENTIAL"
+name = "@saga-edition.f_gauge_potential"
+spelldesc = "@saga-edition.a_gauge_potential"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_jediac02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 115
+
+[[records]]
+record = "k1:2da/spells/SGA_POWER_DARK_SIDE"
+[records.fields]
+label = "SGA_POWER_DARK_SIDE"
+name = "@saga-edition.f_power_dark_side"
+spelldesc = "@saga-edition.a_power_dark_side"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_choke"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 116
+
+[[records]]
+record = "k1:2da/spells/SGA_SWIFT_POWER"
+[records.fields]
+label = "SGA_SWIFT_POWER"
+name = "@saga-edition.f_swift_power"
+spelldesc = "@saga-edition.a_swift_power"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lightning"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 117
+
+[[records]]
+record = "k1:2da/spells/SGA_DARK_PRESENCE"
+[records.fields]
+label = "SGA_DARK_PRESENCE"
+name = "@saga-edition.f_dark_presence"
+spelldesc = "@saga-edition.a_dark_presence"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_choke"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 118
+
+[[records]]
+record = "k1:2da/spells/SGA_CHANNEL_ANGER"
+[records.fields]
+label = "SGA_CHANNEL_ANGER"
+name = "@saga-edition.f_channel_anger"
+spelldesc = "@saga-edition.a_channel_anger"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_wookieend"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 119
+
+[[records]]
+record = "k1:2da/spells/SGA_DARK_HEALING"
+[records.fields]
+label = "SGA_DARK_HEALING"
+name = "@saga-edition.f_dark_healing"
+spelldesc = "@saga-edition.a_dark_healing"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_regenvp"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 120
+
+[[records]]
+record = "k1:2da/spells/SGA_UNBALANCE_OPPONENT"
+[records.fields]
+label = "SGA_UNBALANCE_OPPONENT"
+name = "@saga-edition.f_unbalance_opponent"
+spelldesc = "@saga-edition.a_unbalance_opponent"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 121
+
+[[records]]
+record = "k1:2da/spells/SGA_BATTLE_ANALYSIS"
+[records.fields]
+label = "SGA_BATTLE_ANALYSIS"
+name = "@saga-edition.f_battle_analysis"
+spelldesc = "@saga-edition.a_battle_analysis"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_percept"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 122
+
+[[records]]
+record = "k1:2da/spells/SGA_DRAW_FIRE"
+[records.fields]
+label = "SGA_DRAW_FIRE"
+name = "@saga-edition.f_draw_fire"
+spelldesc = "@saga-edition.a_draw_fire"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 123
+
+[[records]]
+record = "k1:2da/spells/SGA_HARMS_WAY"
+[records.fields]
+label = "SGA_HARMS_WAY"
+name = "@saga-edition.f_harms_way"
+spelldesc = "@saga-edition.a_harms_way"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 124
+
+[[records]]
+record = "k1:2da/spells/SGA_INDOMITABLE"
+[records.fields]
+label = "SGA_INDOMITABLE"
+name = "@saga-edition.f_indomitable"
+spelldesc = "@saga-edition.a_indomitable"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 125
+
+[[records]]
+record = "k1:2da/spells/SGA_TOTAL_CONCEALMENT"
+[records.fields]
+label = "SGA_TOTAL_CONCEALMENT"
+name = "@saga-edition.f_total_concealment"
+spelldesc = "@saga-edition.a_total_concealment"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_mistealth1"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 126
+
+[[records]]
+record = "k1:2da/spells/SGA_EXTREME_EFFORT"
+[records.fields]
+label = "SGA_EXTREME_EFFORT"
+name = "@saga-edition.f_extreme_effort"
+spelldesc = "@saga-edition.a_extreme_effort"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 127
+
+[[records]]
+record = "k1:2da/spells/SGA_SPRINT"
+[records.fields]
+label = "SGA_SPRINT"
+name = "@saga-edition.f_sprint"
+spelldesc = "@saga-edition.a_sprint"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_lreflexes"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 128
+
+[[records]]
+record = "k1:2da/spells/SGA_FOOLS_LUCK"
+[records.fields]
+label = "SGA_FOOLS_LUCK"
+name = "@saga-edition.f_fools_luck"
+spelldesc = "@saga-edition.a_fools_luck"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 129
+
+[[records]]
+record = "k1:2da/spells/SGA_KNACK"
+[records.fields]
+label = "SGA_KNACK"
+name = "@saga-edition.f_knack"
+spelldesc = "@saga-edition.a_knack"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 130
+
+[[records]]
+record = "k1:2da/spells/SGA_LUCKY_SHOT"
+[records.fields]
+label = "SGA_LUCKY_SHOT"
+name = "@saga-edition.f_lucky_shot"
+spelldesc = "@saga-edition.a_lucky_shot"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 131
+
+[[records]]
+record = "k1:2da/spells/SGA_DISRUPTIVE"
+[records.fields]
+label = "SGA_DISRUPTIVE"
+name = "@saga-edition.f_disruptive"
+spelldesc = "@saga-edition.a_disruptive"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 132
+
+[[records]]
+record = "k1:2da/spells/SGA_WALK_THE_LINE"
+[records.fields]
+label = "SGA_WALK_THE_LINE"
+name = "@saga-edition.f_walk_the_line"
+spelldesc = "@saga-edition.a_walk_the_line"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 133
+
+[[records]]
+record = "k1:2da/spells/SGA_HYPERDRIVEN"
+[records.fields]
+label = "SGA_HYPERDRIVEN"
+name = "@saga-edition.f_hyperdriven"
+spelldesc = "@saga-edition.a_hyperdriven"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 134
+
+[[records]]
+record = "k1:2da/spells/SGA_PRESENCE"
+[records.fields]
+label = "SGA_PRESENCE"
+name = "@saga-edition.f_presence"
+spelldesc = "@saga-edition.a_presence"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 135
+
+[[records]]
+record = "k1:2da/spells/SGA_DEMAND_SURRENDER"
+[records.fields]
+label = "SGA_DEMAND_SURRENDER"
+name = "@saga-edition.f_demand_surrender"
+spelldesc = "@saga-edition.a_demand_surrender"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 136
+
+[[records]]
+record = "k1:2da/spells/SGA_INSPIRE_HASTE"
+[records.fields]
+label = "SGA_INSPIRE_HASTE"
+name = "@saga-edition.f_inspire_haste"
+spelldesc = "@saga-edition.a_inspire_haste"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 137
+
+[[records]]
+record = "k1:2da/spells/SGA_COORDINATE"
+[records.fields]
+label = "SGA_COORDINATE"
+name = "@saga-edition.f_coordinate"
+spelldesc = "@saga-edition.a_coordinate"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 138
+
+[[records]]
+record = "k1:2da/spells/SGA_FEARLESS_LEADER"
+[records.fields]
+label = "SGA_FEARLESS_LEADER"
+name = "@saga-edition.f_fearless_leader"
+spelldesc = "@saga-edition.a_fearless_leader"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 139
+
+[[records]]
+record = "k1:2da/spells/SGA_RALLY"
+[records.fields]
+label = "SGA_RALLY"
+name = "@saga-edition.f_rally"
+spelldesc = "@saga-edition.a_rally"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 140
+
+[[records]]
+record = "k1:2da/spells/SGA_TRUST"
+[records.fields]
+label = "SGA_TRUST"
+name = "@saga-edition.f_trust"
+spelldesc = "@saga-edition.a_trust"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_knightmind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 141
+
+[[records]]
+record = "k1:2da/spells/SGA_SPONTANEOUS_SKILL"
+[records.fields]
+label = "SGA_SPONTANEOUS_SKILL"
+name = "@saga-edition.f_spontaneous_skill"
+spelldesc = "@saga-edition.a_spontaneous_skill"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gearhead03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 142
+
+[[records]]
+record = "k1:2da/spells/SGA_FAST_REPAIRS"
+[records.fields]
+label = "SGA_FAST_REPAIRS"
+name = "@saga-edition.f_fast_repairs"
+spelldesc = "@saga-edition.a_fast_repairs"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focrepair"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 143
+
+[[records]]
+record = "k1:2da/spells/SGA_QUICK_FIX"
+[records.fields]
+label = "SGA_QUICK_FIX"
+name = "@saga-edition.f_quick_fix"
+spelldesc = "@saga-edition.a_quick_fix"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gearhead01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 144
+
+[[records]]
+record = "k1:2da/spells/SGA_PERSONALIZED_MODIFICATIONS"
+[records.fields]
+label = "SGA_PERSONALIZED_MODIFICATIONS"
+name = "@saga-edition.f_personalized_modifications"
+spelldesc = "@saga-edition.a_personalized_modifications"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_weapprof03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 145
+
+[[records]]
+record = "k1:2da/spells/SGA_DECEPTIVE_SHOT"
+[records.fields]
+label = "SGA_DECEPTIVE_SHOT"
+name = "@saga-edition.f_deceptive_shot"
+spelldesc = "@saga-edition.a_deceptive_shot"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_sshot01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 146
+
+[[records]]
+record = "k1:2da/spells/SGA_RANGED_DISARM"
+[records.fields]
+label = "SGA_RANGED_DISARM"
+name = "@saga-edition.f_ranged_disarm"
+spelldesc = "@saga-edition.a_ranged_disarm"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_sshot02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 147
+
+[[records]]
+record = "k1:2da/spells/SGA_HUNTERS_TARGET"
+[records.fields]
+label = "SGA_HUNTERS_TARGET"
+name = "@saga-edition.f_hunters_target"
+spelldesc = "@saga-edition.a_hunters_target"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target08"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 148
+
+[[records]]
+record = "k1:2da/spells/SGA_ASSAULT_TACTICS"
+[records.fields]
+label = "SGA_ASSAULT_TACTICS"
+name = "@saga-edition.f_assault_tactics"
+spelldesc = "@saga-edition.a_assault_tactics"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target05"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 149
+
+[[records]]
+record = "k1:2da/spells/SGA_DEPLOYMENT_TACTICS"
+[records.fields]
+label = "SGA_DEPLOYMENT_TACTICS"
+name = "@saga-edition.f_deployment_tactics"
+spelldesc = "@saga-edition.a_deployment_tactics"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_droidac01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 150
+
+[[records]]
+record = "k1:2da/spells/SGA_FIELD_TACTICS"
+[records.fields]
+label = "SGA_FIELD_TACTICS"
+name = "@saga-edition.f_field_tactics"
+spelldesc = "@saga-edition.a_field_tactics"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_droidac02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 151
+
+[[records]]
+record = "k1:2da/spells/SGA_OUTMANEUVER"
+[records.fields]
+label = "SGA_OUTMANEUVER"
+name = "@saga-edition.f_outmaneuver"
+spelldesc = "@saga-edition.a_outmaneuver"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_droidac03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 152
+
+[[records]]
+record = "k1:2da/spells/SGA_SHIFT_DEFENSE_1"
+[records.fields]
+label = "SGA_SHIFT_DEFENSE_1"
+name = "@saga-edition.f_shift_defense_1"
+spelldesc = "@saga-edition.a_shift_defense_1"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 153
+
+[[records]]
+record = "k1:2da/spells/SGA_IMPEL_ALLY_1"
+[records.fields]
+label = "SGA_IMPEL_ALLY_1"
+name = "@saga-edition.f_impel_ally_1"
+spelldesc = "@saga-edition.a_impel_ally_1"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 154
+
+[[records]]
+record = "k1:2da/spells/SGA_IMPEL_ALLY_2"
+[records.fields]
+label = "SGA_IMPEL_ALLY_2"
+name = "@saga-edition.f_impel_ally_2"
+spelldesc = "@saga-edition.a_impel_ally_2"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mastermind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 155
+
+[[records]]
+record = "k1:2da/spells/SGA_SECOND_WIND"
+[records.fields]
+label = "SGA_SECOND_WIND"
+name = "@saga-edition.f_second_wind"
+spelldesc = "@saga-edition.a_second_wind"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_regenvp"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 156
+
+# The newer abilities and the new Force powers.
+
+[[records]]
+record = "k1:2da/spells/SGA_MIGHTY_SWING"
+[records.fields]
+label = "SGA_MIGHTY_SWING"
+name = "@saga-edition.f_mighty_swing"
+spelldesc = "@saga-edition.a_mighty_swing"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 157
+
+[[records]]
+record = "k1:2da/spells/SGA_FRIGHTENING_CLEAVE"
+[records.fields]
+label = "SGA_FRIGHTENING_CLEAVE"
+name = "@saga-edition.f_frightening_cleave"
+spelldesc = "@saga-edition.a_frightening_cleave"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 158
+
+[[records]]
+record = "k1:2da/spells/SGA_DOUBLE_ATTACK"
+[records.fields]
+label = "SGA_DOUBLE_ATTACK"
+name = "@saga-edition.f_double_attack"
+spelldesc = "@saga-edition.a_double_attack"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_flurry02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 159
+
+[[records]]
+record = "k1:2da/spells/SGA_TRIPLE_ATTACK"
+[records.fields]
+label = "SGA_TRIPLE_ATTACK"
+name = "@saga-edition.f_triple_attack"
+spelldesc = "@saga-edition.a_triple_attack"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_flurry03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 160
+
+[[records]]
+record = "k1:2da/spells/SGA_ACCELERATED_STRIKE"
+[records.fields]
+label = "SGA_ACCELERATED_STRIKE"
+name = "@saga-edition.f_accelerated_strike"
+spelldesc = "@saga-edition.a_accelerated_strike"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_flurry03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 161
+
+[[records]]
+record = "k1:2da/spells/SGA_HOBBLING_STRIKE"
+[records.fields]
+label = "SGA_HOBBLING_STRIKE"
+name = "@saga-edition.f_hobbling_strike"
+spelldesc = "@saga-edition.a_hobbling_strike"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_crtstrk02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 162
+
+[[records]]
+record = "k1:2da/spells/SGA_STAGGERING_ATTACK"
+[records.fields]
+label = "SGA_STAGGERING_ATTACK"
+name = "@saga-edition.f_staggering_attack"
+spelldesc = "@saga-edition.a_staggering_attack"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 163
+
+[[records]]
+record = "k1:2da/spells/SGA_IMPROVED_DISARM"
+[records.fields]
+label = "SGA_IMPROVED_DISARM"
+name = "@saga-edition.f_improved_disarm"
+spelldesc = "@saga-edition.a_improved_disarm"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_duel03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 164
+
+[[records]]
+record = "k1:2da/spells/SGA_FLECHETTE"
+[records.fields]
+label = "SGA_FLECHETTE"
+name = "@saga-edition.f_flechette"
+spelldesc = "@saga-edition.a_flechette"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_duel01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 165
+
+[[records]]
+record = "k1:2da/spells/SGA_WITHDRAWAL_STRIKE"
+[records.fields]
+label = "SGA_WITHDRAWAL_STRIKE"
+name = "@saga-edition.f_withdrawal_strike"
+spelldesc = "@saga-edition.a_withdrawal_strike"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_duel02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 166
+
+[[records]]
+record = "k1:2da/spells/SGA_KNOCK_HEADS"
+[records.fields]
+label = "SGA_KNOCK_HEADS"
+name = "@saga-edition.f_knock_heads"
+spelldesc = "@saga-edition.a_knock_heads"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 167
+
+[[records]]
+record = "k1:2da/spells/SGA_BANTHA_RUSH"
+[records.fields]
+label = "SGA_BANTHA_RUSH"
+name = "@saga-edition.f_bantha_rush"
+spelldesc = "@saga-edition.a_bantha_rush"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_wookieend"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 168
+
+[[records]]
+record = "k1:2da/spells/SGA_PIN"
+[records.fields]
+label = "SGA_PIN"
+name = "@saga-edition.f_pin"
+spelldesc = "@saga-edition.a_pin"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 169
+
+[[records]]
+record = "k1:2da/spells/SGA_CRUSH"
+[records.fields]
+label = "SGA_CRUSH"
+name = "@saga-edition.f_crush"
+spelldesc = "@saga-edition.a_crush"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 170
+
+[[records]]
+record = "k1:2da/spells/SGA_RANCOR_CRUSH"
+[records.fields]
+label = "SGA_RANCOR_CRUSH"
+name = "@saga-edition.f_rancor_crush"
+spelldesc = "@saga-edition.a_rancor_crush"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_wookieend"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 171
+
+[[records]]
+record = "k1:2da/spells/SGA_TRIP"
+[records.fields]
+label = "SGA_TRIP"
+name = "@saga-edition.f_trip"
+spelldesc = "@saga-edition.a_trip"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 172
+
+[[records]]
+record = "k1:2da/spells/SGA_POWERFUL_CHARGE"
+[records.fields]
+label = "SGA_POWERFUL_CHARGE"
+name = "@saga-edition.f_powerful_charge"
+spelldesc = "@saga-edition.a_powerful_charge"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_lreflexes"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 173
+
+[[records]]
+record = "k1:2da/spells/SGA_MANIACAL_CHARGE"
+[records.fields]
+label = "SGA_MANIACAL_CHARGE"
+name = "@saga-edition.f_maniacal_charge"
+spelldesc = "@saga-edition.a_maniacal_charge"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_wookieend"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 174
+
+[[records]]
+record = "k1:2da/spells/SGA_LIGHTNING_DRAW"
+[records.fields]
+label = "SGA_LIGHTNING_DRAW"
+name = "@saga-edition.f_lightning_draw"
+spelldesc = "@saga-edition.a_lightning_draw"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 175
+
+[[records]]
+record = "k1:2da/spells/SGA_COLLATERAL_DAMAGE"
+[records.fields]
+label = "SGA_COLLATERAL_DAMAGE"
+name = "@saga-edition.f_collateral_damage"
+spelldesc = "@saga-edition.a_collateral_damage"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 176
+
+[[records]]
+record = "k1:2da/spells/SGA_HYPERBLAZER"
+[records.fields]
+label = "SGA_HYPERBLAZER"
+name = "@saga-edition.f_hyperblazer"
+spelldesc = "@saga-edition.a_hyperblazer"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pshot02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 177
+
+[[records]]
+record = "k1:2da/spells/SGA_CHARGING_FIRE"
+[records.fields]
+label = "SGA_CHARGING_FIRE"
+name = "@saga-edition.f_charging_fire"
+spelldesc = "@saga-edition.a_charging_fire"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_ccombat01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 178
+
+[[records]]
+record = "k1:2da/spells/SGA_BURST_FIRE"
+[records.fields]
+label = "SGA_BURST_FIRE"
+name = "@saga-edition.f_burst_fire"
+spelldesc = "@saga-edition.a_burst_fire"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 179
+
+[[records]]
+record = "k1:2da/spells/SGA_SUPPRESSION_FIRE"
+[records.fields]
+label = "SGA_SUPPRESSION_FIRE"
+name = "@saga-edition.f_suppression_fire"
+spelldesc = "@saga-edition.a_suppression_fire"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 180
+
+[[records]]
+record = "k1:2da/spells/SGA_STRAFE"
+[records.fields]
+label = "SGA_STRAFE"
+name = "@saga-edition.f_strafe"
+spelldesc = "@saga-edition.a_strafe"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 181
+
+[[records]]
+record = "k1:2da/spells/SGA_ARTILLERY_SHOT"
+[records.fields]
+label = "SGA_ARTILLERY_SHOT"
+name = "@saga-edition.f_artillery_shot"
+spelldesc = "@saga-edition.a_artillery_shot"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pshot03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 182
+
+[[records]]
+record = "k1:2da/spells/SGA_DUCK_AND_COVER"
+[records.fields]
+label = "SGA_DUCK_AND_COVER"
+name = "@saga-edition.f_duck_and_cover"
+spelldesc = "@saga-edition.a_duck_and_cover"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_dodge02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 183
+
+[[records]]
+record = "k1:2da/spells/SGA_SLIPPERY_MANEUVER"
+[records.fields]
+label = "SGA_SLIPPERY_MANEUVER"
+name = "@saga-edition.f_slippery_maneuver"
+spelldesc = "@saga-edition.a_slippery_maneuver"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_dodge02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 184
+
+[[records]]
+record = "k1:2da/spells/SGA_BURST_OF_SPEED"
+[records.fields]
+label = "SGA_BURST_OF_SPEED"
+name = "@saga-edition.f_burst_of_speed"
+spelldesc = "@saga-edition.a_burst_of_speed"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_lreflexes"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 185
+
+[[records]]
+record = "k1:2da/spells/SGA_BRILLIANT_DEFENSE"
+[records.fields]
+label = "SGA_BRILLIANT_DEFENSE"
+name = "@saga-edition.f_brilliant_defense"
+spelldesc = "@saga-edition.a_brilliant_defense"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 186
+
+[[records]]
+record = "k1:2da/spells/SGA_DESPERATE_GAMBIT"
+[records.fields]
+label = "SGA_DESPERATE_GAMBIT"
+name = "@saga-edition.f_desperate_gambit"
+spelldesc = "@saga-edition.a_desperate_gambit"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 187
+
+[[records]]
+record = "k1:2da/spells/SGA_MEAT_SHIELD"
+[records.fields]
+label = "SGA_MEAT_SHIELD"
+name = "@saga-edition.f_meat_shield"
+spelldesc = "@saga-edition.a_meat_shield"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 188
+
+[[records]]
+record = "k1:2da/spells/SGA_INDOMITABLE_PERSONALITY"
+[records.fields]
+label = "SGA_INDOMITABLE_PERSONALITY"
+name = "@saga-edition.f_indomitable_personality"
+spelldesc = "@saga-edition.a_indomitable_personality"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 189
+
+[[records]]
+record = "k1:2da/spells/SGA_INTIMIDATOR"
+[records.fields]
+label = "SGA_INTIMIDATOR"
+name = "@saga-edition.f_intimidator"
+spelldesc = "@saga-edition.a_intimidator"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 190
+
+[[records]]
+record = "k1:2da/spells/SGA_DISTURBING_PRESENCE"
+[records.fields]
+label = "SGA_DISTURBING_PRESENCE"
+name = "@saga-edition.f_disturbing_presence"
+spelldesc = "@saga-edition.a_disturbing_presence"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 191
+
+[[records]]
+record = "k1:2da/spells/SGA_COORDINATED_ATTACK"
+[records.fields]
+label = "SGA_COORDINATED_ATTACK"
+name = "@saga-edition.f_coordinated_attack"
+spelldesc = "@saga-edition.a_coordinated_attack"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 192
+
+[[records]]
+record = "k1:2da/spells/SGA_COORDINATED_BARRAGE"
+[records.fields]
+label = "SGA_COORDINATED_BARRAGE"
+name = "@saga-edition.f_coordinated_barrage"
+spelldesc = "@saga-edition.a_coordinated_barrage"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target05"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 193
+
+[[records]]
+record = "k1:2da/spells/SGA_GRAZING_SHOT"
+[records.fields]
+label = "SGA_GRAZING_SHOT"
+name = "@saga-edition.f_grazing_shot"
+spelldesc = "@saga-edition.a_grazing_shot"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_rshot01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 194
+
+[[records]]
+record = "k1:2da/spells/SGA_STAY_UP"
+[records.fields]
+label = "SGA_STAY_UP"
+name = "@saga-edition.f_stay_up"
+spelldesc = "@saga-edition.a_stay_up"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_toughn02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 195
+
+[[records]]
+record = "k1:2da/spells/SGA_SURGICAL_EXPERTISE"
+[records.fields]
+label = "SGA_SURGICAL_EXPERTISE"
+name = "@saga-edition.f_surgical_expertise"
+spelldesc = "@saga-edition.a_surgical_expertise"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 196
+
+[[records]]
+record = "k1:2da/spells/SGA_EXPERIENCED_MEDIC"
+[records.fields]
+label = "SGA_EXPERIENCED_MEDIC"
+name = "@saga-edition.f_experienced_medic"
+spelldesc = "@saga-edition.a_experienced_medic"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 197
+
+[[records]]
+record = "k1:2da/spells/SGA_EXPERT_DROID_REPAIR"
+[records.fields]
+label = "SGA_EXPERT_DROID_REPAIR"
+name = "@saga-edition.f_expert_droid_repair"
+spelldesc = "@saga-edition.a_expert_droid_repair"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_droidup01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 198
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_READINESS"
+[records.fields]
+label = "SGA_FORCE_READINESS"
+name = "@saga-edition.f_force_readiness"
+spelldesc = "@saga-edition.a_force_readiness"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focboost"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 199
+
+[[records]]
+record = "k1:2da/spells/SGA_INSTINCTIVE_ATTACK"
+[records.fields]
+label = "SGA_INSTINCTIVE_ATTACK"
+name = "@saga-edition.f_instinctive_attack"
+spelldesc = "@saga-edition.a_instinctive_attack"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focsense"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 200
+
+[[records]]
+record = "k1:2da/spells/SGA_INSTINCTIVE_DEFENSE"
+[records.fields]
+label = "SGA_INSTINCTIVE_DEFENSE"
+name = "@saga-edition.f_instinctive_defense"
+spelldesc = "@saga-edition.a_instinctive_defense"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focsense"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 201
+
+[[records]]
+record = "k1:2da/spells/SGA_REPUBLIC_TRAINING"
+[records.fields]
+label = "SGA_REPUBLIC_TRAINING"
+name = "@saga-edition.f_republic_training"
+spelldesc = "@saga-edition.a_republic_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 202
+
+[[records]]
+record = "k1:2da/spells/SGA_SITH_TRAINING"
+[records.fields]
+label = "SGA_SITH_TRAINING"
+name = "@saga-edition.f_sith_training"
+spelldesc = "@saga-edition.a_sith_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 203
+
+[[records]]
+record = "k1:2da/spells/SGA_SEPARATIST_TRAINING"
+[records.fields]
+label = "SGA_SEPARATIST_TRAINING"
+name = "@saga-edition.f_separatist_training"
+spelldesc = "@saga-edition.a_separatist_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target04"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 204
+
+[[records]]
+record = "k1:2da/spells/SGA_OFFICER_TRAINING"
+[records.fields]
+label = "SGA_OFFICER_TRAINING"
+name = "@saga-edition.f_officer_training"
+spelldesc = "@saga-edition.a_officer_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 205
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_DISARM"
+[records.fields]
+label = "SGA_FORCE_DISARM"
+name = "@saga-edition.f_force_disarm"
+spelldesc = "@saga-edition.a_force_disarm"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_push"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 206
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_SLAM"
+[records.fields]
+label = "SGA_FORCE_SLAM"
+name = "@saga-edition.f_force_slam"
+spelldesc = "@saga-edition.a_force_slam"
+forcepoints = 30
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_wave"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 207
+
+[[records]]
+record = "k1:2da/spells/SGA_MOVE_OBJECT"
+[records.fields]
+label = "SGA_MOVE_OBJECT"
+name = "@saga-edition.f_move_object"
+spelldesc = "@saga-edition.a_move_object"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_push"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 208
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_BLAST"
+[records.fields]
+label = "SGA_FORCE_BLAST"
+name = "@saga-edition.f_force_blast"
+spelldesc = "@saga-edition.a_force_blast"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_push"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 209
+
+[[records]]
+record = "k1:2da/spells/SGA_REPULSE"
+[records.fields]
+label = "SGA_REPULSE"
+name = "@saga-edition.f_repulse"
+spelldesc = "@saga-edition.a_repulse"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_wave"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 210
+
+[[records]]
+record = "k1:2da/spells/SGA_KINETIC_COMBAT"
+[records.fields]
+label = "SGA_KINETIC_COMBAT"
+name = "@saga-edition.f_kinetic_combat"
+spelldesc = "@saga-edition.a_kinetic_combat"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 211
+
+[[records]]
+record = "k1:2da/spells/SGA_NEGATE_ENERGY"
+[records.fields]
+label = "SGA_NEGATE_ENERGY"
+name = "@saga-edition.f_negate_energy"
+spelldesc = "@saga-edition.a_negate_energy"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_resistenergy1"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 212
+
+[[records]]
+record = "k1:2da/spells/SGA_COMBUSTION"
+[records.fields]
+label = "SGA_COMBUSTION"
+name = "@saga-edition.f_combustion"
+spelldesc = "@saga-edition.a_combustion"
+forcepoints = 18
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_resistenergy1"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 213
+
+[[records]]
+record = "k1:2da/spells/SGA_CONVECTION"
+[records.fields]
+label = "SGA_CONVECTION"
+name = "@saga-edition.f_convection"
+spelldesc = "@saga-edition.a_convection"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_resistenergy1"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 214
+
+[[records]]
+record = "k1:2da/spells/SGA_CRYOKINESIS"
+[records.fields]
+label = "SGA_CRYOKINESIS"
+name = "@saga-edition.f_cryokinesis"
+spelldesc = "@saga-edition.a_cryokinesis"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_resistenergy1"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 215
+
+[[records]]
+record = "k1:2da/spells/SGA_TECHNOMETRY"
+[records.fields]
+label = "SGA_TECHNOMETRY"
+name = "@saga-edition.f_technometry"
+spelldesc = "@saga-edition.a_technometry"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_droiddisable"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 216
+
+[[records]]
+record = "k1:2da/spells/SGA_MALACIA"
+[records.fields]
+label = "SGA_MALACIA"
+name = "@saga-edition.f_malacia"
+spelldesc = "@saga-edition.a_malacia"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_affectmind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 217
+
+[[records]]
+record = "k1:2da/spells/SGA_OBSCURE"
+[records.fields]
+label = "SGA_OBSCURE"
+name = "@saga-edition.f_obscure"
+spelldesc = "@saga-edition.a_obscure"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_affectmind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 218
+
+[[records]]
+record = "k1:2da/spells/SGA_MORICHRO"
+[records.fields]
+label = "SGA_MORICHRO"
+name = "@saga-edition.f_morichro"
+spelldesc = "@saga-edition.a_morichro"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_dominate"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 219
+
+[[records]]
+record = "k1:2da/spells/SGA_BATTLE_STRIKE"
+[records.fields]
+label = "SGA_BATTLE_STRIKE"
+name = "@saga-edition.f_battle_strike"
+spelldesc = "@saga-edition.a_battle_strike"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 220
+
+[[records]]
+record = "k1:2da/spells/SGA_FARSEEING"
+[records.fields]
+label = "SGA_FARSEEING"
+name = "@saga-edition.f_farseeing"
+spelldesc = "@saga-edition.a_farseeing"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mindtrick"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 221
+
+[[records]]
+record = "k1:2da/spells/SGA_PRESCIENCE"
+[records.fields]
+label = "SGA_PRESCIENCE"
+name = "@saga-edition.f_prescience"
+spelldesc = "@saga-edition.a_prescience"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mindtrick"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 222
+
+[[records]]
+record = "k1:2da/spells/SGA_SHATTERPOINT"
+[records.fields]
+label = "SGA_SHATTERPOINT"
+name = "@saga-edition.f_shatterpoint"
+spelldesc = "@saga-edition.a_shatterpoint"
+forcepoints = 18
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mindtrick"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 223
+
+[[records]]
+record = "k1:2da/spells/SGA_SURGE"
+[records.fields]
+label = "SGA_SURGE"
+name = "@saga-edition.f_surge"
+spelldesc = "@saga-edition.a_surge"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_speedburst"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 224
+
+[[records]]
+record = "k1:2da/spells/SGA_CLOAK"
+[records.fields]
+label = "SGA_CLOAK"
+name = "@saga-edition.f_cloak"
+spelldesc = "@saga-edition.a_cloak"
+forcepoints = 30
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_forcebody01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 225
+
+[[records]]
+record = "k1:2da/spells/SGA_CRUCITORN"
+[records.fields]
+label = "SGA_CRUCITORN"
+name = "@saga-edition.f_crucitorn"
+spelldesc = "@saga-edition.a_crucitorn"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_forcebody01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 226
+
+[[records]]
+record = "k1:2da/spells/SGA_REBUKE"
+[records.fields]
+label = "SGA_REBUKE"
+name = "@saga-edition.f_rebuke"
+spelldesc = "@saga-edition.a_rebuke"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_resistforce"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 227
+
+[[records]]
+record = "k1:2da/spells/SGA_VITAL_TRANSFER"
+[records.fields]
+label = "SGA_VITAL_TRANSFER"
+name = "@saga-edition.f_vital_transfer"
+spelldesc = "@saga-edition.a_vital_transfer"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_heal"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 228
+
+[[records]]
+record = "k1:2da/spells/SGA_ENLIGHTEN"
+[records.fields]
+label = "SGA_ENLIGHTEN"
+name = "@saga-edition.f_enlighten"
+spelldesc = "@saga-edition.a_enlighten"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 229
+
+[[records]]
+record = "k1:2da/spells/SGA_INSPIRE"
+[records.fields]
+label = "SGA_INSPIRE"
+name = "@saga-edition.f_inspire"
+spelldesc = "@saga-edition.a_inspire"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_mind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 230
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_LIGHT"
+[records.fields]
+label = "SGA_FORCE_LIGHT"
+name = "@saga-edition.f_force_light"
+spelldesc = "@saga-edition.a_force_light"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_heal"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 231
+
+[[records]]
+record = "k1:2da/spells/SGA_HATRED"
+[records.fields]
+label = "SGA_HATRED"
+name = "@saga-edition.f_hatred"
+spelldesc = "@saga-edition.a_hatred"
+forcepoints = 25
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_fear"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 232
+
+[[records]]
+record = "k1:2da/spells/SGA_MEMORY_WALK"
+[records.fields]
+label = "SGA_MEMORY_WALK"
+name = "@saga-edition.f_memory_walk"
+spelldesc = "@saga-edition.a_memory_walk"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_horror"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 233
+
+[[records]]
+record = "k1:2da/spells/SGA_THOUGHT_BOMB"
+[records.fields]
+label = "SGA_THOUGHT_BOMB"
+name = "@saga-edition.f_thought_bomb"
+spelldesc = "@saga-edition.a_thought_bomb"
+forcepoints = 50
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_insanity"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 234
+
+[[records]]
+record = "k1:2da/spells/SGA_LIGHTNING_BURST"
+[records.fields]
+label = "SGA_LIGHTNING_BURST"
+name = "@saga-edition.f_lightning_burst"
+spelldesc = "@saga-edition.a_lightning_burst"
+forcepoints = 28
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lightning"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 235
+
+[[records]]
+record = "k1:2da/spells/SGA_CORRUPTION"
+[records.fields]
+label = "SGA_CORRUPTION"
+name = "@saga-edition.f_corruption"
+spelldesc = "@saga-edition.a_corruption"
+forcepoints = 18
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_affliction"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 236
+
+[[records]]
+record = "k1:2da/spells/SGA_DARK_RAGE"
+[records.fields]
+label = "SGA_DARK_RAGE"
+name = "@saga-edition.f_dark_rage"
+spelldesc = "@saga-edition.a_dark_rage"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_choke"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 237
+
+[[records]]
+record = "k1:2da/spells/SGA_SABER_SWARM"
+[records.fields]
+label = "SGA_SABER_SWARM"
+name = "@saga-edition.f_saber_swarm"
+spelldesc = "@saga-edition.a_saber_swarm"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 238
+
+[[records]]
+record = "k1:2da/spells/SGA_FALLING_AVALANCHE"
+[records.fields]
+label = "SGA_FALLING_AVALANCHE"
+name = "@saga-edition.f_falling_avalanche"
+spelldesc = "@saga-edition.a_falling_avalanche"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 239
+
+[[records]]
+record = "k1:2da/spells/SGA_SARLACC_SWEEP"
+[records.fields]
+label = "SGA_SARLACC_SWEEP"
+name = "@saga-edition.f_sarlacc_sweep"
+spelldesc = "@saga-edition.a_sarlacc_sweep"
+forcepoints = 18
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 240
+
+[[records]]
+record = "k1:2da/spells/SGA_DISARMING_SLASH"
+[records.fields]
+label = "SGA_DISARMING_SLASH"
+name = "@saga-edition.f_disarming_slash"
+spelldesc = "@saga-edition.a_disarming_slash"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 241
+
+[[records]]
+record = "k1:2da/spells/SGA_BARRIER_OF_BLADES"
+[records.fields]
+label = "SGA_BARRIER_OF_BLADES"
+name = "@saga-edition.f_barrier_of_blades"
+spelldesc = "@saga-edition.a_barrier_of_blades"
+forcepoints = 12
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_shield"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 242
+
+[[records]]
+record = "k1:2da/spells/SGA_CIRCLE_OF_SHELTER"
+[records.fields]
+label = "SGA_CIRCLE_OF_SHELTER"
+name = "@saga-edition.f_circle_of_shelter"
+spelldesc = "@saga-edition.a_circle_of_shelter"
+forcepoints = 20
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_shield"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 243
+
+[[records]]
+record = "k1:2da/spells/SGA_MAKASHI_RIPOSTE"
+[records.fields]
+label = "SGA_MAKASHI_RIPOSTE"
+name = "@saga-edition.f_makashi_riposte"
+spelldesc = "@saga-edition.a_makashi_riposte"
+forcepoints = 14
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_shield"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 244
+
+[[records]]
+record = "k1:2da/spells/SGA_GUARDIAN_STRIKE"
+[records.fields]
+label = "SGA_GUARDIAN_STRIKE"
+name = "@saga-edition.f_guardian_strike"
+spelldesc = "@saga-edition.a_guardian_strike"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_jediac02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 245
+
+[[records]]
+record = "k1:2da/spells/SGA_ADVERSARY_LORE"
+[records.fields]
+label = "SGA_ADVERSARY_LORE"
+name = "@saga-edition.f_adversary_lore"
+spelldesc = "@saga-edition.a_adversary_lore"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_focsense"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 246
+
+[[records]]
+record = "k1:2da/spells/SGA_RIPOSTE"
+[records.fields]
+label = "SGA_RIPOSTE"
+name = "@saga-edition.f_riposte"
+spelldesc = "@saga-edition.a_riposte"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_duel02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 247
+
+[[records]]
+record = "k1:2da/spells/SGA_BATTLE_COMMANDER"
+[records.fields]
+label = "SGA_BATTLE_COMMANDER"
+name = "@saga-edition.f_battle_commander"
+spelldesc = "@saga-edition.a_battle_commander"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 248
+
+[[records]]
+record = "k1:2da/spells/SGA_DEFENSIVE_CIRCLE"
+[records.fields]
+label = "SGA_DEFENSIVE_CIRCLE"
+name = "@saga-edition.f_defensive_circle"
+spelldesc = "@saga-edition.a_defensive_circle"
+forcepoints = 15
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 249
+
+[[records]]
+record = "k1:2da/spells/SGA_FORCE_REVIVE"
+[records.fields]
+label = "SGA_FORCE_REVIVE"
+name = "@saga-edition.f_force_revive"
+spelldesc = "@saga-edition.a_force_revive"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 250
+
+[[records]]
+record = "k1:2da/spells/SGA_SOOTHE"
+[records.fields]
+label = "SGA_SOOTHE"
+name = "@saga-edition.f_soothe"
+spelldesc = "@saga-edition.a_soothe"
+forcepoints = 10
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 251
+
+[[records]]
+record = "k1:2da/spells/SGA_AT_PEACE"
+[records.fields]
+label = "SGA_AT_PEACE"
+name = "@saga-edition.f_at_peace"
+spelldesc = "@saga-edition.a_at_peace"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 252
+
+[[records]]
+record = "k1:2da/spells/SGA_SURGE_OF_LIGHT"
+[records.fields]
+label = "SGA_SURGE_OF_LIGHT"
+name = "@saga-edition.f_surge_of_light"
+spelldesc = "@saga-edition.a_surge_of_light"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 253
+
+[[records]]
+record = "k1:2da/spells/SGA_MANIFEST_SPIRIT"
+[records.fields]
+label = "SGA_MANIFEST_SPIRIT"
+name = "@saga-edition.f_manifest_spirit"
+spelldesc = "@saga-edition.a_manifest_spirit"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_knightmind"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 254
+
+[[records]]
+record = "k1:2da/spells/SGA_COMBINED_FIRE"
+[records.fields]
+label = "SGA_COMBINED_FIRE"
+name = "@saga-edition.f_combined_fire"
+spelldesc = "@saga-edition.a_combined_fire"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 255
+
+[[records]]
+record = "k1:2da/spells/SGA_COMRADES_IN_ARMS"
+[records.fields]
+label = "SGA_COMRADES_IN_ARMS"
+name = "@saga-edition.f_comrades_in_arms"
+spelldesc = "@saga-edition.a_comrades_in_arms"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 256
+
+[[records]]
+record = "k1:2da/spells/SGA_PHALANX"
+[records.fields]
+label = "SGA_PHALANX"
+name = "@saga-edition.f_phalanx"
+spelldesc = "@saga-edition.a_phalanx"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 257
+
+[[records]]
+record = "k1:2da/spells/SGA_MANDALORIAN_ADVANCE"
+[records.fields]
+label = "SGA_MANDALORIAN_ADVANCE"
+name = "@saga-edition.f_mandalorian_advance"
+spelldesc = "@saga-edition.a_mandalorian_advance"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 258
+
+[[records]]
+record = "k1:2da/spells/SGA_MANDALORIAN_FEROCITY"
+[records.fields]
+label = "SGA_MANDALORIAN_FEROCITY"
+name = "@saga-edition.f_mandalorian_ferocity"
+spelldesc = "@saga-edition.a_mandalorian_ferocity"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 259
+
+[[records]]
+record = "k1:2da/spells/SGA_MANDALORIAN_GLORY"
+[records.fields]
+label = "SGA_MANDALORIAN_GLORY"
+name = "@saga-edition.f_mandalorian_glory"
+spelldesc = "@saga-edition.a_mandalorian_glory"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_ironwill"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 260
+
+[[records]]
+record = "k1:2da/spells/SGA_FADE_AWAY"
+[records.fields]
+label = "SGA_FADE_AWAY"
+name = "@saga-edition.f_fade_away"
+spelldesc = "@saga-edition.a_fade_away"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_dodge02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 261
+
+[[records]]
+record = "k1:2da/spells/SGA_FIND_OPENINGS"
+[records.fields]
+label = "SGA_FIND_OPENINGS"
+name = "@saga-edition.f_find_openings"
+spelldesc = "@saga-edition.a_find_openings"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 262
+
+[[records]]
+record = "k1:2da/spells/SGA_TRICK_STEP"
+[records.fields]
+label = "SGA_TRICK_STEP"
+name = "@saga-edition.f_trick_step"
+spelldesc = "@saga-edition.a_trick_step"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_scdac01"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 263
+
+[[records]]
+record = "k1:2da/spells/SGA_DEMORALIZING_DEFENSE"
+[records.fields]
+label = "SGA_DEMORALIZING_DEFENSE"
+name = "@saga-edition.f_demoralizing_defense"
+spelldesc = "@saga-edition.a_demoralizing_defense"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_finesse02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 264
+
+[[records]]
+record = "k1:2da/spells/SGA_PERSONAL_AFFRONT"
+[records.fields]
+label = "SGA_PERSONAL_AFFRONT"
+name = "@saga-edition.f_personal_affront"
+spelldesc = "@saga-edition.a_personal_affront"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_finesse02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 265
+
+# Feats and talents without an ability, for which feat.2da has no room. They stand in the list of powers with their name.
+
+[[records]]
+record = "k1:2da/spells/SGF_SUPERIOR_TECH"
+[records.fields]
+label = "SGF_SUPERIOR_TECH"
+name = "@saga-edition.f_superior_tech"
+spelldesc = "@saga-edition.d_superior_tech"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_weapprof03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_QUICK_SKILL"
+[records.fields]
+label = "SGF_QUICK_SKILL"
+name = "@saga-edition.f_quick_skill"
+spelldesc = "@saga-edition.d_quick_skill"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_gearhead03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_SCAVENGER"
+[records.fields]
+label = "SGF_SCAVENGER"
+name = "@saga-edition.f_scavenger"
+spelldesc = "@saga-edition.d_scavenger"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_gearhead01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FRIENDS_IN_LOW_PLACES"
+[records.fields]
+label = "SGF_FRIENDS_IN_LOW_PLACES"
+name = "@saga-edition.f_friends_in_low_places"
+spelldesc = "@saga-edition.d_friends_in_low_places"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_empathy03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_SILVER_TONGUE"
+[records.fields]
+label = "SGF_SILVER_TONGUE"
+name = "@saga-edition.f_silver_tongue"
+spelldesc = "@saga-edition.d_silver_tongue"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_empathy01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT1"
+[records.fields]
+label = "SGF_FT1"
+name = "@saga-edition.f_ft1"
+spelldesc = "@saga-edition.d_ft1"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT2"
+[records.fields]
+label = "SGF_FT2"
+name = "@saga-edition.f_ft2"
+spelldesc = "@saga-edition.d_ft2"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT3"
+[records.fields]
+label = "SGF_FT3"
+name = "@saga-edition.f_ft3"
+spelldesc = "@saga-edition.d_ft3"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT4"
+[records.fields]
+label = "SGF_FT4"
+name = "@saga-edition.f_ft4"
+spelldesc = "@saga-edition.d_ft4"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT5"
+[records.fields]
+label = "SGF_FT5"
+name = "@saga-edition.f_ft5"
+spelldesc = "@saga-edition.d_ft5"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FT6"
+[records.fields]
+label = "SGF_FT6"
+name = "@saga-edition.f_ft6"
+spelldesc = "@saga-edition.d_ft6"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FORCE_BOON"
+[records.fields]
+label = "SGF_FORCE_BOON"
+name = "@saga-edition.f_force_boon"
+spelldesc = "@saga-edition.d_force_boon"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focboost"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_STRONG_IN_THE_FORCE"
+[records.fields]
+label = "SGF_STRONG_IN_THE_FORCE"
+name = "@saga-edition.f_strong_in_the_force"
+spelldesc = "@saga-edition.d_strong_in_the_force"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focboost"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FORCEFUL_RECOVERY"
+[records.fields]
+label = "SGF_FORCEFUL_RECOVERY"
+name = "@saga-edition.f_forceful_recovery"
+spelldesc = "@saga-edition.d_forceful_recovery"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focboost"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_EXOTIC_PROFICIENCY"
+[records.fields]
+label = "SGF_EXOTIC_PROFICIENCY"
+name = "@saga-edition.f_exotic_proficiency"
+spelldesc = "@saga-edition.d_exotic_proficiency"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_weapprof04"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_REBEL_TRAINING"
+[records.fields]
+label = "SGF_REBEL_TRAINING"
+name = "@saga-edition.f_rebel_training"
+spelldesc = "@saga-edition.d_rebel_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "if_target01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_MANDALORIAN_TRAINING"
+[records.fields]
+label = "SGF_MANDALORIAN_TRAINING"
+name = "@saga-edition.f_mandalorian_training"
+spelldesc = "@saga-edition.d_mandalorian_training"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_ironwill"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_RAPPORT"
+[records.fields]
+label = "SGF_RAPPORT"
+name = "@saga-edition.f_rapport"
+spelldesc = "@saga-edition.d_rapport"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_empathy01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_LEADER_OF_DROIDS"
+[records.fields]
+label = "SGF_LEADER_OF_DROIDS"
+name = "@saga-edition.f_leader_of_droids"
+spelldesc = "@saga-edition.d_leader_of_droids"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_droidup01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_KNOW_WEAKNESS"
+[records.fields]
+label = "SGF_KNOW_WEAKNESS"
+name = "@saga-edition.f_know_weakness"
+spelldesc = "@saga-edition.d_know_weakness"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_focsense"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FORCE_OF_WILL"
+[records.fields]
+label = "SGF_FORCE_OF_WILL"
+name = "@saga-edition.f_force_of_will"
+spelldesc = "@saga-edition.d_force_of_will"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_ironwill"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_HEALING_BOOST"
+[records.fields]
+label = "SGF_HEALING_BOOST"
+name = "@saga-edition.f_healing_boost"
+spelldesc = "@saga-edition.d_healing_boost"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_empathy02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_FOCUSED_ATTACK"
+[records.fields]
+label = "SGF_FOCUSED_ATTACK"
+name = "@saga-edition.f_focused_attack"
+spelldesc = "@saga-edition.d_focused_attack"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "ip_lsthrow"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_GUARDIAN_SPIRIT"
+[records.fields]
+label = "SGF_GUARDIAN_SPIRIT"
+name = "@saga-edition.f_guardian_spirit"
+spelldesc = "@saga-edition.d_guardian_spirit"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "ip_mind"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_AMBUSH_SPECIALIST"
+[records.fields]
+label = "SGF_AMBUSH_SPECIALIST"
+name = "@saga-edition.f_ambush_specialist"
+spelldesc = "@saga-edition.d_ambush_specialist"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_DESTRUCTIVE_AMBUSHER"
+[records.fields]
+label = "SGF_DESTRUCTIVE_AMBUSHER"
+name = "@saga-edition.f_destructive_ambusher"
+spelldesc = "@saga-edition.d_destructive_ambusher"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_DIRTY_FIGHTING"
+[records.fields]
+label = "SGF_DIRTY_FIGHTING"
+name = "@saga-edition.f_dirty_fighting"
+spelldesc = "@saga-edition.d_dirty_fighting"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_scdac03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_RUTHLESS"
+[records.fields]
+label = "SGF_RUTHLESS"
+name = "@saga-edition.f_ruthless"
+spelldesc = "@saga-edition.d_ruthless"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_scdac03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_MERCENARYS_GRIT"
+[records.fields]
+label = "SGF_MERCENARYS_GRIT"
+name = "@saga-edition.f_mercenarys_grit"
+spelldesc = "@saga-edition.d_mercenarys_grit"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_toughn02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_AGGRESSIVE_SURGE"
+[records.fields]
+label = "SGF_AGGRESSIVE_SURGE"
+name = "@saga-edition.f_aggressive_surge"
+spelldesc = "@saga-edition.d_aggressive_surge"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "if_regenvp"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_ADVANTAGEOUS_OPENING"
+[records.fields]
+label = "SGF_ADVANTAGEOUS_OPENING"
+name = "@saga-edition.f_advantageous_opening"
+spelldesc = "@saga-edition.d_advantageous_opening"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak01"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_RETRIBUTION"
+[records.fields]
+label = "SGF_RETRIBUTION"
+name = "@saga-edition.f_retribution"
+spelldesc = "@saga-edition.d_retribution"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_VINDICATION"
+[records.fields]
+label = "SGF_VINDICATION"
+name = "@saga-edition.f_vindication"
+spelldesc = "@saga-edition.d_vindication"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_RISK_FOR_REWARD"
+[records.fields]
+label = "SGF_RISK_FOR_REWARD"
+name = "@saga-edition.f_risk_for_reward"
+spelldesc = "@saga-edition.d_risk_for_reward"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_scdac03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_MURDEROUS_ARTS_1"
+[records.fields]
+label = "SGF_MURDEROUS_ARTS_1"
+name = "@saga-edition.f_murderous_arts_1"
+spelldesc = "@saga-edition.d_murderous_arts_1"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sneak02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_SNIPING_ASSASSIN"
+[records.fields]
+label = "SGF_SNIPING_ASSASSIN"
+name = "@saga-edition.f_sniping_assassin"
+spelldesc = "@saga-edition.d_sniping_assassin"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "i_sshot03"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGF_NOBLE_FENCING"
+[records.fields]
+label = "SGF_NOBLE_FENCING"
+name = "@saga-edition.f_noble_fencing"
+spelldesc = "@saga-edition.d_noble_fencing"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+iconresref = "if_finesse02"
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+# How many feats and powers a character had before this mod counted them, as the bits of two
+# numbers, whether it has counted them, and how many feats of a class list a point for any feat paid for.
+
+[[records]]
+record = "k1:2da/spells/SGN_FEATS_1"
+[records.fields]
+label = "SGN_FEATS_1"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_FEATS_2"
+[records.fields]
+label = "SGN_FEATS_2"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_FEATS_4"
+[records.fields]
+label = "SGN_FEATS_4"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_FEATS_8"
+[records.fields]
+label = "SGN_FEATS_8"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGA_CREATE_COVER"
+[records.fields]
+label = "SGA_CREATE_COVER"
+name = "@saga-edition.f_create_cover"
+spelldesc = "@saga-edition.a_create_cover"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_gstance"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 277
+
+[[records]]
+record = "k1:2da/spells/SGN_POWERS_1"
+[records.fields]
+label = "SGN_POWERS_1"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_POWERS_2"
+[records.fields]
+label = "SGN_POWERS_2"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_POWERS_4"
+[records.fields]
+label = "SGN_POWERS_4"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_POWERS_8"
+[records.fields]
+label = "SGN_POWERS_8"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_POWERS_16"
+[records.fields]
+label = "SGN_POWERS_16"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGA_MASTER_OF_MOVEMENT"
+[records.fields]
+label = "SGA_MASTER_OF_MOVEMENT"
+name = "@saga-edition.f_master_of_movement"
+spelldesc = "@saga-edition.a_master_of_movement"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_jump03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 276
+
+[[records]]
+record = "k1:2da/spells/SGN_COUNTED"
+[records.fields]
+label = "SGN_COUNTED"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_ANY_1"
+[records.fields]
+label = "SGN_ANY_1"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGN_ANY_2"
+[records.fields]
+label = "SGN_ANY_2"
+name = "@saga-edition.f_kept"
+spelldesc = "@saga-edition.d_kept"
+forcepoints = 0
+goodevil = "-"
+usertype = 2
+guardian = -1
+consular = -1
+sentinel = -1
+range = "P"
+conjtime = 0
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+
+[[records]]
+record = "k1:2da/spells/SGA_MEDICAL_SECRET"
+[records.fields]
+label = "SGA_MEDICAL_SECRET"
+name = "@saga-edition.f_medical_secret"
+spelldesc = "@saga-edition.a_medical_secret"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_empathy03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 275
+
+[[records]]
+record = "k1:2da/spells/SGA_VETERAN_PRIVATEER"
+[records.fields]
+label = "SGA_VETERAN_PRIVATEER"
+name = "@saga-edition.f_veteran_privateer"
+spelldesc = "@saga-edition.a_veteran_privateer"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_pattack02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 274
+
+[[records]]
+record = "k1:2da/spells/SGA_UNARMED_STUN"
+[records.fields]
+label = "SGA_UNARMED_STUN"
+name = "@saga-edition.f_unarmed_stun"
+spelldesc = "@saga-edition.a_unarmed_stun"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_unarmspec02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 273
+
+[[records]]
+record = "k1:2da/spells/SGA_UNFLINCHING"
+[records.fields]
+label = "SGA_UNFLINCHING"
+name = "@saga-edition.f_unflinching"
+spelldesc = "@saga-edition.a_unflinching"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_toughn02"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 272
+
+[[records]]
+record = "k1:2da/spells/SGA_TARGETED_SUSPECT"
+[records.fields]
+label = "SGA_TARGETED_SUSPECT"
+name = "@saga-edition.f_targeted_suspect"
+spelldesc = "@saga-edition.a_targeted_suspect"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target06"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 271
+
+[[records]]
+record = "k1:2da/spells/SGA_EXECUTIVE_LEADERSHIP"
+[records.fields]
+label = "SGA_EXECUTIVE_LEADERSHIP"
+name = "@saga-edition.f_executive_leadership"
+spelldesc = "@saga-edition.a_executive_leadership"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_battlemed"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 270
+
+[[records]]
+record = "k1:2da/spells/SGA_FAMILIAR_FOE"
+[records.fields]
+label = "SGA_FAMILIAR_FOE"
+name = "@saga-edition.f_familiar_foe"
+spelldesc = "@saga-edition.a_familiar_foe"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "if_target08"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 266
+
+[[records]]
+record = "k1:2da/spells/SGA_DELAY_DAMAGE"
+[records.fields]
+label = "SGA_DELAY_DAMAGE"
+name = "@saga-edition.f_delay_damage"
+spelldesc = "@saga-edition.a_delay_damage"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "i_toughn03"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 267
+
+[[records]]
+record = "k1:2da/spells/SGA_SERENITY"
+[records.fields]
+label = "SGA_SERENITY"
+name = "@saga-edition.f_serenity"
+spelldesc = "@saga-edition.a_serenity"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_lsthrow"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 268
+
+[[records]]
+record = "k1:2da/spells/SGA_TEMPTATION"
+[records.fields]
+label = "SGA_TEMPTATION"
+name = "@saga-edition.f_temptation"
+spelldesc = "@saga-edition.a_temptation"
+forcepoints = 0
+goodevil = "-"
+usertype = 1
+guardian = -1
+consular = -1
+sentinel = -1
+iconresref = "ip_choke"
+range = "P"
+impactscript = "sge_act"
+conjtime = 40
+casttime = 0
+catchtime = 0
+hostilesetting = 0
+itemtargeting = 0
+exclusion = "0x00"
+requireitemmask = "0x0000"
+forbiditemmask = "0x0000"
+pips = 1
+forcefriendly = 269

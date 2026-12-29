@@ -1,0 +1,861 @@
+[mod]
+id = "saga-edition"
+name = "Saga Edition Rules (KOTOR I)"
+version = "1.1.0"
+game = "k1"
+engine_api = "0.3"
+description = "Brings rules of Star Wars Saga Edition to KOTOR: the condition track, defenses that grow with the level, the second wind, talents and feats, the noble, and all classes of the book, with a choice at every level."
+authors = ["Danie"]
+redistributable = false
+
+[capabilities]
+rules = true
+assets = true
+wasm = true
+view_wasm = true
+components = true
+inputs = true
+ui = true
+
+[components.saga]
+size = 32
+sync = "all_peers"
+places = []
+
+[components.talents]
+max = 384
+sync = "authority_only"
+places = []
+
+[components.careers]
+max = 124
+sync = "authority_only"
+places = []
+
+[wasm]
+module = "rules.wasm"
+rows = [
+    "feat.SGE_IMPROVED_DEFENSES",
+    "feat.SGE_WAS_SOLDIER",
+    "feat.SGE_FORCE_PERSUASION",
+    "spells.SGE_CLASS_MENU",
+    "spells.SGE_LEARN",
+    "spells.SGE_DO",
+    "spells.SGA_RESILIENCE",
+    "classes.SGE_NOBLE",
+    "feat.SGE_TECH_SPECIALIST",
+    "spells.SGA_TEMPTATION",
+]
+
+[wasm.hooks]
+kjk_on_damage = 100
+kjk_on_action = 0
+kjk_tick = 0
+kjk_component_tick = 0
+kjk_move_tick = 0
+
+[view_wasm]
+module = "view.wasm"
+priority = 0
+components = ["saga-edition:saga", "kjk.kotor.classic_rtwp:rtwp_hud_sync"]
+notices = ["saga-edition"]
+targets = ["saga-edition"]
+
+[inputs.class_menu]
+name = "Start a character over"
+default_key = "Semicolon"
+kind = "action"
+tag = 3
+
+# The mod presses this one itself, four times a second. It has no key.
+[inputs.saga_pulse]
+name = "Saga Edition (used by the mod)"
+kind = "action"
+tag = 1
+
+# And this one about twelve times a second: the moves of the abilities.
+[inputs.saga_beat]
+name = "Saga Edition: moves (used by the mod)"
+kind = "action"
+tag = 2
+
+[inputs.learn]
+name = "Talents: learn (used by the mod)"
+kind = "action"
+tag = 5
+pause_policy = "run_zero_dt"
+
+# The buttons of the talent menu. They have no keys.
+[inputs.ui_open]
+name = "Talents: open (used by the mod)"
+kind = "action"
+tag = 10
+pause_policy = "run_zero_dt"
+
+[inputs.ui_close]
+name = "Talents: back (used by the mod)"
+kind = "action"
+tag = 11
+pause_policy = "run_zero_dt"
+
+[inputs.ui_learn]
+name = "Talents: learn button (used by the mod)"
+kind = "action"
+tag = 12
+pause_policy = "run_zero_dt"
+
+[inputs.ui_stats]
+name = "Stats: open (used by the mod)"
+kind = "action"
+tag = 13
+pause_policy = "run_zero_dt"
+
+[inputs.ui_feats]
+name = "Feats: open (used by the mod)"
+kind = "action"
+tag = 14
+pause_policy = "run_zero_dt"
+
+[inputs.ui_powers]
+name = "Force powers: open (used by the mod)"
+kind = "action"
+tag = 15
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree8]
+name = "Talents: tree 9 (used by the mod)"
+kind = "action"
+tag = 58
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree9]
+name = "Talents: tree 10 (used by the mod)"
+kind = "action"
+tag = 59
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree10]
+name = "Talents: tree 11 (used by the mod)"
+kind = "action"
+tag = 60
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree11]
+name = "Talents: tree 12 (used by the mod)"
+kind = "action"
+tag = 61
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree12]
+name = "Talents: tree 13 (used by the mod)"
+kind = "action"
+tag = 62
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree13]
+name = "Talents: tree 14 (used by the mod)"
+kind = "action"
+tag = 63
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree14]
+name = "Talents: tree 15 (used by the mod)"
+kind = "action"
+tag = 64
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree15]
+name = "Talents: tree 16 (used by the mod)"
+kind = "action"
+tag = 65
+pause_policy = "run_zero_dt"
+
+[inputs.ui_who0]
+name = "Talents: party member 1 (used by the mod)"
+kind = "action"
+tag = 66
+pause_policy = "run_zero_dt"
+
+[inputs.ui_who1]
+name = "Talents: party member 2 (used by the mod)"
+kind = "action"
+tag = 67
+pause_policy = "run_zero_dt"
+
+[inputs.ui_who2]
+name = "Talents: party member 3 (used by the mod)"
+kind = "action"
+tag = 68
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab0]
+name = "Talents: class 1 (used by the mod)"
+kind = "action"
+tag = 20
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab1]
+name = "Talents: class 2 (used by the mod)"
+kind = "action"
+tag = 21
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab2]
+name = "Talents: class 3 (used by the mod)"
+kind = "action"
+tag = 22
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab3]
+name = "Talents: class 4 (used by the mod)"
+kind = "action"
+tag = 23
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab4]
+name = "Talents: class 5 (used by the mod)"
+kind = "action"
+tag = 24
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree0]
+name = "Talents: tree 1 (used by the mod)"
+kind = "action"
+tag = 50
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree1]
+name = "Talents: tree 2 (used by the mod)"
+kind = "action"
+tag = 51
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree2]
+name = "Talents: tree 3 (used by the mod)"
+kind = "action"
+tag = 52
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree3]
+name = "Talents: tree 4 (used by the mod)"
+kind = "action"
+tag = 53
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree4]
+name = "Talents: tree 5 (used by the mod)"
+kind = "action"
+tag = 54
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree5]
+name = "Talents: tree 6 (used by the mod)"
+kind = "action"
+tag = 55
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree6]
+name = "Talents: tree 7 (used by the mod)"
+kind = "action"
+tag = 56
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tree7]
+name = "Talents: tree 8 (used by the mod)"
+kind = "action"
+tag = 57
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab5]
+name = "Talents: class 6 (used by the mod)"
+kind = "action"
+tag = 25
+pause_policy = "run_zero_dt"
+
+[inputs.ui_tab6]
+name = "Talents: class 7 (used by the mod)"
+kind = "action"
+tag = 26
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot0]
+name = "Talents: talent 1 (used by the mod)"
+kind = "action"
+tag = 30
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot1]
+name = "Talents: talent 2 (used by the mod)"
+kind = "action"
+tag = 31
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot2]
+name = "Talents: talent 3 (used by the mod)"
+kind = "action"
+tag = 32
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot3]
+name = "Talents: talent 4 (used by the mod)"
+kind = "action"
+tag = 33
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot4]
+name = "Talents: talent 5 (used by the mod)"
+kind = "action"
+tag = 34
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot5]
+name = "Talents: talent 6 (used by the mod)"
+kind = "action"
+tag = 35
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot6]
+name = "Talents: talent 7 (used by the mod)"
+kind = "action"
+tag = 36
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot7]
+name = "Talents: talent 8 (used by the mod)"
+kind = "action"
+tag = 37
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot8]
+name = "Talents: talent 9 (used by the mod)"
+kind = "action"
+tag = 38
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot9]
+name = "Talents: talent 10 (used by the mod)"
+kind = "action"
+tag = 39
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot10]
+name = "Talents: talent 11 (used by the mod)"
+kind = "action"
+tag = 40
+pause_policy = "run_zero_dt"
+
+[inputs.ui_slot11]
+name = "Talents: talent 12 (used by the mod)"
+kind = "action"
+tag = 41
+pause_policy = "run_zero_dt"
+
+# <level>
+[inputs.ui_tab7]
+name = "Level up: page 8 (used by the mod)"
+kind = "action"
+tag = 27
+pause_policy = "run_zero_dt"
+
+[inputs.ui_level]
+name = "Level up: choose a class (used by the mod)"
+kind = "action"
+tag = 90
+pause_policy = "run_zero_dt"
+
+[inputs.ui_next0]
+name = "Level up: other character 1 (used by the mod)"
+kind = "action"
+tag = 91
+pause_policy = "run_zero_dt"
+
+[inputs.ui_next1]
+name = "Level up: other character 2 (used by the mod)"
+kind = "action"
+tag = 92
+pause_policy = "run_zero_dt"
+
+[inputs.ui_poll]
+name = "Level up: has the level come (used by the mod)"
+kind = "action"
+tag = 93
+pause_policy = "run_zero_dt"
+
+[inputs.ui_home]
+name = "Level up: the menu closed (used by the mod)"
+kind = "action"
+tag = 94
+pause_policy = "run_zero_dt"
+
+[inputs.ui_take]
+name = "Level up: take this class (used by the mod)"
+kind = "action"
+tag = 95
+pause_policy = "run_zero_dt"
+
+[inputs.pick]
+name = "Level up: the class (used by the mod)"
+kind = "action"
+tag = 96
+pause_policy = "run_zero_dt"
+
+[inputs.ui_keep]
+name = "Level up: go on with the class (used by the mod)"
+kind = "action"
+tag = 97
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fight]
+name = "Level up: the last fight (used by the mod)"
+kind = "action"
+tag = 98
+pause_policy = "run_zero_dt"
+
+[inputs.name]
+name = "Level up: the name of a fighter (used by the mod)"
+kind = "action"
+tag = 99
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fmore]
+name = "Level up: more fighters (used by the mod)"
+kind = "action"
+tag = 173
+pause_policy = "run_zero_dt"
+
+[inputs.ui_up]
+name = "Level up: earlier attacks (used by the mod)"
+kind = "action"
+tag = 174
+pause_policy = "run_zero_dt"
+
+[inputs.ui_down]
+name = "Level up: later attacks (used by the mod)"
+kind = "action"
+tag = 175
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class0]
+name = "Level up: Soldier (used by the mod)"
+kind = "action"
+tag = 100
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class1]
+name = "Level up: Scout (used by the mod)"
+kind = "action"
+tag = 101
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class2]
+name = "Level up: Scoundrel (used by the mod)"
+kind = "action"
+tag = 102
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class3]
+name = "Level up: Noble (used by the mod)"
+kind = "action"
+tag = 103
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class4]
+name = "Level up: Technician (used by the mod)"
+kind = "action"
+tag = 104
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class5]
+name = "Level up: Jedi Guardian (used by the mod)"
+kind = "action"
+tag = 105
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class6]
+name = "Level up: Jedi Consular (used by the mod)"
+kind = "action"
+tag = 106
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class7]
+name = "Level up: Jedi Sentinel (used by the mod)"
+kind = "action"
+tag = 107
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class8]
+name = "Level up: Ace Pilot (used by the mod)"
+kind = "action"
+tag = 108
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class9]
+name = "Level up: Bounty Hunter (used by the mod)"
+kind = "action"
+tag = 109
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class10]
+name = "Level up: Crime Lord (used by the mod)"
+kind = "action"
+tag = 110
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class11]
+name = "Level up: Elite Trooper (used by the mod)"
+kind = "action"
+tag = 111
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class12]
+name = "Level up: Force Adept (used by the mod)"
+kind = "action"
+tag = 112
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class13]
+name = "Level up: Force Disciple (used by the mod)"
+kind = "action"
+tag = 113
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class14]
+name = "Level up: Gunslinger (used by the mod)"
+kind = "action"
+tag = 114
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class15]
+name = "Level up: Jedi Knight (used by the mod)"
+kind = "action"
+tag = 115
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class16]
+name = "Level up: Jedi Master (used by the mod)"
+kind = "action"
+tag = 116
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class17]
+name = "Level up: Officer (used by the mod)"
+kind = "action"
+tag = 117
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class18]
+name = "Level up: Sith Apprentice (used by the mod)"
+kind = "action"
+tag = 118
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class19]
+name = "Level up: Sith Lord (used by the mod)"
+kind = "action"
+tag = 119
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class20]
+name = "Level up: Assassin (used by the mod)"
+kind = "action"
+tag = 120
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class21]
+name = "Level up: Charlatan (used by the mod)"
+kind = "action"
+tag = 121
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class22]
+name = "Level up: Corporate Agent (used by the mod)"
+kind = "action"
+tag = 122
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class23]
+name = "Level up: Droid Commander (used by the mod)"
+kind = "action"
+tag = 123
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class24]
+name = "Level up: Enforcer (used by the mod)"
+kind = "action"
+tag = 124
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class25]
+name = "Level up: Gladiator (used by the mod)"
+kind = "action"
+tag = 125
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class26]
+name = "Level up: Imperial Knight (used by the mod)"
+kind = "action"
+tag = 126
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class27]
+name = "Level up: Improviser (used by the mod)"
+kind = "action"
+tag = 127
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class28]
+name = "Level up: Independent Droid (used by the mod)"
+kind = "action"
+tag = 128
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class29]
+name = "Level up: Infiltrator (used by the mod)"
+kind = "action"
+tag = 129
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class30]
+name = "Level up: Martial Arts Master (used by the mod)"
+kind = "action"
+tag = 130
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class31]
+name = "Level up: Master Privateer (used by the mod)"
+kind = "action"
+tag = 131
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class32]
+name = "Level up: Medic (used by the mod)"
+kind = "action"
+tag = 132
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class33]
+name = "Level up: Melee Duelist (used by the mod)"
+kind = "action"
+tag = 133
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class34]
+name = "Level up: Military Engineer (used by the mod)"
+kind = "action"
+tag = 134
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class35]
+name = "Level up: Outlaw (used by the mod)"
+kind = "action"
+tag = 135
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class36]
+name = "Level up: Pathfinder (used by the mod)"
+kind = "action"
+tag = 136
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class37]
+name = "Level up: Saboteur (used by the mod)"
+kind = "action"
+tag = 137
+pause_policy = "run_zero_dt"
+
+[inputs.ui_class38]
+name = "Level up: Vanguard (used by the mod)"
+kind = "action"
+tag = 138
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter0]
+name = "Level up: fighter 1 (used by the mod)"
+kind = "action"
+tag = 140
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter1]
+name = "Level up: fighter 2 (used by the mod)"
+kind = "action"
+tag = 141
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter2]
+name = "Level up: fighter 3 (used by the mod)"
+kind = "action"
+tag = 142
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter3]
+name = "Level up: fighter 4 (used by the mod)"
+kind = "action"
+tag = 143
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter4]
+name = "Level up: fighter 5 (used by the mod)"
+kind = "action"
+tag = 144
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter5]
+name = "Level up: fighter 6 (used by the mod)"
+kind = "action"
+tag = 145
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter6]
+name = "Level up: fighter 7 (used by the mod)"
+kind = "action"
+tag = 146
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter7]
+name = "Level up: fighter 8 (used by the mod)"
+kind = "action"
+tag = 147
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter8]
+name = "Level up: fighter 9 (used by the mod)"
+kind = "action"
+tag = 148
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter9]
+name = "Level up: fighter 10 (used by the mod)"
+kind = "action"
+tag = 149
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter10]
+name = "Level up: fighter 11 (used by the mod)"
+kind = "action"
+tag = 150
+pause_policy = "run_zero_dt"
+
+[inputs.ui_fighter11]
+name = "Level up: fighter 12 (used by the mod)"
+kind = "action"
+tag = 151
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow0]
+name = "Level up: attack 1 (used by the mod)"
+kind = "action"
+tag = 160
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow1]
+name = "Level up: attack 2 (used by the mod)"
+kind = "action"
+tag = 161
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow2]
+name = "Level up: attack 3 (used by the mod)"
+kind = "action"
+tag = 162
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow3]
+name = "Level up: attack 4 (used by the mod)"
+kind = "action"
+tag = 163
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow4]
+name = "Level up: attack 5 (used by the mod)"
+kind = "action"
+tag = 164
+pause_policy = "run_zero_dt"
+
+[inputs.ui_blow5]
+name = "Level up: attack 6 (used by the mod)"
+kind = "action"
+tag = 165
+pause_policy = "run_zero_dt"
+
+[inputs.ui_report0]
+name = "Level up: page 1 of the fight (used by the mod)"
+kind = "action"
+tag = 170
+pause_policy = "run_zero_dt"
+
+[inputs.ui_report1]
+name = "Level up: page 2 of the fight (used by the mod)"
+kind = "action"
+tag = 171
+pause_policy = "run_zero_dt"
+
+[inputs.ui_report2]
+name = "Level up: page 3 of the fight (used by the mod)"
+kind = "action"
+tag = 172
+pause_policy = "run_zero_dt"
+
+# </level>
+[settings.condition_track]
+kind = "bool"
+default = true
+label = "Condition track"
+description = "A hit that reaches the damage threshold makes a character worse at everything for a while."
+sim_relevant = true
+
+[settings.add_up_seconds]
+kind = "int"
+default = 10
+label = "Small hits add up (seconds)"
+description = "Hits that are too small for the damage threshold add up until they reach it. They are forgotten when nothing has hit the character for this many seconds. 0 means that only a single attack counts."
+sim_relevant = true
+
+[settings.saga_defenses]
+kind = "bool"
+default = true
+label = "Defense from the level"
+description = "Defense counts the level or the armor, whichever is higher."
+sim_relevant = true
+
+[settings.half_level]
+kind = "bool"
+default = true
+label = "Half the level as damage"
+description = "Every weapon hit deals half the level of the attacker as extra damage."
+sim_relevant = true
+
+[settings.companions_wind]
+kind = "bool"
+default = true
+label = "Companions catch a second wind"
+description = "Companions use their second wind on their own at half of their vitality."
+sim_relevant = true
+
+[settings.recover_seconds]
+kind = "int"
+default = 6
+label = "Seconds for each step of recovery"
+description = "How long it takes to get one step better on the condition track."
+sim_relevant = true
+
+[settings.wind_minutes]
+kind = "int"
+default = 10
+label = "Minutes until the next second wind"
+description = "How long a character waits before it can catch a second wind again."
+sim_relevant = true
+
+[settings.companions_talents]
+kind = "bool"
+default = true
+label = "Companions use their abilities"
+description = "Companions use the abilities on their own in a fight, those that help the party and those that attack."
+sim_relevant = true
+
+[settings.enemy_talents]
+kind = "bool"
+default = true
+label = "Enemies have talents"
+description = "About half of the strong enemies have a talent of their class too, and can push you down the condition track faster."
+sim_relevant = true
+

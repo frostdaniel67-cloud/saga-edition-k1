@@ -1,0 +1,11 @@
+# The bar over the pages of the game. Its small portraits show the page of another character, and the
+# mod follows that, so that its menus and the class of the next level are about the same one.
+override = "top"
+
+[[control]]
+tag = "BTN_CHANGE2"
+on_press = "saga-edition:ui_next0"
+
+[[control]]
+tag = "BTN_CHANGE3"
+on_press = "saga-edition:ui_next1"

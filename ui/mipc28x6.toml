@@ -1,0 +1,497 @@
+override = "mipc28x6"
+
+[[control]]
+tag = "LBL_SAGA_OWN"
+kind = "label"
+left = 300
+top = 462
+width = 200
+height = 18
+font = "font.small"
+align = "centre middle"
+text_color = "#ff9a3c"
+bind_text = "mod:saga-edition:own"
+bind_visible = "mod:saga-edition:own_on"
+
+[[control]]
+tag = "PB_SAGA_OWN"
+kind = "progress"
+left = 340
+top = 486
+width = 120
+height = 6
+color = "#ff9a3c"
+bind_progress = "mod:saga-edition:own_bar"
+bind_visible = "mod:saga-edition:own_on"
+
+[[control]]
+tag = "LBL_SAGA_TARGET"
+kind = "label"
+left = 300
+top = 60
+width = 200
+height = 18
+font = "font.small"
+align = "centre middle"
+text_color = "#7fe08a"
+bind_text = "mod:saga-edition:target"
+bind_visible = "mod:saga-edition:target_on"
+
+[[control]]
+tag = "LBL_SAGA_WIND"
+kind = "label"
+left = 300
+top = 436
+width = 200
+height = 18
+font = "font.small"
+align = "centre middle"
+text_color = "color.tsl-layout.hilight"
+text = "SECOND WIND READY"
+bind_visible = "mod:saga-edition:wind_on"
+
+# What happened with an ability of the player.
+[[control]]
+tag = "BTN_CLEARSG_SAID"
+kind = "label"
+left = 60
+top = 122
+width = 680
+height = 20
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffd24a"
+bind_text = "mod:saga-edition:said"
+bind_visible = "mod:saga-edition:said_on"
+
+# Shown outside of fights while there is a talent to choose.
+[[control]]
+tag = "BTN_CLEARSG_NEW"
+kind = "label"
+left = 200
+top = 512
+width = 400
+height = 20
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffd24a"
+bind_text = "mod:saga-edition:news"
+bind_visible = "mod:saga-edition:new"
+
+[[control]]
+tag = "BTN_CLEARSG_SAIDI"
+kind = "label"
+left = 382
+top = 84
+width = 36
+height = 36
+unhide = true
+bind_icon = "mod:saga-edition:said_i"
+text_color = "#ffd24a"
+bind_visible = "mod:saga-edition:said_on"
+
+# What runs on the player: an icon and the seconds that are left.
+
+[[control]]
+tag = "BTN_CLEARSG_H0"
+kind = "label"
+left = 268
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h0_i"
+bind_color = "mod:saga-edition:h0_c"
+bind_visible = "mod:saga-edition:h0_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT0"
+kind = "label"
+left = 262
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h0"
+bind_visible = "mod:saga-edition:h0_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H1"
+kind = "label"
+left = 302
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h1_i"
+bind_color = "mod:saga-edition:h1_c"
+bind_visible = "mod:saga-edition:h1_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT1"
+kind = "label"
+left = 296
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h1"
+bind_visible = "mod:saga-edition:h1_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H2"
+kind = "label"
+left = 336
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h2_i"
+bind_color = "mod:saga-edition:h2_c"
+bind_visible = "mod:saga-edition:h2_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT2"
+kind = "label"
+left = 330
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h2"
+bind_visible = "mod:saga-edition:h2_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H3"
+kind = "label"
+left = 370
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h3_i"
+bind_color = "mod:saga-edition:h3_c"
+bind_visible = "mod:saga-edition:h3_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT3"
+kind = "label"
+left = 364
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h3"
+bind_visible = "mod:saga-edition:h3_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H4"
+kind = "label"
+left = 404
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h4_i"
+bind_color = "mod:saga-edition:h4_c"
+bind_visible = "mod:saga-edition:h4_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT4"
+kind = "label"
+left = 398
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h4"
+bind_visible = "mod:saga-edition:h4_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H5"
+kind = "label"
+left = 438
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h5_i"
+bind_color = "mod:saga-edition:h5_c"
+bind_visible = "mod:saga-edition:h5_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT5"
+kind = "label"
+left = 432
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h5"
+bind_visible = "mod:saga-edition:h5_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H6"
+kind = "label"
+left = 472
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h6_i"
+bind_color = "mod:saga-edition:h6_c"
+bind_visible = "mod:saga-edition:h6_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT6"
+kind = "label"
+left = 466
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h6"
+bind_visible = "mod:saga-edition:h6_on"
+
+[[control]]
+tag = "BTN_CLEARSG_H7"
+kind = "label"
+left = 506
+top = 528
+width = 28
+height = 28
+unhide = true
+bind_icon = "mod:saga-edition:h7_i"
+bind_color = "mod:saga-edition:h7_c"
+bind_visible = "mod:saga-edition:h7_on"
+
+[[control]]
+tag = "BTN_CLEARSG_HT7"
+kind = "label"
+left = 500
+top = 556
+width = 40
+height = 14
+unhide = true
+font = "font.small"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:h7"
+bind_visible = "mod:saga-edition:h7_on"
+
+# Over the heads of others: what runs on them, and the names of talents that just worked.
+
+[[control]]
+tag = "LBL_SGM0"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m0_i"
+bind_color = "mod:saga-edition:m0_c"
+bind_pos = "mod:saga-edition:m0_p"
+
+[[control]]
+tag = "LBL_SGMT0"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m0"
+bind_color = "mod:saga-edition:m0_c"
+bind_pos = "mod:saga-edition:m0_q"
+
+[[control]]
+tag = "LBL_SGM1"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m1_i"
+bind_color = "mod:saga-edition:m1_c"
+bind_pos = "mod:saga-edition:m1_p"
+
+[[control]]
+tag = "LBL_SGMT1"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m1"
+bind_color = "mod:saga-edition:m1_c"
+bind_pos = "mod:saga-edition:m1_q"
+
+[[control]]
+tag = "LBL_SGM2"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m2_i"
+bind_color = "mod:saga-edition:m2_c"
+bind_pos = "mod:saga-edition:m2_p"
+
+[[control]]
+tag = "LBL_SGMT2"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m2"
+bind_color = "mod:saga-edition:m2_c"
+bind_pos = "mod:saga-edition:m2_q"
+
+[[control]]
+tag = "LBL_SGM3"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m3_i"
+bind_color = "mod:saga-edition:m3_c"
+bind_pos = "mod:saga-edition:m3_p"
+
+[[control]]
+tag = "LBL_SGMT3"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m3"
+bind_color = "mod:saga-edition:m3_c"
+bind_pos = "mod:saga-edition:m3_q"
+
+[[control]]
+tag = "LBL_SGM4"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m4_i"
+bind_color = "mod:saga-edition:m4_c"
+bind_pos = "mod:saga-edition:m4_p"
+
+[[control]]
+tag = "LBL_SGMT4"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m4"
+bind_color = "mod:saga-edition:m4_c"
+bind_pos = "mod:saga-edition:m4_q"
+
+[[control]]
+tag = "LBL_SGM5"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m5_i"
+bind_color = "mod:saga-edition:m5_c"
+bind_pos = "mod:saga-edition:m5_p"
+
+[[control]]
+tag = "LBL_SGMT5"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m5"
+bind_color = "mod:saga-edition:m5_c"
+bind_pos = "mod:saga-edition:m5_q"
+
+[[control]]
+tag = "LBL_SGM6"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m6_i"
+bind_color = "mod:saga-edition:m6_c"
+bind_pos = "mod:saga-edition:m6_p"
+
+[[control]]
+tag = "LBL_SGMT6"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m6"
+bind_color = "mod:saga-edition:m6_c"
+bind_pos = "mod:saga-edition:m6_q"
+
+[[control]]
+tag = "LBL_SGM7"
+kind = "label"
+left = 0
+top = 0
+width = 38
+height = 38
+bind_icon = "mod:saga-edition:m7_i"
+bind_color = "mod:saga-edition:m7_c"
+bind_pos = "mod:saga-edition:m7_p"
+
+[[control]]
+tag = "LBL_SGMT7"
+kind = "label"
+left = 0
+top = 0
+width = 380
+height = 18
+font = "font.small"
+align = "centre middle"
+bind_text = "mod:saga-edition:m7"
+bind_color = "mod:saga-edition:m7_c"
+bind_pos = "mod:saga-edition:m7_q"

@@ -1,0 +1,217 @@
+# Starting over, and the first question of a new game. EntryList has what it says and ReplyList has
+# what you can pick. sge_a_take gives a class. Its first number is the place of the class in the
+# list of sge_inc.nss, and the second is the row of classes.2da.
+[[records]]
+record = "k1:override/dlg/sge_class"
+
+[records.fields]
+DelayEntry = 0
+DelayReply = 0
+NumWords = 0
+EndConverAbort = ""
+EndConversation = ""
+Skippable = 1
+ConversationType = 0
+
+StartingList = { add = [
+    { __struct_id = 0, Index = 17, Active = "sge_nc20" },
+    { __struct_id = 1, Index = 1, Active = "sge_cn101" },
+    { __struct_id = 2, Index = 7, Active = "" },
+] }
+
+EntryList = { add = [
+    { __struct_id = 0, Speaker = "", Listener = "", Text = { text = "Your next level is already in a class that you chose. Take that level first. After that you can choose again." }, RepliesList = [
+        { __struct_id = 0, Index = 13, Active = "sge_nc21", IsChild = 0 },
+        { __struct_id = 1, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 1, Speaker = "", Listener = "", Text = { text = "You choose the class of every level on the level-up screen: open your character page and press Level Up. Here you can only start over." }, RepliesList = [
+        { __struct_id = 0, Index = 13, Active = "sge_nc21", IsChild = 0 },
+        { __struct_id = 1, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 2, Speaker = "", Listener = "", Text = { text = "A soldier wins fights. The best vitality and attack of all, every weapon and every armor, and talents that hit so hard that nobody shrugs it off." }, RepliesList = [
+        { __struct_id = 0, Index = 6, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 3, Speaker = "", Listener = "", Text = { text = "A scout gets through everything. Good vitality, many skills, and the best nerves when things blow up." }, RepliesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 4, Speaker = "", Listener = "", Text = { text = "A scoundrel fights unfairly. Sneak attacks, luck, many skills, and talents that ruin somebody who is already in trouble." }, RepliesList = [
+        { __struct_id = 0, Index = 8, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 5, Speaker = "", Listener = "", Text = { text = "A noble leads. You have little vitality, but your whole party gets better at fighting, and you get your friends back on their feet." }, RepliesList = [
+        { __struct_id = 0, Index = 9, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 6, Speaker = "", Listener = "", Text = { text = "A technician builds, repairs and breaks into things. Little vitality and many skills." }, RepliesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 7, Speaker = "", Listener = "", Text = { text = "The Mandalorian Wars ended long ago, and the Force left you. What did you become in all those years? You start with one level as a Jedi and one level in the class that you choose." }, RepliesList = [
+        { __struct_id = 0, Index = 0, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 1, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 2, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 3, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 4, Active = "", IsChild = 0 },
+        { __struct_id = 5, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 8, Speaker = "", Listener = "", Text = { text = "You keep your experience, your things and everything that the story gave you. You lose your levels, your talents, your feats, your Force powers and your skills, and get the points for them again with each level. In which class do you want to have your first level?" }, RepliesList = [
+        { __struct_id = 0, Index = 14, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 15, Active = "", IsChild = 0 },
+        { __struct_id = 2, Index = 16, Active = "", IsChild = 0 },
+        { __struct_id = 3, Index = 17, Active = "", IsChild = 0 },
+        { __struct_id = 4, Index = 18, Active = "", IsChild = 0 },
+        { __struct_id = 5, Index = 19, Active = "sge_nc22", IsChild = 0 },
+        { __struct_id = 6, Index = 20, Active = "sge_nc22", IsChild = 0 },
+        { __struct_id = 7, Index = 21, Active = "sge_nc22", IsChild = 0 },
+        { __struct_id = 8, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 9, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel soldier 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 10, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel scout 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 11, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel scoundrel 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 12, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel sge_noble 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 13, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel sge_tech 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 14, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel jediguardian 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 15, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel jediconsular 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 16, Speaker = "", Listener = "", Text = { text = "Save your game first. Then leave this conversation, open the console and type this line:\n\nlevel jedisentinel 1\n\nPress Enter and close the console. After a moment this menu comes back by itself, and you choose your attributes. If the console does not open, give it a key in Options, under Key Mapping." }, RepliesList = [
+        { __struct_id = 0, Index = 22, Active = "", IsChild = 0 },
+        { __struct_id = 1, Index = 23, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 17, Speaker = "", Listener = "", Text = { text = "You start over. Choose your attributes. Points left: <CUSTOM4716>.\n\nStrength <CUSTOM4710>, Dexterity <CUSTOM4711>, Constitution <CUSTOM4712>, Intelligence <CUSTOM4713>, Wisdom <CUSTOM4714>, Charisma <CUSTOM4715>." }, RepliesList = [
+        { __struct_id = 0, Index = 24, Active = "sge_nc0", IsChild = 0 },
+        { __struct_id = 1, Index = 25, Active = "sge_nc1", IsChild = 0 },
+        { __struct_id = 2, Index = 26, Active = "sge_nc2", IsChild = 0 },
+        { __struct_id = 3, Index = 27, Active = "sge_nc3", IsChild = 0 },
+        { __struct_id = 4, Index = 28, Active = "sge_nc4", IsChild = 0 },
+        { __struct_id = 5, Index = 29, Active = "sge_nc5", IsChild = 0 },
+        { __struct_id = 6, Index = 30, Active = "sge_nc6", IsChild = 0 },
+        { __struct_id = 7, Index = 31, Active = "sge_nc7", IsChild = 0 },
+        { __struct_id = 8, Index = 32, Active = "sge_nc8", IsChild = 0 },
+        { __struct_id = 9, Index = 33, Active = "sge_nc9", IsChild = 0 },
+        { __struct_id = 10, Index = 34, Active = "sge_nc10", IsChild = 0 },
+        { __struct_id = 11, Index = 35, Active = "sge_nc11", IsChild = 0 },
+        { __struct_id = 12, Index = 36, Active = "", IsChild = 0 },
+        { __struct_id = 13, Index = 37, Active = "", IsChild = 0 },
+    ] },
+] }
+
+ReplyList = { add = [
+    { __struct_id = 0, Listener = "", Text = { text = "Soldier" }, EntriesList = [
+        { __struct_id = 0, Index = 2, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 1, Listener = "", Text = { text = "Scout" }, EntriesList = [
+        { __struct_id = 0, Index = 3, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 2, Listener = "", Text = { text = "Scoundrel" }, EntriesList = [
+        { __struct_id = 0, Index = 4, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 3, Listener = "", Text = { text = "Noble" }, EntriesList = [
+        { __struct_id = 0, Index = 5, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 4, Listener = "", Text = { text = "Technician" }, EntriesList = [
+        { __struct_id = 0, Index = 6, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 5, Listener = "", Text = { text = "Leave everything as it is." } },
+    { __struct_id = 6, Listener = "", Text = { text = "Yes. My next level is in the class Soldier." }, Script = "sge_a0" },
+    { __struct_id = 7, Listener = "", Text = { text = "Yes. My next level is in the class Scout." }, Script = "sge_a1" },
+    { __struct_id = 8, Listener = "", Text = { text = "Yes. My next level is in the class Scoundrel." }, Script = "sge_a2" },
+    { __struct_id = 9, Listener = "", Text = { text = "Yes. My next level is in the class Noble." }, Script = "sge_a3" },
+    { __struct_id = 10, Listener = "", Text = { text = "Yes. My next level is in the class Technician." }, Script = "sge_a4" },
+    { __struct_id = 11, Listener = "", Text = { text = "Let me see the others." }, EntriesList = [
+        { __struct_id = 0, Index = 7, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 12, Listener = "", Text = { text = "I never stopped being a Jedi." } },
+    { __struct_id = 13, Listener = "", Text = { text = "I want to start over from level 1 and choose all my levels again." }, EntriesList = [
+        { __struct_id = 0, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 14, Listener = "", Text = { text = "Soldier" }, EntriesList = [
+        { __struct_id = 0, Index = 9, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 15, Listener = "", Text = { text = "Scout" }, EntriesList = [
+        { __struct_id = 0, Index = 10, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 16, Listener = "", Text = { text = "Scoundrel" }, EntriesList = [
+        { __struct_id = 0, Index = 11, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 17, Listener = "", Text = { text = "Noble" }, EntriesList = [
+        { __struct_id = 0, Index = 12, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 18, Listener = "", Text = { text = "Technician" }, EntriesList = [
+        { __struct_id = 0, Index = 13, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 19, Listener = "", Text = { text = "Jedi Guardian" }, EntriesList = [
+        { __struct_id = 0, Index = 14, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 20, Listener = "", Text = { text = "Jedi Consular" }, EntriesList = [
+        { __struct_id = 0, Index = 15, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 21, Listener = "", Text = { text = "Jedi Sentinel" }, EntriesList = [
+        { __struct_id = 0, Index = 16, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 22, Listener = "", Text = { text = "I will type it now." }, Script = "sge_nd14" },
+    { __struct_id = 23, Listener = "", Text = { text = "Another class." }, EntriesList = [
+        { __struct_id = 0, Index = 8, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 24, Listener = "", Text = { text = "Strength +1" }, Script = "sge_nd0", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 25, Listener = "", Text = { text = "Strength -1" }, Script = "sge_nd1", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 26, Listener = "", Text = { text = "Dexterity +1" }, Script = "sge_nd2", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 27, Listener = "", Text = { text = "Dexterity -1" }, Script = "sge_nd3", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 28, Listener = "", Text = { text = "Constitution +1" }, Script = "sge_nd4", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 29, Listener = "", Text = { text = "Constitution -1" }, Script = "sge_nd5", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 30, Listener = "", Text = { text = "Intelligence +1" }, Script = "sge_nd6", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 31, Listener = "", Text = { text = "Intelligence -1" }, Script = "sge_nd7", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 32, Listener = "", Text = { text = "Wisdom +1" }, Script = "sge_nd8", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 33, Listener = "", Text = { text = "Wisdom -1" }, Script = "sge_nd9", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 34, Listener = "", Text = { text = "Charisma +1" }, Script = "sge_nd10", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 35, Listener = "", Text = { text = "Charisma -1" }, Script = "sge_nd11", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 36, Listener = "", Text = { text = "Set all of them to 8." }, Script = "sge_nd12", EntriesList = [
+        { __struct_id = 0, Index = 17, Active = "", IsChild = 0 },
+    ] },
+    { __struct_id = 37, Listener = "", Text = { text = "Done." }, Script = "sge_nd13" },
+] }

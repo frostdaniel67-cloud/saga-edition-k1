@@ -1,0 +1,3 @@
+# A Force power is rolled as a Use the Force check against a defense.
+[force.rolls]
+dc_base = 10
