@@ -67,7 +67,8 @@ typedef struct {
     u32 pool_until;  // when they are forgotten, or whose attack it is (from_one_source in src/rules.c)
     u8 window;       // for how many seconds, from the player's setting, or ONE_HIT
     u8 soak;         // how much less damage each attack does until soak_until
-    u8 name, asked_name;  // the number of its name in NAMES plus 1
+    u8 name;         // the number of its name in NAMES plus 1
+    u8 asked_name;   // how often the rules asked for it, and from WORN_ONE on the Defense of the armor on the body plus 1
     Move moves[3];
     u32 page_of;     // whom the menus of this player are about
     u32 viewed;      // whom the game's own pages are about
@@ -93,6 +94,7 @@ enum { BUILD_NONE, BUILD_ASKED, BUILD_READY, BUILD_KNOWN, BUILD_VERSION = 1, BUI
 enum { SG_BUILT = SG_TALENT };  // only the party has something to choose
 enum { TL_OPEN = 1, TL_DARK = 2, TL_FELL = 4, TL_SPARED = 8, TL_FAITH = 16, TL_ZEAL = 32, TL_DROID = 64, TL_ASKED = 128 };
 enum { TM_SABER = 1, TM_SLOW = 2, TM_RUNS = 4, TM_EXTRA = 8, TM_PARTY = 16, TM_MELEE_HIT = 32, TM_FIGHTS = 64, TM_HEARD = 128 };
+enum { WORN_ONE = 8, MOST_WORN = 30, WORN_FROM = 30000 };  // WORN_FROM: how a script says that Defense, see GEAR_FROM
 enum { OW_FAVOR = 1, OW_REDIRECT = 2, OW_WARRIOR = 4 };
 
 // What the rules tell the player's screen. The number is the tag of the notice.
@@ -183,6 +185,32 @@ typedef struct {
 _Static_assert(sizeof(Fighter) == 56 + 4 * MOST_PARTS, "Fighter");
 // 9: a name, two letters in each number (override/sge_do.nss).
 typedef struct { u32 id; u16 part, pad, two[8]; } Called;
+// 10 and 11: the whole build of somebody, when the report asks for it. A `Detail` is one thing of this mod that
+// changes the defenses, and what it gives to Defense, the saving throws and the damage threshold.
+#include "builds.h"
+typedef struct { u16 feat; i8 ac, save, threshold, pad; } Detail;
+enum { MOST_DETAILS = 24, BODY_NO_LEVEL = 4 };  // the flag: the player turned off that the level counts as armor
+typedef struct {
+    u32 id;
+    i16 hp, max_hp, fp, max_fp;  // in points
+    i16 defense, base, dex, effects, saves[3], resist;  // the sheet: `base` is 10 with armor, natural armor and class
+    i16 own_ac, own_save;    // what this mod adds to Defense and the saving throws at this moment
+    u16 threshold, bab;
+    u8 kind[5], levels[5];   // KIND_* or 255
+    u8 abilities[6];
+    i8 mods[6];
+    u8 level, own_level, counts, flags;  // `own_level` is what the game says, and `counts` are the levels that count for the defenses
+    u8 reflex, fortitude, armor, size;   // the bonuses of the classes, and what armor, natural armor and class of the game add
+    u8 step, good_evil, race, count;
+    i8 lift;                 // how much this mod adds because the level is better than the armor
+    u8 tough;                // Improved Damage Threshold
+    Detail detail[MOST_DETAILS];
+} Body;
+_Static_assert(sizeof(Body) == 72 + 6 * MOST_DETAILS && sizeof(Body) <= 256, "Body");
+typedef struct { u32 id, has[HAS32], feats[ASKED32], powers[CAST32]; } Knows;
+_Static_assert(sizeof(Knows) + sizeof(Body) <= 512, "Knows");
+enum { GEAR_FROM = 25000, GEAR_PART = 2, GEAR_LETTERS = 14, GEAR_END = 60 };  // Called.part for a piece of the name of an item
+
 // The feat attacks of the game: their rows in feat.2da by rank, the same in both games.
 enum { LINE_POWER, LINE_CRITICAL, LINE_FLURRY, LINE_BLAST, LINE_RAPID, LINE_SNIPER, LINES_ALL };
 static const u8 LINE_ROWS[LINES_ALL][3] = {{28, 17, 83}, {8, 19, 81}, {11, 91, 53}, {29, 18, 82}, {30, 92, 26}, {31, 20, 77}};
@@ -196,7 +224,7 @@ static const u8 FLURRY_COSTS[4] = {0, 4, 2, 0};
 #endif
 enum { POWER_COSTS = 3, FLURRY_PERCENT = 140 };
 __attribute__((unused)) static int line_of_style(int style) { return style == 1 ? LINE_FLURRY : style == 2 ? LINE_CRITICAL : style == 3 ? LINE_POWER : -1; }
-enum { WHY_LEVEL = 3000, WHY_TRACK, WHY_MARK, WHY_PARTY, WHY_RANK, WHY_SOAK, WHY_CROWD, WHY_FORCE, WHY_SHIFT, WHY_END };
+enum { WHY_LEVEL = 3000, WHY_TRACK, WHY_MARK, WHY_PARTY, WHY_RANK, WHY_SOAK, WHY_CROWD, WHY_FORCE, WHY_SHIFT, WHY_OPEN, WHY_REST, WHY_END };
 
 typedef struct { u64 now; u32 attacker, target; i32 damage; u16 spell; u8 source, delivery, type, lasting, comps, r; u32 pad; } DamageCtx;
 typedef struct { u32 entity; u16 index, len; } CompHeader;

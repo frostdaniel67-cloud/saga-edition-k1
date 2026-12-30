@@ -1,5 +1,6 @@
 // What the player sees: the condition track, and when the second wind is ready. This part also
 // asks the rules four times a second to bring everybody up to date. The talent menu is here, too.
+#define BUILD_NAMES
 #include "kjk.h"
 #include "feats.h"
 #include "points.h"
@@ -623,6 +624,8 @@ static void run_menu(const Frame *f)
             if (x.id == own_id) own_lines = x.lines, own_weapon = x.weapon;
         }
         if (h->tag == 9 && h->len == sizeof(Called)) hear_name((const Called *)(at + sizeof *h));
+        if (h->tag == 10 && h->len <= sizeof(Body)) hear_body((const Body *)(at + sizeof *h), h->len);
+        if (h->tag == 11 && h->len == sizeof(Knows)) hear_knows((const Knows *)(at + sizeof *h));
         if (h->tag == 1 && h->len == sizeof info) {
             memcpy(&info, at + sizeof *h, sizeof info);
             count_points();

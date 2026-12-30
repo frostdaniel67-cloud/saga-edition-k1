@@ -423,6 +423,24 @@ kind = "action"
 tag = 99
 pause_policy = "run_zero_dt"
 
+[inputs.ui_build]
+name = "Level up: the build of a fighter (used by the mod)"
+kind = "action"
+tag = 176
+pause_policy = "run_zero_dt"
+
+[inputs.build]
+name = "Level up: ask for a build (used by the mod)"
+kind = "action"
+tag = 177
+pause_policy = "run_zero_dt"
+
+[inputs.gear]
+name = "Level up: ask for the gear of a fighter (used by the mod)"
+kind = "action"
+tag = 178
+pause_policy = "run_zero_dt"
+
 [inputs.ui_fmore]
 name = "Level up: more fighters (used by the mod)"
 kind = "action"

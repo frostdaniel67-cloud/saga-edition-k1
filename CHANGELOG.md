@@ -16,6 +16,8 @@
 - Everybody in the game now gets classes of Saga Edition: enemies, bosses and those who fight at your side. The mod builds them when it sees them for the first time, so it also works for characters from other mods.
 - Enemies use abilities of their classes. Bosses have a second wind.
 - LAST FIGHT shows the classes of everybody and what they know.
+- Fixed: Armored Defense and Improved Armored Defense count only the armor that somebody wears. Before, they also counted natural armor, the class bonus of the game, so Defense was up to half a level too high.
+- LAST FIGHT has a new page BUILD: the whole build of everybody who fought, with attributes, talents, feats, Force powers, gear, and each defense added up line by line.
 - The setting "Classes for enemies" from 0 (none) to 3 (hard) takes the place of "Enemies have talents".
 
 ## 1.1.0

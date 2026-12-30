@@ -4,9 +4,11 @@
 // the next fight begins, and shows them on a page of the character screen. src/view.c includes it.
 #pragma once
 enum { MOST_FIGHTERS = 32, MOST_BLOWS = 500, MOST_STATES = 6, NAME_LONGEST = 33 };
-enum { B_FIGHT = 98, B_FIGHTER = 140, B_BLOW = 160, B_REPORT = 170, B_FMORE = 173, B_UP, B_DOWN };
+enum { B_FIGHT = 98, B_FIGHTER = 140, B_BLOW = 160, B_REPORT = 170, B_FMORE = 173, B_UP, B_DOWN, B_BUILD };
 enum { LIST_FIGHTERS = 12, LIST_BLOWS = 6, REPORT_LINES = 5 };
-enum { R_ATTACKS, R_TAKEN, R_BONUSES };
+enum { R_ATTACKS, R_TAKEN, R_BONUSES, R_BUILD };
+enum { MOST_GEAR = 15, GEAR_NAME = 2 * GEAR_LETTERS + 1, BUILD_LINES = 14 };
+typedef struct { u8 slot, defense; char name[GEAR_NAME]; } Gear;
 typedef struct { u64 at; Fighter f; } State;
 typedef struct {
     u32 id, foe;
@@ -15,6 +17,12 @@ typedef struct {
     u64 asked, used_at;
     u16 used;  // the last ability plus 1
     State state[MOST_STATES];
+    // The whole build (src/build_page.h): what the rules said last, and what the script said about the gear.
+    u8 has_body, has_knows, gears, gear_done, gear_tries;
+    u64 looked, gear_asked;
+    Body body, peak;  // the last one, and the one with the highest Defense
+    Knows knows;
+    Gear gear[MOST_GEAR];
 } Somebody;
 // One attack. In Jedi Academy combat a blade can touch several times in one swing, and that is one attack.
 typedef struct {
@@ -135,11 +143,13 @@ static void hear_fighter(const Fighter *f, u64 now)
     b->state[b->next].at = now, b->state[b->next].f = *f;
     b->next = (u8)((b->next + 1) % MOST_STATES), b->states = (u8)min(b->states + 1, MOST_STATES);
 }
+static const char LETTERS[] = " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'-.";
+static void hear_gear(Somebody *b, const Called *c);  // in src/build_page.h
 static void hear_name(const Called *c)
 {
-    static const char LETTERS[] = " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'-.";
     Somebody *b = find_body(c->id);
     if (!b) return;
+    if (c->part == GEAR_PART) { hear_gear(b, c); return; }
     int at = c->part ? 16 : 0;
     for (int i = 0; i < 8; i++) {
         int v = max(c->two[i] - 1, 0), one = v / 70, two = v % 70;
@@ -159,6 +169,7 @@ static void hear_name(const Called *c)
 }
 static void hear_used(u32 who, int feat, u64 now) { Somebody *b = find_body(who); if (b) b->used = (u16)(feat + 1), b->used_at = now; }
 
+static void ask_builds(u64 now);  // in src/build_page.h
 // Every picture: the end of the fight, and the names that are still missing.
 static void watch_fight(const Frame *f)
 {
@@ -173,6 +184,7 @@ static void watch_fight(const Frame *f)
         send_mod_input(0, KEY("name"), &b->id, 8);  // with the opponent, who asks
         return;
     }
+    ask_builds(now);
 }
 
 // ---------------------------------------------------------------- The page
@@ -193,7 +205,7 @@ static void add_points_of(int centi)  // hundredths of a point, with one digit a
 }
 static const char *why_name(int feat)
 {
-    static const char *const NAMES_[WHY_END - WHY_LEVEL] = {"half the level", "condition", "marked target", "party", "class", "damage reduction", "crowded", "Use the Force", "NPC level setting"};
+    static const char *const NAMES_[WHY_END - WHY_LEVEL] = {"half the level", "condition", "marked target", "party", "class", "damage reduction", "crowded", "Use the Force", "NPC level setting", "caught off guard", "other talents and feats"};
     if (feat >= WHY_LEVEL) return feat < WHY_END ? NAMES_[feat - WHY_LEVEL] : "";
     if (feat < FEATS) return WORDS[feat].name;
     return feat >= X_OPEN && feat < X_END ? word_of(feat)->name : "a feat";
@@ -348,6 +360,7 @@ static void tell_blow(const Attack *a)
 // The attacks of the chosen fighter, the newest last: how many there are, and the n-th of them.
 static int listed_blow(u32 id, int n)
 {
+    if (fight_tab == R_BUILD) return n < 0 ? 0 : -1;
     int count = 0;
     for (int i = 0; i < blows; i++) if ((fight_tab == R_TAKEN ? blow[i].target : blow[i].by) == id && count++ == n) return i;
     return n < 0 ? count : -1;
@@ -357,6 +370,7 @@ static int in_order(int n)  // the player, the party and the others
     for (int side = 2; side >= 0; side--) for (int i = 0; i < bodies; i++) if ((body[i].id == own_id ? 2 : body[i].party != 0) == side && !n--) return i;
     return -1;
 }
+#include "build_page.h"
 static void draw_fight(void)
 {
     if (fight_who >= bodies) fight_who = 0;
@@ -384,7 +398,8 @@ static void draw_fight(void)
     bus_set_str(KEY("y0"), line, min(line_end, 126)), line_end = 0;
     if (bodies) add("Took "), add_points_of(in), add(" damage in "), add_number(taken), add(taken == 1 ? " hit. " : " hits. "), add_number(steps), add(steps == 1 ? " step down the condition track." : " steps down the condition track.");
     bus_set_str(KEY("y1"), line, min(line_end, 126)), line_end = 0;
-    for (int i = 0; i < 3; i++) paint(key_of('u', i, ""), i == fight_tab ? GOLD : GREEN);
+    for (int i = 0; i < 4; i++) paint(key_of('u', i, ""), i == fight_tab ? GOLD : GREEN);
+    if (fight_tab == R_BUILD) { draw_build(bodies ? &body[fight_who] : 0); return; }
 
     const Fighter *f = fight_tab == R_BONUSES ? state_at(id, heard) : 0;
     // The feat attacks that fit the weapon come before the bonuses.
@@ -483,6 +498,7 @@ static void show_fight(int on)
         for (int i = 0; i < LIST_BLOWS; i++) { int n = key_of('r', i, ENDS[k]); bus_remove(key_text, n); }
     }
     for (int i = 0; i < REPORT_LINES; i++) { int n = key_of('e', i, ""); bus_remove(key_text, n); }
+    clear_build();
     bus_remove(KEY("f_more")), bus_remove(KEY("r_up")), bus_remove(KEY("r_down"));
 }
 static void press_fight(int b)
@@ -491,11 +507,15 @@ static void press_fight(int b)
     if (!fight_open) return;
     if (b >= B_FIGHTER && b < B_FIGHTER + LIST_FIGHTERS) {
         int w = in_order(fight_page * LIST_FIGHTERS + b - B_FIGHTER);
-        if (w >= 0) fight_who = w, fight_blow = -1, fight_from = fight_tab == R_BONUSES ? 0 : MOST_BLOWS;
+        if (w >= 0) fight_who = w, fight_blow = -1, fight_from = fight_tab >= R_BONUSES ? 0 : MOST_BLOWS;
+        if (fight_tab == R_BUILD) open_build();
     }
-    if (b >= B_BLOW && b < B_BLOW + LIST_BLOWS && fight_tab != R_BONUSES) { int k = listed_blow(body[fight_who].id, fight_from + b - B_BLOW); if (k >= 0) fight_blow = k; }
+    if (b >= B_BLOW && b < B_BLOW + LIST_BLOWS && fight_tab < R_BONUSES) { int k = listed_blow(body[fight_who].id, fight_from + b - B_BLOW); if (k >= 0) fight_blow = k; }
+    if (b >= B_REPORT && b < B_REPORT + 3 && fight_tab == R_BUILD) clear_build();
+    if (b == B_BUILD && bodies) close_rows(), fight_tab = R_BUILD, fight_from = 0, open_build();
     if (b >= B_REPORT && b < B_REPORT + 3) fight_tab = b - B_REPORT, fight_blow = -1, fight_from = fight_tab == R_BONUSES ? 0 : MOST_BLOWS;
     if (b == B_FMORE) fight_page = (fight_page + 1) * LIST_FIGHTERS < bodies ? fight_page + 1 : 0;
-    if (b == B_UP) fight_from = max(fight_from - LIST_BLOWS, 0);
-    if (b == B_DOWN) fight_from += LIST_BLOWS;
+    int by = fight_tab == R_BUILD ? BUILD_LINES - 1 : LIST_BLOWS;
+    if (b == B_UP) fight_from = max(fight_from - by, 0);
+    if (b == B_DOWN) fight_from += by;
 }

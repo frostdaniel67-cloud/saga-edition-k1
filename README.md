@@ -7,7 +7,7 @@ This mod brings rules of the tabletop game Star Wars Saga Edition to the first K
 - **Condition track.** A single hit or power that deals more damage than your damage threshold makes you worse at everything: first by 1, then by 2, 5 and 10. After that you are helpless and stand there stunned for a moment. The same happens to your enemies. There is no pause between two steps. Damage of several hits does not add up, unless you turn off the setting **Only a single hit counts**.
 - **Damage threshold.** It is 10, plus your level, your Constitution modifier and the bonus of your class. Large creatures have 5 more, and larger ones 10.
 - **Recovery.** You get one step better every 6 seconds.
-- **Defense.** It counts your level or your armor, whichever is higher.
+- **Defense.** It counts your level or your armor, whichever is higher. Talents such as Armored Defense count only the armor that you wear.
 - **Saving throws.** They grow with your level, plus the bonus of your class. Force powers are a little harder to resist, to match.
 - **Damage.** Every weapon hit deals half the level of the attacker as extra damage.
 - **Second wind.** At half of your vitality or less, use the ability Second Wind to get back a quarter of it, or your Constitution score if that is more. Everybody in your party has it. It is with the other abilities (see below), it costs nothing, and it is ready again after 10 minutes. Companions do it on their own.
@@ -128,7 +128,7 @@ In Jedi Academy combat, these feats of the game work like this:
 
 ### The last fight
 
-Click on LAST FIGHT on the character page. On the left is everybody who fought: you, your companions and your enemies. Click on a name, then on ATTACKS, HITS TAKEN or BONUSES. Click on an attack to see:
+Click on LAST FIGHT on the character page. On the left is everybody who fought: you, your companions and your enemies. Click on a name, then on ATTACKS, HITS TAKEN, BONUSES or BUILD. Click on an attack to see:
 
 - the attack roll against the Defense of the target, or the roll against Will
 - the damage: the dice, the weapon, Strength and your bonuses, and which talents and feats gave them
@@ -139,6 +139,14 @@ Click on LAST FIGHT on the character page. On the left is everybody who fought: 
 BONUSES also lists the feat attacks that you know and fit your weapon, and which one your style is using now. kjk does not tell a mod which feat you chose for two weapons, a double-bladed weapon or your fists, so there the page says only "when chosen". For a blaster it says "alternate attack".
 
 Which rolls you see depends on how you fight. Attacks of this mod, such as Double Attack, always roll, and you see the roll. An ordinary swing or shot in Jedi Academy combat has no attack roll: when the blade touches, it hits, and Attack against Defense decides how much of the damage gets through. The page shows that share, but not swings that were parried or went past. In Classic combat the game rolls, and kjk does not tell a mod the number. The page shows what was needed, and the roll itself is in the game under Messages, Combat.
+
+BUILD shows how somebody is made: classes and level, vitality, Force points, attributes, talents, feats and Force powers of this mod and of the game, and what they wear and hold. EARLIER and LATER scroll. It adds up Defense, Fortitude Defense, Will Defense, the Reflex save and the damage threshold line by line, with each talent and feat that counts. The numbers are from the moment of the fight when Defense was highest.
+
+Some things kjk does not tell a mod:
+
+- Armor, natural armor and the class bonus of the game are one number.
+- What items, shields and Force powers of the game add to Defense is one number, "items, Force powers and all else of the game".
+- The names of items come from a script that runs during the fight. If somebody dies at once, their gear can be missing.
 
 The page keeps the last 500 attacks and 32 characters of one fight, until the next fight begins or you close the game or load a save.
 

@@ -2966,7 +2966,7 @@ tag = "BTN_SGF_TAB0"
 kind = "button"
 left = 268
 top = 141
-width = 147
+width = 110
 height = 21
 border = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#ffffff" }
 hilight = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#fffbb0" }
@@ -2981,9 +2981,9 @@ bind_visible = "mod:saga-edition:fight"
 [[control]]
 tag = "BTN_SGF_TAB1"
 kind = "button"
-left = 418
+left = 380
 top = 141
-width = 147
+width = 110
 height = 21
 border = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#ffffff" }
 hilight = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#fffbb0" }
@@ -2998,9 +2998,9 @@ bind_visible = "mod:saga-edition:fight"
 [[control]]
 tag = "BTN_SGF_TAB2"
 kind = "button"
-left = 568
+left = 492
 top = 141
-width = 147
+width = 110
 height = 21
 border = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#ffffff" }
 hilight = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#fffbb0" }
@@ -3011,6 +3011,234 @@ text = "BONUSES"
 bind_color = "mod:saga-edition:u2"
 on_press = "saga-edition:ui_report2"
 bind_visible = "mod:saga-edition:fight"
+
+[[control]]
+tag = "BTN_SGF_TAB3"
+kind = "button"
+left = 604
+top = 141
+width = 110
+height = 21
+border = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#ffffff" }
+hilight = { corner = "uibit_brdr_16gc", edge = "uibit_brdr_16ge", fill = "sge_btn", fill_style = 2, dimension = 8, color = "#fffbb0" }
+font = "font.small"
+align = "centre middle"
+text_color = "#33d9b2"
+text = "BUILD"
+bind_color = "mod:saga-edition:u3"
+on_press = "saga-edition:ui_build"
+bind_visible = "mod:saga-edition:fight"
+
+# The page BUILD: lines of words (src/build_page.h).
+[[control]]
+tag = "LBL_SGF_B0"
+kind = "label"
+left = 272
+top = 165
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b20"
+bind_color = "mod:saga-edition:c20"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B1"
+kind = "label"
+left = 272
+top = 184
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b21"
+bind_color = "mod:saga-edition:c21"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B2"
+kind = "label"
+left = 272
+top = 203
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b22"
+bind_color = "mod:saga-edition:c22"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B3"
+kind = "label"
+left = 272
+top = 222
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b23"
+bind_color = "mod:saga-edition:c23"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B4"
+kind = "label"
+left = 272
+top = 241
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b24"
+bind_color = "mod:saga-edition:c24"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B5"
+kind = "label"
+left = 272
+top = 260
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b25"
+bind_color = "mod:saga-edition:c25"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B6"
+kind = "label"
+left = 272
+top = 279
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b26"
+bind_color = "mod:saga-edition:c26"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B7"
+kind = "label"
+left = 272
+top = 298
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b27"
+bind_color = "mod:saga-edition:c27"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B8"
+kind = "label"
+left = 272
+top = 317
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b28"
+bind_color = "mod:saga-edition:c28"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B9"
+kind = "label"
+left = 272
+top = 336
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b29"
+bind_color = "mod:saga-edition:c29"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B10"
+kind = "label"
+left = 272
+top = 355
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b30"
+bind_color = "mod:saga-edition:c30"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B11"
+kind = "label"
+left = 272
+top = 374
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b31"
+bind_color = "mod:saga-edition:c31"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B12"
+kind = "label"
+left = 272
+top = 393
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b32"
+bind_color = "mod:saga-edition:c32"
+bind_visible = "mod:saga-edition:bp_on"
+
+[[control]]
+tag = "LBL_SGF_B13"
+kind = "label"
+left = 272
+top = 412
+width = 442
+height = 19
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:b33"
+bind_color = "mod:saga-edition:c33"
+bind_visible = "mod:saga-edition:bp_on"
 
 [[control]]
 tag = "BTN_SGF_ROW0"

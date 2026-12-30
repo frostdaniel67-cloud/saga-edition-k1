@@ -18,6 +18,7 @@ SIM(rng_next_u32) i32 rng_next_u32(void);
 SIM(emit_sim_cmd) i32 emit_sim_cmd(const void *cmd, i32 len);
 
 enum { TAG_PULSE = 1, TAG_BEAT = 2, TAG_CLASS = 3, TAG_SPAWN = 4, TAG_LEARN = 5, TAG_BUTTONS = 10, TAG_STATS = 13, TAG_WHO = 66, TAG_LEVEL = 90, TAG_NEXT = 91, TAG_POLL = 93, TAG_HOME = 94, TAG_PICK = 96, TAG_FIGHT = 98, TAG_NAME = 99, TAG_REPORT = 140 };
+enum { TAG_BUILD = 177, TAG_GEAR = 178 };  // the report of the fight asks for the build and the gear of somebody
 enum { SOLDIER = 0, SCOUT = 1, SCOUNDREL = 2, WEAPON_MASTER = 11 };  // rows of classes.2da
 enum { SIDE_PARTY = 1, SIDE_HOSTILE = 2, SIDE_ALIVE = 8, SIDE_DOWNED = 16, SIDE_FIGHTS = 32, SIDE_PLAYER = 64 };
 enum { ROUND_SPELL = 65534, ROUND_MOD = 13, MOD_STUN = 2, MOD_KNOCKDOWN = 4, CAST_POWER = 3, CAST_AT = 1, CAST_FREE = 2, NOTICE = 17, SET_TARGET = 10, BLOW = 1, EXCHANGE = 2, LEAP = 7 };
@@ -420,7 +421,7 @@ static void known_feats(u32 id, u32 *into)
 
 // ---------------------------------------------------------------- Scripts
 // Starts a script of this mod: a power that costs nothing, at a place that carries numbers.
-enum { DO_SPEED = 1, DO_HIDE, DO_SKILLS, DO_SLOW, DO_HURT, DO_DARK, DO_COUNT, DO_HURT_ALL, DO_ROOT, DO_NAME, DO_CLASS, DO_TELL, DO_WHO, DO_GROW, DO_SPAWN, DO_FORCE, DO_LEVEL };
+enum { DO_SPEED = 1, DO_HIDE, DO_SKILLS, DO_SLOW, DO_HURT, DO_DARK, DO_COUNT, DO_HURT_ALL, DO_ROOT, DO_NAME, DO_CLASS, DO_TELL, DO_WHO, DO_GROW, DO_SPAWN, DO_FORCE, DO_LEVEL, DO_GEAR, DO_WORN };
 static void start_script(u32 who, u32 target, int power, float x, float y, float z)
 {
     CastPower p;
@@ -755,6 +756,24 @@ static void note(int feat, int attack, int damage)
     noted.f.part[noted.f.count++] = x;
 }
 #define NOTE(feat) do { if (noting.on) note(feat, attack, damage); } while (0)
+// The same for the defenses, only while the report asks for the build of somebody (TAG_BUILD).
+static struct { int on, ac, save, tougher; } looking;
+static struct { Notice n; Body b; } shape;
+static void look(int feat, int ac, int save, int tougher)
+{
+    int d = ac - looking.ac, v = save - looking.save, m = tougher - looking.tougher;
+    looking.ac = ac, looking.save = save, looking.tougher = tougher;
+    if (!d && !v && !m) return;
+    Detail *x = 0;
+    for (int i = 0; i < shape.b.count; i++) if (shape.b.detail[i].feat == feat) x = &shape.b.detail[i];
+    if (!x) {
+        // More than there is room for: the last line is for all the rest.
+        if (shape.b.count == MOST_DETAILS) x = &shape.b.detail[MOST_DETAILS - 1], x->feat = WHY_REST;
+        else x = &shape.b.detail[shape.b.count++], x->feat = (u16)feat;
+    }
+    x->ac = (i8)(x->ac + d), x->save = (i8)(x->save + v), x->threshold = (i8)(x->threshold + m);
+}
+#define LOOK(feat) do { if (looking.on) look(feat, ac, save, tougher); } while (0)
 // The same in the middle of a hit, where nobody can be told. The next pulse does it.
 static void flare(Talents *t, int feat)
 {
@@ -1507,8 +1526,8 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         t.has[HAS32 - 1] &= FEATS & 31 ? (1u << (FEATS & 31)) - 1 : ~0u;
         t.read_at = knew ? 0 : (u8)(c->id & 7);
         if (ours) {
-            if (!fights) {
-                if (!t.name && t.asked_name < 5) start_script(c->id, NO_ID, ROW_DO, DO_NAME, 0, 0), t.asked_name++;
+            if (!fights && !looking.on) {
+                if (!t.name && t.asked_name % WORN_ONE < 5) start_script(c->id, NO_ID, ROW_DO, DO_NAME, 0, 0), t.asked_name++;
                 else if (count_first(c->id, &info) || learn_next(c->id, &t, known, &info)) t.read_at = 8;
             }
             // What there is to choose.
@@ -1548,7 +1567,7 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
 
     // A new game: the player is a Jedi of the first level, and says what he became after that.
     // The script asks only once. Another try follows in case a scene was in the way.
-    if (c->side & SIDE_PLAYER && sheet.level == 1 && jedi_only && !fights && !(t.bits & TL_ASKED)) {
+    if (c->side & SIDE_PLAYER && sheet.level == 1 && jedi_only && !fights && !looking.on && !(t.bits & TL_ASKED)) {
         if (!t.asked) t.asked = now + 3000;
         else if (passed(now, t.asked)) start_script(c->id, NO_ID, ROW_MENU, 1, 0, 0), t.asked = now + 20000;
     }
@@ -1592,11 +1611,21 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
 
     int penalty = PENALTY[min(s.step, 5)];
     int ac = -penalty, attack = -penalty, save = -penalty;
+    if (looking.on) shape.b.count = 0, looking.ac = looking.save = looking.tougher = 0;
+    LOOK(WHY_TRACK);
     // Reflex Defense counts the level or the armor, whichever is higher.
     int armor = max(sheet.defense_base - 10, 0), body = o->defenses ? level + reflex : 0, best = max(armor, body);
-    if (has(&t, F_ARMORED_DEFENSE)) best = max(best, armor + level / 2);
-    if (has(&t, F_IMPROVED_ARMORED_DEFENSE)) best = max(best, body + armor / 2);
-    ac += min(best - armor, 30);
+    // The talents count only what somebody wears. `armor` also has the natural armor, the class bonus of
+    // the game and, in KOTOR II, a part of the player's level. With those the level would count twice.
+    int worn = min(max(t.asked_name / WORN_ONE - 1, 0), armor);
+    if (has(&t, F_ARMORED_DEFENSE)) best = max(best, worn + level / 2);
+    if (has(&t, F_IMPROVED_ARMORED_DEFENSE)) best = max(best, body + worn / 2);
+    // Only a script can read it, and an opponent has to ask (TAG_NAME). The party can change its armor, so it is asked again.
+    u32 beat_of = now / 250 + c->id;
+    if (fights && !looking.on && has(&t, F_ARMORED_DEFENSE) && a.target != NO_ID && a.target != c->id && asked_now < 4 && beat_of % (t.asked_name < WORN_ONE ? 16 : 128) == 0 && (ours || t.asked_name < WORN_ONE))
+        asked_now++, start_script(a.target, c->id, ROW_DO, DO_WORN, 0, 0);
+    int lift = min(best - armor, 30);
+    ac += lift, looking.ac += lift;  // the report has a line of its own for this
     int damage = 0;
     noting.on = c->id == note_id, noting.attack = noting.damage = 0;
     if (noting.on) {
@@ -1624,14 +1653,24 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
     // The attack bonus of the game grows with the class, and its saving throws by a third or a half of the level.
     if (b.shift) attack += part_of(sheet.bab * b.shift, own_level), save += part_of(b.shift * 5, 12);
     NOTE(WHY_SHIFT);
+    LOOK(WHY_SHIFT);
 
     // The talents and feats that only change a number.
     int arts = has(&t, F_MARTIAL_ARTS_1) + has(&t, F_MARTIAL_ARTS_2) + has(&t, F_MARTIAL_ARTS_3);
     int saber = has(&t, F_LIGHTSABER_DEFENSE_1) + has(&t, F_LIGHTSABER_DEFENSE_2) + has(&t, F_LIGHTSABER_DEFENSE_3);
-    ac += has(&t, F_IMPROVED_DEFENSES) + has(&t, F_DODGE) + has(&t, F_SECOND_SKIN) + arts;
-    save += has(&t, F_IMPROVED_DEFENSES) + 2 * has(&t, F_RESIST_DARK_SIDE);
+    ac += has(&t, F_IMPROVED_DEFENSES), save += has(&t, F_IMPROVED_DEFENSES);
+    LOOK(F_IMPROVED_DEFENSES);
+    ac += has(&t, F_DODGE);
+    LOOK(F_DODGE);
+    ac += has(&t, F_SECOND_SKIN);
+    LOOK(F_SECOND_SKIN);
+    ac += arts;
+    LOOK(F_MARTIAL_ARTS_1);
+    save += 2 * has(&t, F_RESIST_DARK_SIDE);
+    LOOK(F_RESIST_DARK_SIDE);
     if (weapon == SABER) ac += two && has(&t, F_JARKAI) ? 2 * saber : saber;
     else damage += 2 * has(&t, F_WEAPON_SPECIALIZATION);
+    LOOK(F_LIGHTSABER_DEFENSE_1);
     NOTE(F_WEAPON_SPECIALIZATION);
     if (weapon == FISTS) damage += arts;
     NOTE(F_MARTIAL_ARTS_1);
@@ -1669,18 +1708,22 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         case C_STILL: counts = passed(now, t.still + AIM_MS); break;
         case C_DARK: counts = (t.bits & TL_DARK) != 0; break;
         case C_LIGHT: counts = (t.bits & TL_FAITH) != 0; break;
-        case C_ARMOR: counts = armor > 0; break;
+        case C_ARMOR: counts = worn > 0; break;
         case C_DOWN: counts = s.step > 0; break;
         case C_DEXTERITY: if (weapon == SABER) damage += max(sheet.mods[1] - sheet.mods[0], 0); break;
         }
         if (counts) ac += p->ac, attack += p->attack, save += p->save, damage += p->damage, tougher += p->threshold;
         NOTE(p->feat);
+        LOOK(p->feat);
     }
     // The features of the classes that grow with the levels: 1 at the second level, and up to 5.
     if (ours || built) {
         if (runs) ac += RANK(KIND_ACE_PILOT);
+        LOOK(F_VEHICLE_DODGE);
         if (half_max(&a)) ac += RANK(KIND_OUTLAW);
+        LOOK(F_FUGITIVE);
         ac += min(ours ? party->standing - 1 : 1, max(RANK(KIND_CRIME_LORD), RANK(KIND_OFFICER)));
+        LOOK(F_COMMAND_COVER);
         if (weapon == BLASTER && (sheet.weapons[0].wield == 5 || sheet.weapons[0].wield == 6)) damage += RANK(KIND_GUNSLINGER);
         NOTE(F_TRUSTY_SIDEARM);
         if (first) damage += RANK(KIND_ASSASSIN);
@@ -1688,14 +1731,19 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         if (first) damage += RANK(KIND_VANGUARD), attack += RANK(KIND_VANGUARD);
         NOTE(F_SURPRISE_ATTACK);
         save += RANK(KIND_INDEPENDENT_DROID);
+        LOOK(F_INDEPENDENT_SPIRIT);
         tougher += 2 * RANK(KIND_MARTIAL_ARTS_MASTER);
+        LOOK(F_TOUGH_AS_DURASTEEL);
         if (ours && party->share_by != NO_ID && party->share_by != c->id) attack += party->share, damage += party->share;
         NOTE(F_SHARE_TALENT);
         if (ours && party->lead_by != NO_ID) ac += 2;
+        LOOK(F_LEAD_INFILTRATOR);
         if (ours && sheet.race == 5) attack += party->network, damage += party->network, ac += party->network;
         NOTE(F_NETWORKED_MIND);
+        LOOK(F_NETWORKED_MIND);
         if (t.foe && a.target == t.foe) attack += max(RANK(KIND_BOUNTY_HUNTER), 1), ac += max(RANK(KIND_BOUNTY_HUNTER), 1);
         NOTE(F_FAMILIAR_FOE);
+        LOOK(F_FAMILIAR_FOE);
     }
     s.threshold = (u16)(s.threshold + tougher);
     for (int i = 0; i < BUFFS; i++) {
@@ -1703,13 +1751,17 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         if (passed(now, t.buff[i].until)) { t.buff_of[i] = 0; continue; }
         ac += t.buff[i].ac, attack += t.buff[i].attack, save += t.buff[i].save, damage += t.buff[i].damage;
         NOTE(feat_of(t.buff_of[i]));
+        LOOK(feat_of(t.buff_of[i]));
     }
     if (!passed(now, t.open_until)) ac -= 2;
+    LOOK(WHY_OPEN);
     if (ours) {
         damage += party->damage;
         NOTE(F_IGNITE_FERVOR);
         if (party->cover_by != NO_ID && party->cover_by != c->id) ac++;
+        LOOK(F_COVER_FIRE);
         if (party->team_by != NO_ID && party->team_by != c->id) ac++;
+        LOOK(F_ONE_FOR_THE_TEAM);
         if (party->fame_by != NO_ID && party->fame_by != c->id) damage++;
         NOTE(F_SHARED_NOTORIETY);
     } else {
@@ -1717,6 +1769,41 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         for (int i = 0; i < party->fears; i++) if (party->fear[i].level >= sheet.level && near(a.pos, party->fear[i].at, 10)) fear = max(fear, party->fear[i].much);
         attack -= fear;
         NOTE(F_INSPIRE_FEAR_1);
+    }
+    // Only the report wanted to know. Nothing changes.
+    if (looking.on) {
+        Body *x = &shape.b;
+        memset(x->kind, 255, sizeof x->kind);
+        if (ours) for (int i = 0, k = 0; i < path.count; i++) {
+            // The same class can come back, and then its levels belong together.
+            int kind = path.row[i] == 255 ? NO_KIND : kind_of(class_of(path.row[i])), at = 0;
+            if (kind >= ALL_KINDS) continue;
+            while (at < k && x->kind[at] != kind) at++;
+            if (at == k) { if (k == 5) continue; k++; }
+            x->kind[at] = (u8)kind, x->levels[at] = (u8)(x->levels[at] + path.levels[i]);
+        }
+        else if (built) memcpy(x->kind, b.kind, 3), memcpy(x->levels, b.levels, 3);
+        x->id = c->id;
+        x->hp = (i16)min(a.hp / 100, 32000), x->max_hp = (i16)min(a.max_hp / 100, 32000), x->fp = (i16)min(a.fp / 100, 32000), x->max_fp = (i16)min(a.max_fp / 100, 32000);
+        x->defense = sheet.defense, x->base = sheet.defense_base, x->dex = sheet.defense_dex, x->effects = sheet.defense_effects;
+        memcpy(x->saves, sheet.saves, sizeof x->saves);
+        x->resist = (i16)(sheet.force_resistance ? max(min(sheet.force_resistance - sheet.level - 5, 15), 0) : 0);
+        x->own_ac = old.ac, x->own_save = old.save;
+        x->threshold = s.threshold, x->bab = sheet.bab;
+        memcpy(x->abilities, sheet.abilities, 6), memcpy(x->mods, sheet.mods, 6);
+        x->level = sheet.level, x->own_level = (u8)own_level, x->counts = (u8)level;
+        x->flags = (u8)((ours ? FIGHTER_PARTY : 0) | (built && b.boss ? FIGHTER_BOSS : 0) | (o->defenses ? 0 : BODY_NO_LEVEL));
+        x->reflex = (u8)reflex, x->fortitude = (u8)fortitude, x->armor = (u8)min(armor, 255), x->size = (u8)size;
+        x->step = s.step, x->good_evil = sheet.good_evil, x->race = sheet.race, x->lift = (i8)lift;
+        x->tough = (u8)(5 * has(&t, F_IMPROVED_THRESHOLD));
+        send(&shape.n, 10, 72 + x->count * (int)sizeof(Detail));
+        struct { Notice n; Knows k; } knows;
+        memset(&knows, 0, sizeof knows);
+        knows.k.id = c->id, memcpy(knows.k.has, t.has, sizeof t.has);
+        for (int i = 0; i < ASKED_FEATS; i++) if (has_feat(c->id, ASKED_FEAT[i]) == 1) put(knows.k.feats, i);
+        for (int i = 0; i < ASKED_POWERS; i++) if (has_power(c->id, ASKED_POWER[i]) == 1) put(knows.k.powers, i);
+        send(&knows.n, 11, sizeof(Knows));
+        return;
     }
     if (t.more & TM_MELEE_HIT) {
         t.more &= (u8)~TM_MELEE_HIT;
@@ -1879,6 +1966,41 @@ static void orders(u32 now, const Options *o, const Combatant *all, int count, u
     for (int i = 0; i < count; i++) if (all[i].side & SIDE_PARTY && all[i].side & SIDE_ALIVE) beat(all[i].id, now, all, count);
 }
 
+// What each member of the party does for the others.
+static void see_party(Party *party, const Combatant *all, int count)
+{
+    memset(party, 0, sizeof *party);
+    party->cover_by = party->team_by = party->fame_by = party->share_by = party->lead_by = NO_ID;
+    for (int i = 0; i < count; i++) {
+        u16 side = all[i].side;
+        Talents t;
+        if (!(side & SIDE_PARTY)) continue;
+        if (side & SIDE_DOWNED) party->down = 1;
+        if (!(side & SIDE_ALIVE) || side & SIDE_DOWNED || read_component(all[i].id, 1, &t, sizeof t) != sizeof t) continue;
+        party->damage = max(party->damage, 2 * has(&t, F_IGNITE_FERVOR));
+        party->zeal |= has(&t, F_INSPIRE_ZEAL);
+        Actor a;
+        Sheet sheet;
+        if (has(&t, F_COVER_FIRE) && side & SIDE_FIGHTS && read_sheet(all[i].id, &sheet) >= 0 && sheet.weapons[0].delivery == BLASTER) party->cover_by = all[i].id;
+        if (has(&t, F_ONE_FOR_THE_TEAM)) party->team_by = all[i].id;
+        if (has(&t, F_SHARED_NOTORIETY)) party->fame_by = all[i].id;
+        party->standing++;
+        if (has(&t, F_LEAD_INFILTRATOR)) party->lead_by = all[i].id;
+        if ((has(&t, F_SHARE_TALENT) || has(&t, F_NETWORKED_MIND)) && read_sheet(all[i].id, &sheet) >= 0) {
+            Path path;
+            u8 kinds[ALL_KINDS];
+            path_of(all[i].id, &sheet, t.name, &path), level_kinds(&path, kinds);
+            if (has(&t, F_SHARE_TALENT)) party->share_by = all[i].id, party->share = 1 + (kinds[KIND_OFFICER] >= 6);
+            if (has(&t, F_NETWORKED_MIND)) party->network = 1 + (kinds[KIND_DROID_COMMANDER] >= 6);
+        }
+        if (has(&t, F_INSPIRE_FEAR_1) && party->fears < 4 && read_actor_summary(all[i].id, &a) >= 0) {
+            memcpy(party->fear[party->fears].at, a.pos, sizeof a.pos);
+            party->fear[party->fears].level = t.level;
+            party->fear[party->fears++].much = has(&t, F_INSPIRE_FEAR_3) ? 4 : has(&t, F_INSPIRE_FEAR_2) ? 2 : 1;
+        }
+    }
+}
+
 EXPORT(kjk_on_action) i32 kjk_on_action(const ActionCtx *in, u32 in_len, EffectCmds *out, u32 out_len)
 {
     u32 now = (u32)in->now, actor = in->actor;
@@ -1903,6 +2025,33 @@ EXPORT(kjk_on_action) i32 kjk_on_action(const ActionCtx *in, u32 in_len, EffectC
         u32 who[2];
         memcpy(who, (const u8 *)in + sizeof *in, 8);
         start_script(who[1], who[0], ROW_DO, DO_TELL, 0, 0);
+        return 0;
+    }
+    if (in->tag == TAG_GEAR && in->len >= 8) {
+        // What somebody wears and holds. Only a script can read that, and it answers the way of a name.
+        u32 who[2];
+        memcpy(who, (const u8 *)in + sizeof *in, 8);
+        start_script(who[1], who[0], ROW_DO, DO_GEAR, 0, 0);
+        return 0;
+    }
+    if (in->tag == TAG_BUILD) {
+        // The whole build of somebody whom the rules know already.
+        u32 who;
+        if (in->len < 4) return 0;
+        memcpy(&who, (const u8 *)in + sizeof *in, 4);
+        Combatant all[MOST_NEAR];
+        Saga s;
+        int count = min(list_active_combatants(all, MOST_NEAR), MOST_NEAR);
+        for (int i = 0; i < count; i++) {
+            int ours = all[i].side & SIDE_PARTY;
+            if (all[i].id != who || read_component(who, 0, &s, sizeof s) != sizeof s || !(s.flags & SG_KNOWN) || !ours != !(s.flags & SG_PARTY)) continue;
+            if (!ours && (!(s.flags & SG_BUILT) || off_level(who))) continue;
+            Party party;
+            see_party(&party, all, count);
+            looking.on = 1;
+            update(&all[i], now, now64, &o, &party);
+            break;
+        }
         return 0;
     }
     if (in->tag == TAG_SPAWN) {
@@ -2048,39 +2197,9 @@ EXPORT(kjk_on_action) i32 kjk_on_action(const ActionCtx *in, u32 in_len, EffectC
         return 0;
     }
 
-    // First the party: what each member does for the others.
     Party party;
-    memset(&party, 0, sizeof party);
-    party.cover_by = party.team_by = party.fame_by = party.share_by = party.lead_by = NO_ID;
     share_careers(all, count);
-    for (int i = 0; i < count; i++) {
-        u16 side = all[i].side;
-        Talents t;
-        if (!(side & SIDE_PARTY)) continue;
-        if (side & SIDE_DOWNED) party.down = 1;
-        if (!(side & SIDE_ALIVE) || side & SIDE_DOWNED || read_component(all[i].id, 1, &t, sizeof t) != sizeof t) continue;
-        party.damage = max(party.damage, 2 * has(&t, F_IGNITE_FERVOR));
-        party.zeal |= has(&t, F_INSPIRE_ZEAL);
-        Actor a;
-        Sheet sheet;
-        if (has(&t, F_COVER_FIRE) && side & SIDE_FIGHTS && read_sheet(all[i].id, &sheet) >= 0 && sheet.weapons[0].delivery == BLASTER) party.cover_by = all[i].id;
-        if (has(&t, F_ONE_FOR_THE_TEAM)) party.team_by = all[i].id;
-        if (has(&t, F_SHARED_NOTORIETY)) party.fame_by = all[i].id;
-        party.standing++;
-        if (has(&t, F_LEAD_INFILTRATOR)) party.lead_by = all[i].id;
-        if ((has(&t, F_SHARE_TALENT) || has(&t, F_NETWORKED_MIND)) && read_sheet(all[i].id, &sheet) >= 0) {
-            Path path;
-            u8 kinds[ALL_KINDS];
-            path_of(all[i].id, &sheet, t.name, &path), level_kinds(&path, kinds);
-            if (has(&t, F_SHARE_TALENT)) party.share_by = all[i].id, party.share = 1 + (kinds[KIND_OFFICER] >= 6);
-            if (has(&t, F_NETWORKED_MIND)) party.network = 1 + (kinds[KIND_DROID_COMMANDER] >= 6);
-        }
-        if (has(&t, F_INSPIRE_FEAR_1) && party.fears < 4 && read_actor_summary(all[i].id, &a) >= 0) {
-            memcpy(party.fear[party.fears].at, a.pos, sizeof a.pos);
-            party.fear[party.fears].level = t.level;
-            party.fear[party.fears++].much = has(&t, F_INSPIRE_FEAR_3) ? 4 : has(&t, F_INSPIRE_FEAR_2) ? 2 : 1;
-        }
-    }
+    see_party(&party, all, count);
     orders(now, &o, all, count, actor, aim);
     if (o.companions && (now / 250) % 4 == 0)
         for (int i = 0; i < count; i++)
@@ -2182,17 +2301,37 @@ EXPORT(kjk_on_damage) i32 kjk_on_damage(const DamageCtx *in, u32 in_len, u8 *out
     if (row[ROW_DO] != 65535 && in->spell == row[ROW_DO]) {
         memset(&told.called, 0, sizeof told.called);
         const u8 *e = (const u8 *)in + sizeof *in;
-        int letters = 0;
+        int letters = 0, pieces = 0;
+        u16 gear[8] = {0};
         for (int i = 0; i < in->lasting; i++, e += 32) {
             i16 amount;
             memcpy(&amount, e + 22, 2);
+            if (amount > GEAR_FROM && amount < GEAR_FROM + 5000 && e[25] < 8) gear[e[25]] = (u16)(amount - GEAR_FROM), pieces++;
             if (amount > 5000 && amount < 25000 && e[25] < 8) told.called.part = amount > 15000, told.called.two[e[25]] = (u16)(amount - (amount > 15000 ? 15000 : 5000)), letters++;
         }
+        if (!letters && pieces) letters = pieces, told.called.part = GEAR_PART, memcpy(told.called.two, gear, sizeof gear);
         if (letters) {
             u32 none = 0;
             told.called.id = in->target;
             memcpy(out, &none, 4);
             tell_after(out, out_len, 16, 9, sizeof(Called));
+            return 0;
+        }
+    }
+    // The Defense of the armor that somebody wears (DO_WORN). It stays with the talents that need it.
+    if (row[ROW_DO] != 65535 && in->spell == row[ROW_DO] && found & 2) {
+        const u8 *e = (const u8 *)in + sizeof *in;
+        int worn = 0;
+        for (int i = 0; i < in->lasting; i++, e += 32) {
+            i16 amount;
+            memcpy(&amount, e + 22, 2);
+            if (amount > WORN_FROM && amount <= WORN_FROM + 1 + MOST_WORN) worn = amount - WORN_FROM;
+        }
+        if (worn) {
+            CompWrite w = {1, sizeof t, 1, {0}};
+            u32 none = 0, one = 1;
+            t.asked_name = (u8)(t.asked_name % WORN_ONE + WORN_ONE * worn);
+            memcpy(out, &none, 4), memcpy(out + 16, &one, 4), memcpy(out + 20, &w, sizeof w), memcpy(out + 28, &t, sizeof t);
             return 0;
         }
     }

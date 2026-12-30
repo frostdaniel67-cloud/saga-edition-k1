@@ -45,6 +45,55 @@ void Spell(object oWho, string sName, int nFrom, int nBase)
     ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDamage(1, DAMAGE_TYPE_UNIVERSAL), oWho);
 }
 
+// Tells the rules what somebody wears and holds, for the page BUILD of LAST FIGHT. Each piece has a letter
+// for the place and the half of the name, one for the Defense that the item gives, and 14 letters of the name.
+// The last piece has no name. src/build_page.h has the same places in the same order.
+int Place(int n)
+{
+    if (n == 0) return 4;   // right hand
+    if (n == 1) return 5;   // left hand
+    if (n == 2) return 1;   // body
+    if (n == 3) return 0;   // head
+    if (n == 4) return 3;   // hands
+    if (n == 5) return 10;  // belt
+    if (n == 6) return 9;   // implant
+    if (n == 7) return 7;   // left arm
+    if (n == 8) return 8;   // right arm
+    if (n == 9) return 17;  // the hide of a creature
+    if (n == 10) return 14; // its claws and its bite
+    if (n == 11) return 15;
+    if (n == 12) return 16;
+    if (n == 13) return 18; // the second set of weapons, in KOTOR II
+    return 19;
+}
+
+void Gear(object oWho)
+{
+    string sLetters = " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'-.";
+    float fWait = 0.0;
+    int n;
+    for (n = 0; n < 15; n++)
+    {
+        object oItem = GetItemInSlot(Place(n), oWho);
+        if (GetIsObjectValid(oItem))
+        {
+            string sName = GetName(oItem);
+            int nDefense = GetItemACValue(oItem);
+            if (nDefense < 0) nDefense = 0;
+            if (nDefense > 60) nDefense = 60;
+            string sDefense = GetSubString(sLetters, nDefense, 1);
+            DelayCommand(fWait, Spell(oWho, GetSubString(sLetters, 2 * n, 1) + sDefense + GetSubString(sName, 0, 14), 0, 25000));
+            fWait = fWait + 0.3;
+            if (GetStringLength(sName) > 14)
+            {
+                DelayCommand(fWait, Spell(oWho, GetSubString(sLetters, 2 * n + 1, 1) + sDefense + GetSubString(sName, 14, 14), 0, 25000));
+                fWait = fWait + 0.3;
+            }
+        }
+    }
+    DelayCommand(fWait, Spell(oWho, GetSubString(sLetters, 60, 1), 0, 25000));
+}
+
 // Says a number to the rules the way of an ability (sge_act): bits as immunities that do not exist.
 void Tell(int nRow, float fTime)
 {
@@ -183,6 +232,18 @@ void main()
             SetLocalBoolean(OBJECT_SELF, FloatToInt(fTime + 0.5) + nAt, nMuch % 2);
             nMuch = nMuch / 2;
         }
+    }
+    if (nWhat == 18) Gear(oTarget);
+    if (nWhat == 19)
+    {
+        // The Defense of the armor on the body, for the talents that count it.
+        object oWorn = GetItemInSlot(1, oTarget);
+        int nWorn = 0;
+        if (GetIsObjectValid(oWorn)) nWorn = GetItemACValue(oWorn);
+        if (nWorn < 0) nWorn = 0;
+        if (nWorn > 29) nWorn = 29;
+        ApplyEffectToObject(DURATION_TYPE_TEMPORARY, EffectSkillIncrease(0, 30001 + nWorn), oTarget, 0.1);
+        ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDamage(1, DAMAGE_TYPE_UNIVERSAL), oTarget);
     }
     if (nWhat == 12)
     {
