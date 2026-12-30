@@ -4,6 +4,7 @@
 #include "feats.h"
 #include "points.h"
 #include "words.h"
+#include "powers.h"
 #include "talents.h"
 #include "looks.h"
 #include "picks.h"
@@ -12,6 +13,9 @@ typedef struct { float x, y, nx, ny, depth; u32 flags; } ScreenPoint;
 VIEW(read_frame_info) i32 read_frame_info(Frame *out);
 VIEW(read_component_batch) i32 read_component_batch(i32 index, i32 start, void *out, i32 most);
 VIEW(read_entity_by_id) i32 read_entity_by_id(u32 id, Entity *out);
+typedef struct { u32 id; float aim[3], speed[3]; u8 style, lit, grounded, p0; u32 flags, p1; } Seen;
+_Static_assert(sizeof(Seen) == 40, "Seen");
+VIEW(read_entity_ext) i32 read_entity_ext(u32 id, Seen *out);
 VIEW(bus_set_bool) i32 bus_set_bool(const char *key, i32 len, i32 on);
 VIEW(bus_set_str) i32 bus_set_str(const char *key, i32 len, const char *text, i32 n);
 VIEW(bus_set_i64) i32 bus_set_i64(const char *key, i32 len, long long n);
@@ -39,6 +43,7 @@ static const Look *look_of(int id) { return &LOOKS[id < FEATS ? id : id - X_OPEN
 enum { PAUSED = 1, TALKING = 2, UI_OPEN = 8, MINIGAME = 64, IN_COMBAT = 512 };
 static u64 pulsed, beaten;
 static u32 own_id;
+static int own_lines, own_weapon, classic;  // the player's feat attacks and weapon, and whether this is Classic combat
 static u8 rows[8192] __attribute__((aligned(8)));
 static const char *const STATE[6] = {"", "CONDITION -1", "CONDITION -2", "CONDITION -5", "CONDITION -10", "HELPLESS"};
 static int differs(const void *a, const void *b, int bytes) { const u8 *x = a, *y = b; for (int i = 0; i < bytes; i++) if (x[i] != y[i]) return 1; return 0; }
@@ -245,12 +250,23 @@ static void draw_menu(void)
     const char *start = mode == LEVEL ? tab == L_TALENTS ? START[0] : START[1] : START[mode];
     if (only_bonus() && info.last_kind >= BASE_KINDS) start = "A prestige class gives no bonus feats. It gives talents and its class features.";
     if (mode == TALENTS && !info.kinds) start = "You have no class with talents yet.";
-    bus_set_i64(KEY("about"), g ? g->about : 0);
+    // Powers have words of their own about their check, in smaller letters. Without the check the old ones are right.
+    const char *const *check = 0;
+    if (chosen >= F_FORCE_DISARM && chosen < F_FORCE_DISARM + OWN_POWERS && info.droid & 2) check = POWER_WORDS[chosen - F_FORCE_DISARM];
+    if (chosen >= FIRST_POWER && info.droid & 2 && (!(info.droid & 4) || NO_CHECK[chosen - FIRST_POWER])) check = POWER_WORDS[OWN_POWERS + chosen - FIRST_POWER];
+    for (int i = 0; i < POWER_LINES; i++) { int m = key_of('p', i, ""); say(key_text, m, check ? check[i] : ""); }
+    bus_set_i64(KEY("about"), g && !check ? g->about : 0);
     for (int i = 0; i < 5; i++) {
         int m = key_of('d', i, "");
-        say(key_text, m, w ? w->line[i] : g ? i == 4 ? g->needs : "" : i ? "" : start);
+        say(key_text, m, check && i < 4 ? "" : w ? w->line[i] : g ? i == 4 ? g->needs : "" : i ? "" : start);
     }
-    if (chosen >= 0 && knows(chosen)) { int m = key_of('d', 4, ""); say(key_text, m, ""); }
+    if (chosen >= 0 && knows(chosen)) {
+        // kjk puts a new feat attack on the action bar only for a character without any power, and the
+        // abilities of this mod are powers. So say where it is.
+        int m = key_of('d', 4, ""), line = -1;
+        for (int i = 0; i < LINES_ALL; i++) for (int k = 0; k < 3; k++) if (NEEDS[chosen].kept == 2 && NEEDS[chosen].row == LINE_ROWS[i][k]) line = i;
+        say(key_text, m, line >= 0 ? "To use it, put it on the action bar: Abilities page, button Action bar." : "");
+    }
     // Why not: the points come last, because everything else has its own line already.
     if (chosen >= 0 && !knows(chosen) && (no_force(&info, chosen) || (may_learn(&info, chosen) && !open_to(chosen)))) {
         line_end = 0;
@@ -319,7 +335,7 @@ static void show_pick(int on)
 }
 
 // ---------------------------------------------------------------- The page of numbers
-enum { LINES = 13, LISTED = MOST_EFFECTS };
+enum { LINES = 14, LISTED = MOST_EFFECTS };
 static Stats stats;
 static void put_line(int n) { int m = key_of('v', n, ""); bus_set_str(key_text, m, line, min(line_end, 126)); line_end = 0; }
 static void add_time(int seconds)
@@ -346,7 +362,9 @@ static void draw_stats(void)
     add_signed(x->bab), put_line(6);
     add_signed(x->attack), put_line(7);
     add_signed(x->damage), add("   (half your level "), add_signed(x->half), add(")"), put_line(8);
-    add_signed(x->words), add("   (on a d20, against Will)"), put_line(9);
+    add_signed(x->words);
+    add("   (on a d20, against Will)");
+    put_line(9);
     if (x->wind) add("Ready in "), add_time(x->wind); else add("Ready");
     add("   (heals "), add_number(x->heal), add(")"), put_line(10);
     add_number(x->talents), add("   (feats "), add_number(x->feats), add(", Force powers "), add_number(x->powers), add(")"), put_line(11);
@@ -357,6 +375,9 @@ static void draw_stats(void)
     if (n_feats) add_points("FEATS", n_feats);
     if (powers) add_points("POWERS", powers);
     put_line(12);
+    // Only somebody who has the skill sees its line.
+    if (info.skill) add_signed(x->force), add("   (trained)");
+    put_line(13), bus_set_bool(KEY("skill_line"), info.skill != 0);
     for (int i = 0; i < LISTED; i++) {
         int n = key_of('x', i, "_on");
         bus_set_bool(key_text, n, i < x->count);
@@ -384,6 +405,7 @@ static void show_stats(int on)
     bus_set_bool(KEY("stats"), on);
     bus_set_bool(KEY("any"), on || open || fight_open);
     if (on) return;
+    bus_set_bool(KEY("skill_line"), 0);
     if (!open) for (int i = 0; i < 3; i++) { int n = key_of('w', i, "_on"); bus_set_bool(key_text, n, 0); }
     bus_set_bool(KEY("quiet"), 0);
     static const char *const ENDS[3] = {"_on", "", "_i"};
@@ -533,6 +555,20 @@ static void tell(const Said *s, u64 now)
     if (s->what == SAY_NO_SABER) add(": you need a lightsaber");
     if (s->what == SAY_FAILED) add(": no effect");
     if (s->what == SAY_NOBODY) add(": nobody to use it on");
+    if (s->force && (s->what == SAY_FAILED || s->what == SAY_WORKED)) add(" (Use the Force "), add_number(s->force), add(")");
+    bus_set_str(KEY("said"), line, line_end);
+    bus_set_bool(KEY("said_on"), 1);
+    said_at = now;
+}
+
+// The check of a power of the game, the same way.
+static void said_power(const Hit *h, u64 now)
+{
+    const char *name = power_name(h->spell);
+    if (!name) return;
+    line_end = 0;
+    add(name), add(" (Use the Force "), add_number(max(h->d20 + h->bonus, 0)), add(")");
+    bus_set_icon(KEY("said_i"), word_of(F_FARSEEING)->icon, length(word_of(F_FARSEEING)->icon));
     bus_set_str(KEY("said"), line, line_end);
     bus_set_bool(KEY("said_on"), 1);
     said_at = now;
@@ -560,6 +596,7 @@ static void show_menu(int on)
     bus_set_bool(KEY("can"), 0);
     for (int i = 0; i < MOST_TABS; i++) { int n = key_of('b', i, "_on"); bus_remove(key_text, n); n = key_of('b', i, ""), bus_remove(key_text, n); n = key_of('c', i, ""), bus_remove(key_text, n); }
     bus_set_bool(KEY("m_low"), 0), bus_set_bool(KEY("m_mid"), 0), bus_set_bool(KEY("m_top"), 0);
+    for (int i = 0; i < POWER_LINES; i++) { int n = key_of('p', i, ""); bus_remove(key_text, n); }
     static const char *const ENDS[6] = {"_on", "", "_c", "_i", "_r", "_up"};
     for (int k = 0; k < 6; k++) {
         for (int i = 0; i < SLOTS; i++) { int n = key_of('s', i, ENDS[k]); bus_remove(key_text, n); }
@@ -583,11 +620,15 @@ static void run_menu(const Frame *f)
             static Fighter x;
             memset(&x, 0, sizeof x), memcpy(&x, at + sizeof *h, h->len);
             hear_fighter(&x, f->view_ms);
+            if (x.id == own_id) own_lines = x.lines, own_weapon = x.weapon;
         }
         if (h->tag == 9 && h->len == sizeof(Called)) hear_name((const Called *)(at + sizeof *h));
         if (h->tag == 1 && h->len == sizeof info) {
             memcpy(&info, at + sizeof *h, sizeof info);
             count_points();
+            line_end = 0;
+            if (info.skill) add_signed(info.skill - 101);
+            bus_set_str(KEY("skill"), line, line_end), bus_set_bool(KEY("skill_on"), info.skill != 0), line_end = 0;
             int b = info.button;
             if (b == B_OPEN || b == B_FEATS || b == B_POWERS) {
                 mode = b == B_OPEN ? TALENTS : b == B_FEATS ? FEATS_MENU : POWERS;
@@ -658,6 +699,10 @@ static void run_menu(const Frame *f)
     // level is there, and until everything that was chosen is learned.
     // The clock stands still in that time, so this counts pictures.
     int busy = watch || ((open || picking) && info.waiting);
+    // The skill menus show Use the Force of the character on the page, so they ask now and then.
+    static int looked;
+    if (!(f->flags & UI_OPEN)) looked = 0;
+    else if (looked++ % 30 == 0 && !busy) send_mod_input(0, KEY("ui_poll"), 0, 0);
     if (!busy || !(f->flags & UI_OPEN)) polled = 0;
     else if (polled++ % (soon > 0 ? 1 : 10) == 0) send_mod_input(0, KEY("ui_poll"), 0, 0);
     if (soon) soon--;
@@ -690,11 +735,12 @@ EXPORT(kjk_view_frame) void kjk_view_frame(void)
     Frame f;
     if (read_frame_info(&f) < 0) return;
     own_id = f.own;
+    u32 aim[2] = {f.target, (u32)style_of(f.own)};  // the rules cannot see the style
     if (!(f.flags & (PAUSED | TALKING | MINIGAME)) && (f.view_ms < pulsed || f.view_ms - pulsed >= 250)) {
-        send_mod_input(0, KEY("saga_pulse"), &f.target, 4);
+        send_mod_input(0, KEY("saga_pulse"), aim, 8);
         pulsed = beaten = f.view_ms;
     } else if (!(f.flags & (PAUSED | TALKING | MINIGAME)) && (f.view_ms < beaten || f.view_ms - beaten >= 80)) {
-        send_mod_input(0, KEY("saga_beat"), &f.target, 4);
+        send_mod_input(0, KEY("saga_beat"), aim, 8);
         beaten = f.view_ms;
     }
     int own = 0, target = 0, ready = 0, surge = 0, talent = 0;
@@ -721,6 +767,7 @@ EXPORT(kjk_view_frame) void kjk_view_frame(void)
     int low = read_entity_by_id(f.own, &e) >= 0 && e.hp > 0 && (surge ? e.hp < e.max_hp : e.hp * 2 <= e.max_hp);
     bus_set_bool(KEY("wind_on"), ready && low);
     run_menu(&f);
+    draw_feat(&f);
     static const char *const BUTTON[3][2] = {{"TALENTS", "TALENTS +"}, {"FEATS", "FEATS +"}, {"POWERS", "POWERS +"}};
     static const int FLAG[3] = {SG_TALENT, SG_FEAT, SG_POWER};
     line_end = 0;

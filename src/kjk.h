@@ -31,7 +31,8 @@ enum { SG_PARTY = 1, SG_KNOWN = 2, SG_FLOORED = 4, SG_HIT = 8, SG_SURGE = 16, SG
 enum { BUFFS = 10, FLARES = 4, WAITS = 16, QUEUE = 8 };
 typedef struct { u32 until; i8 ac, attack, save, damage; } Buff;
 // An ability that a character is about to do, or a blow of it that is about to land.
-typedef struct { u32 at, target; u8 act, stage, left, pad; } Move;
+// `kept` has nothing to do with the move: see keep_force in src/force.h.
+typedef struct { u32 at, target; u8 act, stage, left, kept; } Move;
 typedef struct {
     u32 has[HAS32];       // a bit for each thing of this mod in feats.h
     u16 learns[QUEUE];    // what the player chose while the game was paused: its number plus 1
@@ -62,9 +63,9 @@ typedef struct {
     i8 charisma;
     u8 more;         // TM_*
     u16 flare[FLARES]; // talents that did something to the character: the talent plus 1
-    u16 pool;        // small hits that add up to the damage threshold, in tenths of a point
-    u32 pool_until;  // when they are forgotten
-    u8 window;       // for how many seconds, from the player's setting
+    u16 pool;        // small hits that add up to the damage threshold, or the attack that lands now, in tenths of a point
+    u32 pool_until;  // when they are forgotten, or whose attack it is (from_one_source in src/rules.c)
+    u8 window;       // for how many seconds, from the player's setting, or ONE_HIT
     u8 soak;         // how much less damage each attack does until soak_until
     u8 name, asked_name;  // the number of its name in NAMES plus 1
     Move moves[3];
@@ -81,11 +82,14 @@ typedef struct {
     u8 state, hint;         // BUILD_*, and what the script says about it plus 1
     u8 kind[3], levels[3];  // KIND_*, or 255
     u8 boss, heroic;        // the levels that count, without those of a minion
-    u16 pad;
+    u8 version;             // BUILD_VERSION of the rules that made it, and BUILD_EXACT
+    i8 shift;               // how many levels the player's setting adds, or takes away
     u32 at;                 // until when the rules wait for the script
 } Build;
 _Static_assert(sizeof(Build) == QUEUE * 2, "Build");
-enum { BUILD_NONE, BUILD_ASKED, BUILD_READY };
+// KNOWN: the script has answered, but there are no classes. EXACT: its level never changes, because it
+// comes from the spawn menu or was in the party.
+enum { BUILD_NONE, BUILD_ASKED, BUILD_READY, BUILD_KNOWN, BUILD_VERSION = 1, BUILD_EXACT = 128, MOST_SHIFT = 10 };
 enum { SG_BUILT = SG_TALENT };  // only the party has something to choose
 enum { TL_OPEN = 1, TL_DARK = 2, TL_FELL = 4, TL_SPARED = 8, TL_FAITH = 16, TL_ZEAL = 32, TL_DROID = 64, TL_ASKED = 128 };
 enum { TM_SABER = 1, TM_SLOW = 2, TM_RUNS = 4, TM_EXTRA = 8, TM_PARTY = 16, TM_MELEE_HIT = 32, TM_FIGHTS = 64, TM_HEARD = 128 };
@@ -103,8 +107,8 @@ typedef struct {
     u8 kinds, general, level, bab, button, droid, feats, powers;  // points without a class, any feat, and Force powers
     u8 score[6], chosen, last;    // `last`: the place in the menu of the class that the next level goes to, or 255
     u8 party[4];  // who is in the party: 1 the player, 2 somebody without a known name, and from 3 on NAMES; `chosen` is the one of them that the page is about
-    u8 good_evil, waiting, last_kind, pad;  // `waiting`: what was chosen and is not learned yet
-} Info;
+    u8 good_evil, waiting, last_kind, skill;  // `waiting`: what was chosen and is not learned yet. `skill`: Use the Force plus 101, or 0 for somebody who does not have it
+} Info;  // `droid`: 1 for a droid, 2 with Use the Force checks, 4 with the original Force powers
 _Static_assert(sizeof(Info) % 4 == 0, "Info");
 
 // The levels that the game does not show to a mod: those in the fourth class of a character and in all
@@ -117,7 +121,7 @@ typedef struct { u16 change; u8 count, pad; Held held[MOST_HELD]; } Careers;
 _Static_assert(sizeof(Careers) == 124, "Careers");
 _Static_assert(sizeof(Talents) == TALENTS_SIZE && TALENTS_SIZE + sizeof(Careers) <= 512, "Talents");
 // 2: what became of an ability of the player.
-typedef struct { u16 feat, what, seconds, pad; } Said;
+typedef struct { u16 feat, what, seconds, force; } Said;  // `force`: the result of a Use the Force check, or 0
 enum { SAY_NOT_READY = 1, SAY_FAILED, SAY_WORKED, SAY_NOBODY, SAY_HEALTHY, SAY_NO_SABER };
 // 3: what runs on whom, four times a second. A talent, or one of X_*.
 typedef struct { u32 who; u16 feat; u8 seconds, bad; } Runs;
@@ -137,8 +141,9 @@ typedef struct {
     i8 ac, attack, save, damage, words, half;
     u8 step, recover, level, bab, talents, count, feats, powers;
     Effect effect[MOST_EFFECTS];
+    i8 force, more[3];  // the bonus of a Use the Force check, or 0 when the setting is off
 } Stats;
-_Static_assert(sizeof(Stats) == 124, "Stats");
+_Static_assert(sizeof(Stats) == 128, "Stats");
 
 // The report of the last fight (src/fight.h). 6: a hit, and what this mod did to its damage.
 typedef struct { u16 feat; i8 amount; u8 how; } Why;  // a talent or one of WHY_*, and BY_*
@@ -152,10 +157,13 @@ typedef struct {
     u16 threshold;
     i16 points;           // what the attacker adds to every hit
     Why why[MOST_WHYS];
+    i16 bonus, needs;     // the Use the Force check of a power of the game (override/sge_fpow.nss), or
+    u8 d20, will, worked, told;  // 0 on the die for nothing. `told`: the power deals no damage, and this only tells the check
 } Hit;
-_Static_assert(sizeof(Hit) == 52, "Hit");
+_Static_assert(sizeof(Hit) == 60, "Hit");
 // 7: rolls that this mod makes itself: a blow of an ability, or words and the Force against the Will.
-typedef struct { u32 by, target; u16 feat; i16 bonus, against, damage; u8 d20, will, outcome, dice; } Roll;
+typedef struct { u32 by, target; u16 feat; i16 bonus, against, damage; u8 d20, will, outcome, dice; } Roll;  // `will`: 0 for an attack, or one of VS_*
+enum { VS_NONE, VS_WILL, VS_FORTITUDE, VS_REFLEX, VS_STRENGTH, VS_DC };
 enum { MOST_ROLLS = 6, ROLL_MISS = 0, ROLL_HIT, ROLL_CRITICAL };
 typedef struct { u32 count; Roll roll[MOST_ROLLS]; } Rolls;
 // 8: somebody in the fight: the weapon, and what the bonuses to attack and damage are made of.
@@ -165,15 +173,30 @@ typedef struct {
     u32 id;
     u8 level, class, flags, count, weapon, dice, die, bonus_dice, bonus_die, threat, times, bab;
     i16 defense, effects;  // all changes to the attack that run on the character
-    i8 strength, dexterity, plus_damage, plus_attack, attack, damage, pad[2];
+    i8 strength, dexterity, plus_damage, plus_attack, attack, damage;
+    u16 counts, spare;  // how many talents (5 bits), feats (6) and powers (5) of this mod it knows, if the player does not lead it
+    u16 lines;  // the ranks of the game's feat attacks (LINE_*), two bits for each
     u8 kind[3], levels[3];   // the classes, KIND_* or 255
     u16 knows[MOST_KNOWS];   // talents, feats and powers of this mod plus 1
     Part part[MOST_PARTS];
 } Fighter;
-_Static_assert(sizeof(Fighter) == 52 + 4 * MOST_PARTS, "Fighter");
+_Static_assert(sizeof(Fighter) == 56 + 4 * MOST_PARTS, "Fighter");
 // 9: a name, two letters in each number (override/sge_do.nss).
 typedef struct { u32 id; u16 part, pad, two[8]; } Called;
-enum { WHY_LEVEL = 3000, WHY_TRACK, WHY_MARK, WHY_PARTY, WHY_RANK, WHY_SOAK, WHY_CROWD, WHY_END };
+// The feat attacks of the game: their rows in feat.2da by rank, the same in both games.
+enum { LINE_POWER, LINE_CRITICAL, LINE_FLURRY, LINE_BLAST, LINE_RAPID, LINE_SNIPER, LINES_ALL };
+static const u8 LINE_ROWS[LINES_ALL][3] = {{28, 17, 83}, {8, 19, 81}, {11, 91, 53}, {29, 18, 82}, {30, 92, 26}, {31, 20, 77}};
+// What kjk makes of them in Jedi Academy and Advanced combat (its rulebook, saber_moves.styles). One blade
+// carries the feat of its style: 1 is fast, 2 medium and 3 strong.
+static const u8 POWER_DAMAGE[4] = {0, 5, 8, 10};
+#ifdef K1
+static const u8 FLURRY_COSTS[4] = {0, 4, 2, 1};
+#else
+static const u8 FLURRY_COSTS[4] = {0, 4, 2, 0};
+#endif
+enum { POWER_COSTS = 3, FLURRY_PERCENT = 140 };
+__attribute__((unused)) static int line_of_style(int style) { return style == 1 ? LINE_FLURRY : style == 2 ? LINE_CRITICAL : style == 3 ? LINE_POWER : -1; }
+enum { WHY_LEVEL = 3000, WHY_TRACK, WHY_MARK, WHY_PARTY, WHY_RANK, WHY_SOAK, WHY_CROWD, WHY_FORCE, WHY_SHIFT, WHY_END };
 
 typedef struct { u64 now; u32 attacker, target; i32 damage; u16 spell; u8 source, delivery, type, lasting, comps, r; u32 pad; } DamageCtx;
 typedef struct { u32 entity; u16 index, len; } CompHeader;

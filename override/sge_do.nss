@@ -57,6 +57,42 @@ void Tell(int nRow, float fTime)
     }
 }
 
+// The setting for the level of NPCs: vitality for nShift levels more than the nLevel that the game gave.
+// Six booleans from nAt on remember the last shift plus 32, or 0 for none.
+void Vitality(int nLevel, int nAt, int nShift)
+{
+    int n;
+    int nBit = 1;
+    int nOld = 0;
+    for (n = 0; n < 6; n++)
+    {
+        if (GetLocalBoolean(OBJECT_SELF, nAt + n)) nOld = nOld + nBit;
+        nBit = nBit * 2;
+    }
+    if (nOld > 0) nOld = nOld - 32;
+    if (nOld < -10 || nOld > 10 || nLevel + nOld < 1) nOld = 0;
+    if (nOld == nShift || nLevel + nShift < 1) return;
+    int nMax = GetMaxHitPoints(OBJECT_SELF);
+    int nNow = GetCurrentHitPoints(OBJECT_SELF);
+    int nOwn = (nMax * nLevel + (nLevel + nOld) / 2) / (nLevel + nOld);
+    int nNew = (nOwn * (nLevel + nShift) + nLevel / 2) / nLevel;
+    if (nNew < 1) nNew = 1;
+    SetMaxHitPoints(OBJECT_SELF, nNew);
+    // Whoever was hurt stays as badly hurt as before.
+    // SetMaxHitPoints heals everything, so the wounds have to come back. The rules know this damage
+    // by who deals it (kjk_on_damage), and it does nothing else.
+    int nLeft = nNow * nNew / nMax;
+    if (nLeft < 1) nLeft = 1;
+    if (nNow < nMax && nLeft < nNew) ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDamage(nNew - nLeft, DAMAGE_TYPE_UNIVERSAL), OBJECT_SELF);
+    int nPut = 0;
+    if (nShift != 0) nPut = nShift + 32;
+    for (n = 0; n < 6; n++)
+    {
+        SetLocalBoolean(OBJECT_SELF, nAt + n, nPut % 2);
+        nPut = nPut / 2;
+    }
+}
+
 void main()
 {
     vector vAt = GetPositionFromLocation(GetSpellTargetLocation());
@@ -109,13 +145,21 @@ void main()
         // Who is this? The answer goes the way of an ability (sge_act), as a number that no ability has.
         Tell(1 + Known(GetTag(OBJECT_SELF)), 0.5);
     }
-    if (nWhat == 13) Tell(Who(OBJECT_SELF), 1.2);  // somebody whom the rules see for the first time
+    if (nWhat == 13)
+    {
+        // Somebody whom the rules see for the first time. 128 more: the spawn menu made it, at the level the player chose.
+        int nWho = Who(OBJECT_SELF);
+        if (GetStringLeft(GetTag(OBJECT_SELF), 4) == "sgs_") nWho = nWho + 128;
+        Tell(nWho, 1.2);
+    }
+    if (nWhat == 17) Vitality(nMuch, FloatToInt(fTime + 0.5) / 100, FloatToInt(fTime + 0.5) % 100 - 50);
     if (nWhat == 14)
     {
         // The classes of somebody give more vitality. The power that nobody sees says that it has it.
         GrantSpell(FloatToInt(fTime + 0.5), OBJECT_SELF);
         SetMaxHitPoints(OBJECT_SELF, GetMaxHitPoints(OBJECT_SELF) + nMuch);
     }
+    if (nWhat == 15) ExecuteScript("sge_sp_menu", OBJECT_SELF);  // the spawn menu
     if (nWhat == 6) AdjustAlignment(OBJECT_SELF, ALIGNMENT_DARK_SIDE, nMuch);
     if (nWhat == 11)
     {
@@ -129,6 +173,16 @@ void main()
             DelayCommand(0.1, SetXP(GetFirstPC(), nXP));
         }
         DelayCommand(0.1, ShowLevelUpGUI());
+    }
+    if (nWhat == 16)
+    {
+        // What the rules leave for the powers of the game (sge_fpow): ten bits, from a place on.
+        int nAt;
+        for (nAt = 0; nAt < 10; nAt++)
+        {
+            SetLocalBoolean(OBJECT_SELF, FloatToInt(fTime + 0.5) + nAt, nMuch % 2);
+            nMuch = nMuch / 2;
+        }
     }
     if (nWhat == 12)
     {

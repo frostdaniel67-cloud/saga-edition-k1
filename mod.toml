@@ -67,6 +67,12 @@ default_key = "Semicolon"
 kind = "action"
 tag = 3
 
+[inputs.spawn_menu]
+name = "Spawn fighters"
+default_key = "Quote"
+kind = "action"
+tag = 4
+
 # The mod presses this one itself, four times a second. It has no key.
 [inputs.saga_pulse]
 name = "Saga Edition (used by the mod)"
@@ -800,14 +806,21 @@ pause_policy = "run_zero_dt"
 kind = "bool"
 default = true
 label = "Condition track"
-description = "A hit that reaches the damage threshold makes a character worse at everything for a while."
+description = "A hit that beats the damage threshold makes a character worse at everything for a while."
+sim_relevant = true
+
+[settings.single_hits]
+kind = "bool"
+default = true
+label = "Only a single hit counts"
+description = "One hit or one power has to deal more damage than the damage threshold to move a character down the condition track. Damage never adds up. Off: a hit only has to reach the threshold, and small hits add up as the next setting says."
 sim_relevant = true
 
 [settings.add_up_seconds]
 kind = "int"
 default = 10
 label = "Small hits add up (seconds)"
-description = "Hits that are too small for the damage threshold add up until they reach it. They are forgotten when nothing has hit the character for this many seconds. 0 means that only a single attack counts."
+description = "Only when \"Only a single hit counts\" is off. Hits that are too small for the damage threshold add up until they reach it. They are forgotten when nothing has hit the character for this many seconds. 0 means that only a single attack counts."
 sim_relevant = true
 
 [settings.saga_defenses]
@@ -822,6 +835,20 @@ kind = "bool"
 default = true
 label = "Half the level as damage"
 description = "Every weapon hit deals half the level of the attacker as extra damage."
+sim_relevant = true
+
+[settings.use_the_force]
+kind = "bool"
+default = true
+label = "Use the Force checks"
+description = "Force powers roll a d20 with Use the Force against Fortitude, Reflex, Will or a fixed number, and a better result does more. Off: they work as before, and most of them never fail."
+sim_relevant = true
+
+[settings.vanilla_powers]
+kind = "bool"
+default = false
+label = "Original Force powers"
+description = "The Force powers of the game itself, such as Shock and Heal, work as the game made them, with saving throws and their own numbers. Off: they roll Use the Force. The powers of this mod do not change."
 sim_relevant = true
 
 [settings.companions_wind]
@@ -850,6 +877,14 @@ kind = "bool"
 default = true
 label = "Companions use their abilities"
 description = "Companions use the abilities on their own in a fight, those that help the party and those that attack."
+sim_relevant = true
+
+[settings.npc_level]
+kind = "choice"
+choices = ["-10", "-9", "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "+1", "+2", "+3", "+4", "+5", "+6", "+7", "+8", "+9", "+10"]
+default = "0"
+label = "NPC level"
+description = "Levels that everybody outside your party has more or less than the game gives them. -2: an enemy of level 20 fights like one of level 18. Nobody goes below level 1, and fighters from the spawn menu keep the level that you chose."
 sim_relevant = true
 
 [settings.enemy_classes]

@@ -23,13 +23,18 @@ typedef struct {
     i32 base, end;
     u16 feat, spell, threshold;
     i16 bonus, against, points;
-    u8 source, delivery, touches, rolled, hurt, d20, dice, will, outcome, flags, was, step;
+    u8 source, delivery, style, touches, rolled, hurt, d20, dice, will, outcome, flags, was, step;
     Why why[MOST_WHYS];
 } Attack;
+static void said_power(const Hit *h, u64 now);  // in src/view.c
 static Somebody body[MOST_FIGHTERS];
 static Attack blow[MOST_BLOWS];
-static int classic, bodies, blows, fight_open, fighting, fight_tab, fight_who, fight_blow, fight_page, fight_from, lost;
+static int bodies, blows, fight_open, fighting, fight_tab, fight_who, fight_blow, fight_page, fight_from, lost;
 static u64 began, heard;
+
+// How somebody holds the blade now: 1 fast, 2 medium, 3 strong, 6 two blades, 7 a double blade, 0 unknown.
+static int style_of(u32 id) { Seen e; return !classic && read_entity_ext(id, &e) > 0 ? e.style : 0; }
+static int rank_of(const Fighter *f, int line) { return f && line >= 0 ? f->lines >> 2 * line & 3 : 0; }
 
 static Somebody *find_body(u32 id) { for (int i = 0; i < bodies; i++) if (body[i].id == id) return &body[i]; return 0; }
 static Somebody *somebody(u32 id)
@@ -72,20 +77,34 @@ static Attack *new_blow(u32 by, u32 target, u64 now)
     a->at = a->last = now, a->by = by, a->target = target;
     return a;
 }
+// The check of a power of the game comes with its damage. All damage of one check belongs together.
+static Attack *checked(const Hit *h, u64 now)
+{
+    for (int i = blows - 1; i >= 0 && i >= blows - 60; i--) {
+        Attack *a = &blow[i];
+        if (a->by == h->by && a->target == h->target && a->rolled && a->d20 == h->d20 && a->spell == h->spell && a->bonus == h->bonus && now - a->last <= 2600) return a;
+    }
+    Attack *a = new_blow(h->by, h->target, now);
+    a->rolled = 1, a->will = h->will, a->d20 = h->d20, a->bonus = h->bonus, a->against = h->needs, a->outcome = h->worked ? ROLL_HIT : ROLL_MISS;
+    a->spell = h->spell, a->source = h->source, a->was = a->step = h->was;
+    if (h->by == own_id) said_power(h, now);
+    return a;
+}
 static void hear_hit(const Hit *h, u64 now)
 {
     if (h->by == h->target) return;  // what somebody does to himself is no attack
     heard_of(h->by, h->target, now);
-    Attack *a = recent(h->by, h->target, now, 400);
-    int same = a && a->hurt && a->source == h->source && a->delivery == h->delivery && now - a->last <= 260 && !a->rolled;
-    int waits = a && !a->hurt && a->rolled && a->outcome != ROLL_MISS && !a->will;
+    if (h->told) { checked(h, now)->last = now; return; }
+    Attack *a = h->d20 ? checked(h, now) : recent(h->by, h->target, now, 400);
+    int same = h->d20 || (a && a->hurt && a->source == h->source && a->delivery == h->delivery && now - a->last <= 260 && !a->rolled);
+    int waits = a && !a->hurt && a->rolled && (a->will ? h->source == 2 : a->outcome != ROLL_MISS);  // a script deals the damage of a Force power, also of one that is resisted
     if (!same && !waits) a = new_blow(h->by, h->target, now), a->was = h->was;
-    if (!a->hurt) a->was = h->was;
+    if (!a->hurt) a->was = h->was, a->style = !h->source && (h->delivery == 3 || h->delivery == 4) ? (u8)style_of(h->by) : 0;
     a->last = now, a->touches++, a->hurt = 1;
     a->base += h->base, a->end += h->end, a->spell = h->spell, a->threshold = h->threshold, a->points = h->points;
     a->source = h->source, a->delivery = h->delivery, a->step = h->step;
     a->flags = (u8)((a->flags & HIT_REACHED) | h->flags);
-    if (!a->outcome) a->outcome = ROLL_HIT;
+    if (!a->outcome && !a->will) a->outcome = ROLL_HIT;
     for (int i = 0; i < MOST_WHYS; i++) {
         if (!h->why[i].feat) continue;
         int k = 0;
@@ -96,7 +115,7 @@ static void hear_hit(const Hit *h, u64 now)
     }
     // A script that deals damage belongs to the ability that was used last.
     Somebody *b = find_body(h->by);
-    if (h->source == 2 && b && b->used && now - b->used_at < 4000) a->feat = b->used;
+    if (h->source == 2 && !h->d20 && b && b->used && now - b->used_at < 4000) a->feat = b->used;
 }
 static void hear_roll(u32 by, u32 target, int feat, int will, int d20, int bonus, int against, int outcome, int dice, u64 now)
 {
@@ -174,16 +193,41 @@ static void add_points_of(int centi)  // hundredths of a point, with one digit a
 }
 static const char *why_name(int feat)
 {
-    static const char *const NAMES_[WHY_END - WHY_LEVEL] = {"half the level", "condition", "marked target", "party", "class", "damage reduction", "crowded"};
+    static const char *const NAMES_[WHY_END - WHY_LEVEL] = {"half the level", "condition", "marked target", "party", "class", "damage reduction", "crowded", "Use the Force", "NPC level setting"};
     if (feat >= WHY_LEVEL) return feat < WHY_END ? NAMES_[feat - WHY_LEVEL] : "";
     if (feat < FEATS) return WORDS[feat].name;
     return feat >= X_OPEN && feat < X_END ? word_of(feat)->name : "a feat";
 }
 static void add_moment(u64 at) { int s = at > began ? (int)((at - began) / 1000) : 0; add_number(s / 60), add(s % 60 < 10 ? ":0" : ":"), add_number(s % 60); }
 static const char *power_name(int spell) { for (u32 i = 0; i < sizeof POWER_NAMES / sizeof *POWER_NAMES; i++) if (POWER_NAMES[i].row == spell) return POWER_NAMES[i].name; return 0; }
+static const char *line_name(int line, int rank)
+{
+    static const char *const NAME[LINES_ALL][3] = {{"Power Attack", "Improved Power Attack", "Master Power Attack"}, {"Critical Strike", "Improved Critical Strike", "Master Critical Strike"},
+        {"Flurry", "Improved Flurry", "Master Flurry"}, {"Power Blast", "Improved Power Blast", "Master Power Blast"}, {"Rapid Shot", "Improved Rapid Shot", "Master Rapid Shot"}, {"Sniper Shot", "Improved Sniper Shot", "Master Sniper Shot"}};
+    return NAME[line][rank - 1];
+}
+// What a feat attack does, in kjk's Jedi Academy and Advanced combat.
+static void add_line(int line, int rank)
+{
+    static const u8 RAPID[4] = {0, 4, 2, 1};
+    if (line == LINE_POWER || line == LINE_BLAST) add("+"), add_number(POWER_DAMAGE[rank]), add(" damage, -3 attack");
+    if (line == LINE_CRITICAL) add("threat range x"), add_number(rank + 1);
+    if (line == LINE_FLURRY) { add("140% damage"); if (FLURRY_COSTS[rank]) add(", -"), add_number(FLURRY_COSTS[rank]), add(" attack"); }
+    if (line == LINE_RAPID) add(rank > 2 ? "4 shots, -" : "3 shots, -"), add_number(RAPID[rank]), add(" attack");
+    if (line == LINE_SNIPER) add("threat range x"), add_number(rank + 1), add(", +"), add_number(2 + 2 * rank), add(" attack");
+}
+static const Fighter *state_at(u32 id, u64 at);
+// The feat attack that a blow of a single blade carried, or -1. An ability carries it for the player only.
+static int carried(const Attack *a)
+{
+    int line = !a->rolled || a->by == own_id ? line_of_style(a->style) : -1;
+    return rank_of(state_at(a->by, a->at), line) ? line : -1;
+}
 static const char *means(const Attack *a)  // what it was done with
 {
     if (a->feat) return why_name(a->feat - 1);
+    int line = carried(a);
+    if (line >= 0) return line_name(line, rank_of(state_at(a->by, a->at), line));
     if (a->source == 3) return "an explosive";
     if (a->source) { const char *p = power_name(a->spell); return p ? p : a->source == 1 ? "a Force power" : "an effect"; }
     return 0;
@@ -228,10 +272,17 @@ static void add_classes(const Fighter *f)
 // How good the attack of somebody is, as kjk counts it in Jedi Academy combat, without a few rare feats.
 static int attack_of(const Fighter *f) { return f->bab + (f->weapon == 5 ? f->dexterity : max(f->strength, f->weapon == 4 ? f->dexterity : -9)) + f->plus_attack + f->effects; }
 
+static const char *versus(int will)
+{
+    static const char *const WORD[] = {" against Defense ", " against Will ", " against Fortitude ", " against Reflex ", " against a Strength check of ", " and needed "};
+    return WORD[min(will, VS_DC)];
+}
 static void tell_blow(const Attack *a)
 {
     const Fighter *f = state_at(a->by, a->at), *g = state_at(a->target, a->at);
     const char *with = means(a);
+    int line_ = carried(a), rank = rank_of(f, line_);
+    int cost = !rank ? 0 : line_ == LINE_POWER ? POWER_COSTS : line_ == LINE_FLURRY ? FLURRY_COSTS[rank] : 0;
     add_name(a->by), add(" -> "), add_name(a->target);
     if (with) add(", "), add(with);
     add(a->will ? a->outcome ? ": it worked" : ": resisted" : a->outcome == ROLL_CRITICAL ? ": critical hit" : a->outcome == ROLL_MISS ? ": missed" : a->flags & HIT_STOPPED ? ": stopped" : ": hit");
@@ -240,12 +291,12 @@ static void tell_blow(const Attack *a)
     if (a->rolled) {
         add(a->will ? "Roll: " : "Attack roll: ");
         add_number(a->d20), add(a->bonus < 0 ? " - " : " + "), add_number(a->bonus < 0 ? -a->bonus : a->bonus), add(" = "), add_number(a->d20 + a->bonus);
-        add(a->will ? " against Will " : " against Defense "), add_number(a->against), add(".");
+        add(versus(a->will)), add_number(a->against), add(".");
         if (!a->will && a->d20 == 20) add(" A 20 always hits.");
         if (!a->will && a->d20 == 1) add(" A 1 always misses.");
     } else if (a->source) add("Nobody rolls an attack for this.");
     else if (f && g) {
-        int attack = attack_of(f), part = max(min((21 + attack - g->defense) * 5, 95), 5);
+        int attack = attack_of(f) - cost, part = max(min((21 + attack - g->defense) * 5, 95), 5);
         if (classic) {
             add("Attack "), add_signed(attack), add(" against Defense "), add_number(g->defense), add(": a roll of "), add_number(max(min(g->defense - attack, 20), 2)), add(" or more was needed. The roll is under Messages, Combat.");
         } else
@@ -264,7 +315,7 @@ static void tell_blow(const Attack *a)
         }
         if (!a->source && f) {
             // kjk counts the bonuses of this mod to the weapon's own.
-            int own = f->plus_damage - f->damage, sum = own + (f->weapon != 5 ? f->strength : 0) + a->points + a->dice;
+            int own = f->plus_damage - f->damage, sum = own + (f->weapon != 5 ? f->strength : 0) + a->points + a->dice + (rank && line_ == LINE_POWER ? POWER_DAMAGE[rank] : 0);
             if (own) add(a->dice || !f->dice ? "Weapon " : "Its bonus "), add_signed(own), add(". ");
             if (f->weapon != 5 && f->strength) add("Strength "), add_signed(f->strength), add(". ");
             add("Bonuses "), add_signed(a->points), add(".");
@@ -276,7 +327,10 @@ static void tell_blow(const Attack *a)
         }
     } else add(a->will ? "" : a->outcome == ROLL_MISS ? "No damage." : "");
     put_e(2);
-    if (!a->source && !a->will) add(a->hurt ? "Bonuses to damage: " : "Bonuses to attack: "), add_parts(f, a->hurt), add(".");
+    if (!a->source && !a->will) {
+        if (rank) add(line_name(line_, rank)), add(": "), add_line(line_, rank), add(". ");
+        add(a->hurt ? "Bonuses to damage: " : "Bonuses to attack: "), add_parts(f, a->hurt), add(".");
+    }
     put_e(3);
     int n = 0;
     for (int i = 0; i < MOST_WHYS; i++) {
@@ -323,7 +377,7 @@ static void draw_fight(void)
     int out = 0, in = 0, hits = 0, tries = 0, taken = 0, best = 0, steps = 0;
     for (int i = 0; i < blows; i++) {
         const Attack *a = &blow[i];
-        if (a->by == id && !a->will) tries++, hits += a->hurt && !(a->flags & HIT_STOPPED), out += a->end, best = max(best, a->end);
+        if (a->by == id && (!a->will || a->hurt)) tries++, hits += a->hurt && !(a->flags & HIT_STOPPED), out += a->end, best = max(best, a->end);
         if (a->target == id && a->hurt) taken++, in += a->end, steps += max(a->step - a->was, 0);
     }
     if (bodies) add("Dealt "), add_points_of(out), add(" damage in "), add_number(hits), add(hits == 1 ? " hit. " : " hits. "), hits ? add("Best: "), add_points_of(best), add(". ") : (void)0, tries > hits ? add("Missed or stopped: "), add_number(tries - hits), add(".") : (void)0;
@@ -333,14 +387,23 @@ static void draw_fight(void)
     for (int i = 0; i < 3; i++) paint(key_of('u', i, ""), i == fight_tab ? GOLD : GREEN);
 
     const Fighter *f = fight_tab == R_BONUSES ? state_at(id, heard) : 0;
-    int count = fight_tab == R_BONUSES ? f ? f->count : 0 : listed_blow(id, -1);
+    // The feat attacks that fit the weapon come before the bonuses.
+    int lines[3], known = 0, style = f ? style_of(id) : 0;
+    for (int i = 0; f && i < 3; i++) { int line = f->weapon == 5 ? LINE_BLAST + i : i; if (rank_of(f, line)) lines[known++] = line; }
+    int count = fight_tab == R_BONUSES ? f ? f->count + known : 0 : listed_blow(id, -1);
     if (fight_from > max(count - LIST_BLOWS, 0)) fight_from = max(count - LIST_BLOWS, 0);
     for (int i = 0; i < LIST_BLOWS; i++) {
         int n = key_of('r', i, "_on"), at = fight_from + i, color = WHITE;
         bus_set_bool(key_text, n, at < count);
         if (at >= count) continue;
-        if (f) {
-            const Part *p = &f->part[at];
+        if (f && at < known) {
+            static const char *const HOW[3] = {" (strong style)", " (medium style)", " (fast style)"};
+            int line = lines[at], single = f->weapon == 3 || f->weapon == 4 ? style < 6 : 0;
+            add(line_name(line, rank_of(f, line))), add(": "), add_line(line, rank_of(f, line));
+            add(classic ? " (when used)" : line >= LINE_BLAST ? " (alternate attack)" : single ? HOW[line] : " (when chosen)");
+            if (single && line_of_style(style) == line) add(", in use"), color = GOLD;
+        } else if (f) {
+            const Part *p = &f->part[at - known];
             add(why_name(p->feat)), add(": ");
             if (p->attack) add_signed(p->attack), add(" attack");
             if (p->attack && p->damage) add(", ");
@@ -351,7 +414,7 @@ static void draw_fight(void)
             const char *with = means(a);
             add_moment(a->at), add("  "), add_name(fight_tab == R_TAKEN ? a->by : a->target);
             if (with) add(", "), add(with);
-            if (a->will) add(a->outcome ? ": worked" : ": resisted");
+            if (a->will) { add(a->outcome ? ": worked" : ": resisted"); if (a->hurt) add(", "), add_points_of(a->end); }
             else if (a->flags & HIT_STOPPED) add(": stopped");
             else if (a->hurt) add(a->outcome == ROLL_CRITICAL ? ": critical " : ": "), add_points_of(a->end);
             else add(a->outcome == ROLL_MISS ? ": missed" : ": no damage");
@@ -375,6 +438,7 @@ static void draw_fight(void)
             if (f && i == 3) add_classes(f), add("Defense "), add_number(f->defense), add(", level "), add_number(f->level), add(".");
             if (f && i == 4 && f->knows[0]) {
                 add("Knows ");
+                if (f->counts) add_number(f->counts & 31), add(" talents, "), add_number(f->counts >> 5 & 63), add(" feats, "), add_number(f->counts >> 11), add(" powers: ");
                 for (int k = 0; k < MOST_KNOWS && f->knows[k] && line_end < 95; k++) { if (k) add(", "); add(why_name(f->knows[k] - 1)); }
                 add(".");
             }
@@ -386,6 +450,20 @@ static void draw_fight(void)
         if (!i) add(bodies ? "Click on an attack to see its rolls and where the damage came from." : "Come back after a fight.");
         put_e(i);
     }
+}
+// In a fight, over the action bar: the feat attack that the style of a single blade carries. For all other
+// weapons kjk shows it itself, next to the action bar.
+static void draw_feat(const Frame *f)
+{
+    static int shown;
+    int style = f->flags & IN_COMBAT && !(f->flags & (UI_OPEN | TALKING | MINIGAME)) && (own_weapon == 3 || own_weapon == 4) && own_lines & 63 ? style_of(f->own) : 0;
+    int which = line_of_style(style), rank = which < 0 ? 0 : own_lines >> 2 * which & 3;
+    if (which < 0) { if (shown) bus_remove(KEY("fa_on")), bus_remove(KEY("fa")), shown = 0; return; }
+    line_end = 0;
+    if (rank) add(line_name(which, rank)), add(": "), add_line(which, rank);
+    else add("No feat attack in this style");
+    bus_set_str(KEY("fa"), line, line_end), bus_set_bool(KEY("fa_on"), 1);
+    line_end = 0, shown = 1;
 }
 static void show_fight(int on)
 {

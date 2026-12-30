@@ -1,0 +1,175 @@
+# The skills of a new level. Use the Force is a ninth skill, for characters who are Force Sensitive. The
+# rows of the game move a little closer to each other to make room for it. A row of kjk's screen needs
+# points, and Use the Force has none: it grows with the level, as in Saga Edition.
+override = "skchrgen"
+
+[[control]]
+tag = "COMPUTER_USE_LBL"
+top = 174
+height = 34
+
+[[control]]
+tag = "COMPUTER_USE_POINTS_BTN"
+top = 174
+height = 34
+
+[[control]]
+tag = "COM_MINUS_BTN"
+top = 175
+
+[[control]]
+tag = "COM_PLUS_BTN"
+top = 175
+
+[[control]]
+tag = "DEMOLITIONS_LBL"
+top = 210
+height = 34
+
+[[control]]
+tag = "DEMOLITIONS_POINTS_BTN"
+top = 210
+height = 34
+
+[[control]]
+tag = "DEM_MINUS_BTN"
+top = 211
+
+[[control]]
+tag = "DEM_PLUS_BTN"
+top = 211
+
+[[control]]
+tag = "STEALTH_LBL"
+top = 246
+height = 34
+
+[[control]]
+tag = "STEALTH_POINTS_BTN"
+top = 246
+height = 34
+
+[[control]]
+tag = "STE_MINUS_BTN"
+top = 247
+
+[[control]]
+tag = "STE_PLUS_BTN"
+top = 247
+
+[[control]]
+tag = "AWARENESS_LBL"
+top = 282
+height = 34
+
+[[control]]
+tag = "AWARENESS_POINTS_BTN"
+top = 282
+height = 34
+
+[[control]]
+tag = "AWA_MINUS_BTN"
+top = 283
+
+[[control]]
+tag = "AWA_PLUS_BTN"
+top = 283
+
+[[control]]
+tag = "PERSUADE_LBL"
+top = 318
+height = 34
+
+[[control]]
+tag = "PERSUADE_POINTS_BTN"
+top = 318
+height = 34
+
+[[control]]
+tag = "PER_MINUS_BTN"
+top = 319
+
+[[control]]
+tag = "PER_PLUS_BTN"
+top = 319
+
+[[control]]
+tag = "REPAIR_LBL"
+top = 354
+height = 34
+
+[[control]]
+tag = "REPAIR_POINTS_BTN"
+top = 354
+height = 34
+
+[[control]]
+tag = "REP_MINUS_BTN"
+top = 355
+
+[[control]]
+tag = "REP_PLUS_BTN"
+top = 355
+
+[[control]]
+tag = "SECURITY_LBL"
+top = 390
+height = 34
+
+[[control]]
+tag = "SECURITY_POINTS_BTN"
+top = 390
+height = 34
+
+[[control]]
+tag = "SEC_MINUS_BTN"
+top = 391
+
+[[control]]
+tag = "SEC_PLUS_BTN"
+top = 391
+
+[[control]]
+tag = "TREAT_INJURY_LBL"
+top = 426
+height = 34
+
+[[control]]
+tag = "TREAT_INJURY_POINTS_BTN"
+top = 426
+height = 34
+
+[[control]]
+tag = "TRE_MINUS_BTN"
+top = 427
+
+[[control]]
+tag = "TRE_PLUS_BTN"
+top = 427
+
+[[control]]
+tag = "LBL_SGU_NAME"
+kind = "label"
+left = 88
+top = 462
+width = 308
+height = 34
+border = { corner = "uibit_brdr_16wc", edge = "uibit_brdr_16we", fill_style = 2, dimension = 16, inner_offset = 2, color = "color.tsl-layout.base" }
+font = "dialogfont16x16"
+align = "left middle"
+text_color = "color.tsl-layout.base"
+text = "Use the Force"
+bind_visible = "mod:saga-edition:skill_on"
+
+[[control]]
+tag = "LBL_SGU_VALUE"
+kind = "label"
+left = 309
+top = 462
+width = 87
+height = 34
+font = "dialogfont16x16"
+align = "centre middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:skill"
+bind_visible = "mod:saga-edition:skill_on"

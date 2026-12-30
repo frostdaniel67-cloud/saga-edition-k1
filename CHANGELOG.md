@@ -1,6 +1,18 @@
 # Changelog
 
 ## 1.2.0
+- New setting "Only a single hit counts", on at first: one hit or one power has to deal more damage than the damage threshold to move a character down the condition track, and damage never adds up. Turn it off to let small hits add up as before.
+- New setting "NPC level", from -10 to +10: everybody outside your party fights like somebody with that many levels more or less. It changes vitality, attack, defense, saving throws, damage and the classes, talents, feats and powers of this mod. See The level of NPCs in the README.
+- New spawn menu on the apostrophe key: one fighter, a group or a mixed squad, at the level you choose. See Spawning fighters in the README.
+- New setting "Use the Force checks", on at first: the Force powers of this mod roll Use the Force against Reflex, Fortitude, Will or a fixed number, as in the book, and many do more with a better result. Turn it off under Options and Combat Mode to play as before.
+- The game's own Force powers roll Use the Force, too: against Reflex, Fortitude or Will, or against 15 for those that help you. A better result deals more damage or lasts longer. The new setting "Original Force powers" brings back what the game made. The README names the few powers that do not roll.
+- The descriptions of all Force powers say their target defense and what each result does, on the abilities page, in the menus and in POWERS.md.
+- Use the Force is a skill that Force Sensitive characters have. The skill menu of a new level and STATS on the character page show it, and it grows with the level. It costs no skill points.
+- Bosses have as many talents, feats and Force powers as a player of their level. Elites have a little less, and common soldiers have fewer talents. Characters in a save get theirs the next time you fight them. LAST FIGHT shows how many somebody has, under BONUSES.
+- Fixed: a helpless character who is killed no longer shoots up into the sky. Somebody helpless now stands stunned for the four seconds and does not lie on the floor.
+- Fixed: the attack moves of enemies, such as Double Attack, now play and hit. Before, an enemy leapt or stopped and never struck.
+- Fixed: attacks of this mod, such as Double Attack, now have the Power Attack, Critical Strike or Flurry of your style when you fight with one blade.
+- LAST FIGHT names Power Attack, Critical Strike and Flurry on your attacks with one blade, and BONUSES lists the feat attacks you know. During a fight, the one that is working is written over the action bar.
 - Everybody in the game now gets classes of Saga Edition: enemies, bosses and those who fight at your side. The mod builds them when it sees them for the first time, so it also works for characters from other mods.
 - Enemies use abilities of their classes. Bosses have a second wind.
 - LAST FIGHT shows the classes of everybody and what they know.

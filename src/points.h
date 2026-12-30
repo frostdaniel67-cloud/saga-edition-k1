@@ -93,7 +93,7 @@ __attribute__((unused)) static int can_pay(const Points *p, const Owned *o, int 
 // Whether a character can learn something now. A droid has no part in the Force.
 static int no_force(const Info *who, int f)
 {
-    if (!who->droid) return 0;
+    if (!(who->droid & 1)) return 0;
     if (is_talent(f)) return TREE_FORCE[NEEDS[f].tree] || !(TREE_CLASSES[NEEDS[f].tree] & ~1ull);
     return is_power(f) || f == G_FORCE_SENSITIVE;
 }
@@ -133,11 +133,11 @@ static int may_take(const Info *who, int option)
 {
     int kind = OPTION[option].kind;
     if (who->last == option) return TAKE_OK;
-    if (who->droid && feels(kind)) return TAKE_DROID;
+    if (who->droid & 1 && feels(kind)) return TAKE_DROID;
     if (kind == KIND_JEDI && !sensitive(who)) return TAKE_NEEDS;
     if (kind >= BASE_KINDS && !level_of(who, kind)) {
         const Wants *w = &WANTS[kind - BASE_KINDS];
-        if (who->level < w->level || who->bab < w->bab || (w->droid && !who->droid)) return TAKE_NEEDS;
+        if (who->level < w->level || who->bab < w->bab || (w->droid && !(who->droid & 1))) return TAKE_NEEDS;
         if ((w->side == 1 && who->good_evil <= 60) || (w->side == 2 && who->good_evil >= 40)) return TAKE_NEEDS;
         for (int i = 0; i < 3; i++) if (w->feat[i] >= 0 && !has_need(who, w->feat[i])) return TAKE_NEEDS;
         int n = 0;

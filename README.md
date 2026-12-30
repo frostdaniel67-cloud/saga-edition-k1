@@ -4,7 +4,7 @@ This mod brings rules of the tabletop game Star Wars Saga Edition to the first K
 
 ## What changes
 
-- **Condition track.** A hit that reaches your damage threshold makes you worse at everything: first by 1, then by 2, 5 and 10. After that you are helpless and fall down for a moment. The same happens to your enemies. There is no pause between two steps, and small hits that follow each other add up.
+- **Condition track.** A single hit or power that deals more damage than your damage threshold makes you worse at everything: first by 1, then by 2, 5 and 10. After that you are helpless and stand there stunned for a moment. The same happens to your enemies. There is no pause between two steps. Damage of several hits does not add up, unless you turn off the setting **Only a single hit counts**.
 - **Damage threshold.** It is 10, plus your level, your Constitution modifier and the bonus of your class. Large creatures have 5 more, and larger ones 10.
 - **Recovery.** You get one step better every 6 seconds.
 - **Defense.** It counts your level or your armor, whichever is higher.
@@ -71,6 +71,33 @@ You choose all of them on your character page, with the buttons TALENTS, FEATS a
 - The screen says what you used, how long you still have to wait, or that it had no effect. Some abilities have to beat the Will of an enemy with your Charisma.
 - Companions use their abilities on their own in a fight, the attacks too. The name of the ability shows over their heads. They keep a third of their Force points for their other powers. There is a setting to turn this off.
 
+### Use the Force
+
+Use the Force is a skill. The feat Force Sensitive gives it, and so do the classes of the Force, such as Jedi. The skill menu of a new level shows it as a ninth skill, and STATS on the character page has a line for it. The game itself only has room for eight skills with ranks, so this one costs no skill points and has no ranks. As in the book, it is half your level, your Charisma modifier or your Wisdom modifier if that is higher, and 5 because you are trained. Force Focus adds 2, 3 or 5 by its rank, and the condition track lowers it.
+
+All Force powers against enemies, and most of those for yourself and your party, roll a d20 and add that skill. That goes for the powers of this mod and for those of the game.
+
+- Somebody of your party who has Force powers but is not Force Sensitive, for example through another mod, can still use them, but without the 5 for training. Everybody else who has Force powers has the skill, too.
+- A power against an enemy has to beat its Reflex, Fortitude or Will Defense. Those are 10 plus the saving throw, and Reflex Defense is the Defense on the character page. A power that hits an area rolls once, and each enemy compares its own defense.
+- Many powers also need a result of 10 to 25, and do more for each 5 points above that. If you miss that number, the Force points are gone and nothing happens.
+- [POWERS.md](POWERS.md) has the numbers of each power, from the [Force Powers page of the Saga Edition wiki](https://swse.fandom.com/wiki/Force_Powers).
+- **The powers of the game itself**, such as Force Push and Shock, compare the result with a defense, too. If it reaches the defense, the power does what it says. With 5 more it does a quarter more, and with 10 more half more: more damage, or more time for a power that deals none. Below the defense most deal half their damage, Stun and Stasis only slow the target, and the others do nothing.
+- **Powers of the game for yourself and your party**, such as Heal, Force Valor and Energy Resistance, compare the result with 15. Below 15 they do half, from 20 on a quarter more, and from 25 on half more.
+- Force Resistance adds 5 and Force Immunity adds 10 to all three defenses against such a check.
+- **What does not roll**: Force Body, Mind Trick, the Speed powers, Force Aura, Force Shield and Force Armor, Force Resistance and Force Immunity, because the game only switches them on and there is nothing that a better result could change. Force Deflection and Force Redirection answer a shot, Affect Mind and Dominate Mind belong to conversations, and a thrown lightsaber is an attack. Force Body and Mind Trick come from KOTOR II, and no script of KOTOR I can start what they do.
+- For Force Push, Force Wave and Force Whirlwind the game itself decides who is thrown, with a saving throw. The check of this mod gets a die that agrees with it.
+- A target that is held still rolls a saving throw of the game every few seconds to break free.
+- The Battle Meditation powers do not make vitality come back faster while they roll a check, because no script of KOTOR I can do that. With "Original Force powers" they do.
+- Enemies and companions roll the same way.
+- LAST FIGHT shows each check of a power against an enemy. The screen shows your result when you use a power of the game on an enemy.
+
+There are two settings for this under Options and Combat Mode. You can change them at any time, also in the middle of a game.
+
+- **Use the Force checks**, on at first. Without it no power rolls such a check. The powers of this mod have fixed numbers then, and most of them never fail. The powers of the game work as the game made them.
+- **Original Force powers**, off at first. It brings back the powers of the game as the game made them, with their saving throws and their own numbers. The powers of this mod keep their checks.
+
+The description of each power on the abilities page says its target defense, what each result does, and what changes without the check. The menus of this mod show the words that fit your settings.
+
 ### Attack moves
 
 An ability that is an attack is a move of its own. You press it once, and your character turns to the enemy, leaps to him if he is a few meters away, and strikes.
@@ -90,6 +117,15 @@ An ability that is an attack is a move of its own. You press it once, and your c
 
 Some talents push an enemy more than one step down the condition track at once. One attack can move somebody three steps at most. Enemies have such talents, too.
 
+### Power Attack, Critical Strike and Flurry
+
+In Jedi Academy combat, these feats of the game work like this:
+
+- With one lightsaber or sword, your style carries the feat: strong is Power Attack, medium is Critical Strike, fast is Flurry. Each swing in that style has it, and the attacks of this mod such as Double Attack too. During a fight, the feat that is working is written over the action bar.
+- With two weapons, a double-bladed weapon or your fists, you choose the feat, on the action bar or with the key for the next feat attack. Until you choose one, none works.
+- With a blaster, Power Blast, Rapid Shot and Sniper Shot work on the alternate or charged attack.
+- kjk does not put these feats on the action bar by itself when a character has any power or ability, and with this mod everybody has one. Put them there once with the button Action bar on your abilities page.
+
 ### The last fight
 
 Click on LAST FIGHT on the character page. On the left is everybody who fought: you, your companions and your enemies. Click on a name, then on ATTACKS, HITS TAKEN or BONUSES. Click on an attack to see:
@@ -98,6 +134,9 @@ Click on LAST FIGHT on the character page. On the left is everybody who fought: 
 - the damage: the dice, the weapon, Strength and your bonuses, and which talents and feats gave them
 - what changed this one hit, such as Severing Strike or the damage reduction of the target
 - steps down the condition track
+- for a single blade, the feat of your style, such as Power Attack, and what it does to the attack and the damage
+
+BONUSES also lists the feat attacks that you know and fit your weapon, and which one your style is using now. kjk does not tell a mod which feat you chose for two weapons, a double-bladed weapon or your fists, so there the page says only "when chosen". For a blaster it says "alternate attack".
 
 Which rolls you see depends on how you fight. Attacks of this mod, such as Double Attack, always roll, and you see the roll. An ordinary swing or shot in Jedi Academy combat has no attack roll: when the blade touches, it hits, and Attack against Defense decides how much of the damage gets through. The page shows that share, but not swings that were parried or went past. In Classic combat the game rolls, and kjk does not tell a mod the number. The page shows what was needed, and the roll itself is in the game under Messages, Combat.
 
@@ -113,15 +152,41 @@ Everybody whom you do not lead gets classes, talents, feats and sometimes Force 
 - **Animals, turrets and mines** have no class.
 - **Vitality.** A character with a prestige class has a little more of it.
 - **Abilities.** Enemies use them every 9 seconds or more, and less often when there are many of them. They cannot stop you for more than 2 seconds.
-- **Bosses** have one more talent and ability, more vitality and a second wind.
+- **Bosses** have as many talents, feats and Force powers as a player of their level, up to 10 powers, and also more vitality and a second wind.
+- **Elites** have a little less: about five sixths of the talents, four fifths of the feats and three quarters of the powers. They are those with the Force, those with a class such as Assassin, Bounty Hunter or Officer, and those whom the game itself does not call minions.
+- **Common soldiers and thugs** whose levels all count have half the talents.
 
-Two characters with the same class are not the same. To see the classes of somebody, open LAST FIGHT, click on the name and then on BONUSES.
+Two characters with the same class are not the same. To see the classes of somebody, open LAST FIGHT, click on the name and then on BONUSES. It also says how many talents, feats and powers of this mod somebody has. Each Force Training that somebody paid for costs a feat, so those with the Force have fewer feats.
 
-The setting **Classes for enemies** has four steps: 0 for none, 1 for classes and talents without abilities, 2 for everything, and 3 for a hard game. A character keeps what it got, so a change counts for those whom you meet after it.
+The setting **Classes for enemies** has four steps: 0 for none, 1 for classes and talents without abilities, 2 for everything, and 3 for a hard game. A character keeps what it got, so a change of the setting counts for those whom you meet after it.
+
+### The level of NPCs
+
+The setting **NPC level** makes everybody outside your party up to 10 levels weaker or stronger than the game made them. With -2, an enemy of level 20 fights like one of level 18. Nobody goes below level 1. You find it under Options and Combat Mode.
+
+- **What changes:** vitality, attack bonus, saving throws, the defense from the level, the damage threshold, half the level as damage, Use the Force, and the classes, talents, feats and powers of this mod.
+- **What stays:** the experience you get, attributes, equipment, Force points, and the feats and Force powers that the game itself gave. kjk has no way for a mod to change the level itself, so the game's own screens still show the old one. LAST FIGHT shows the new one.
+- **When it counts:** at once, also for those whom you have met already. Whoever is hurt stays as badly hurt as before. The dead stay dead.
+- **Who is left out:** your party, and the fighters from the spawn menu, because you choose their level there.
+
+If you want to remove this mod from a game in progress, set it to 0 first and let the enemies around you change back. Their vitality is a part of the save.
+
+### Spawning fighters
+
+Press the apostrophe key (') outside of a fight. In the menu you choose who appears, their level from 1 to 20, and how many, from 1 to 10. The menu remembers your last choice. You can change the key in Options, under Key Mapping.
+
+- **Common fighters:** Sith Trooper, Thug, Mercenary, Mandalorian.
+- **Elites:** Sith Officer, Bounty Hunter, Dark Jedi, Sith Assassin, Gladiator, War Droid.
+- **Bosses:** Sith Lord, Jedi Master, Mandalorian Champion, Crime Lord.
+- **Beasts:** Kath Hound, Rancor.
+- **Mixed squads:** Sith patrol, Sith strike team, Mandalorian squad, a gang, and a Sith Lord with guards.
+
+They appear in front of you and attack after about two seconds. They get classes, talents, feats and powers for their level like everybody else, and better weapons at levels 8 and 15. They give no experience and leave nothing behind. Another line of the menu sends everybody away who came from it and is still in the area.
 
 ## What is different from the book
 
-- Small hits add up to the damage threshold until nothing has hit the character for 10 seconds, because most hits in Jedi Academy combat are much smaller than at a table. There is a setting for this.
+- A hit has to deal more than the damage threshold, and in the book it only has to reach it. kjk does not say which touches of a blade belong to one swing, so what the same attacker does with the same weapon or power within a quarter of a second counts as one hit. Each blaster bolt counts alone.
+- Most hits in Jedi Academy combat are much smaller than at a table. If the condition track moves too rarely for you, turn off the setting **Only a single hit counts**. Then a hit only has to reach the threshold, and small hits add up to it until nothing has hit the character for 10 seconds. The setting **Small hits add up (seconds)** changes that time.
 - These are the talents of the core rulebook and 13 trees of the later books. Those for vehicles and starships are not here.
 - Feats for vehicles, starships and single species are not here, and neither are those for details of the rules that this game does not have. Some very similar feats and powers are one here.
 - The technician is not a class of the book, so its list of bonus feats is my own. The list of the soldier is close to the book and not exact.
@@ -169,7 +234,7 @@ Set `enabled = false` to turn the mod off. If you have other mods for KOTOR I th
 
 ## Change it
 
-The rules are in `src/rules.c`, the feats and talents in `records/feats.rec.toml`, the classes in `records/classes.rec.toml`, and the words on the screen come from `src/view.c`. `build.sh` builds both with clang 18 and wasm-ld. The saving throws are in `override/cls_st_*.2da`.
+The rules are in `src/rules.c`, the feats and talents in `records/feats.rec.toml`, the classes in `records/classes.rec.toml`, and the words on the screen come from `src/view.c`. `build.sh` builds both with clang 18 and wasm-ld. The fighters and the lines of the spawn menu come from `src/saga_spawn.py`. Run `python3 src/saga_spawn.py k1 .` in this folder after a change to it. The saving throws are in `override/cls_st_*.2da`.
 
 `override/nwscript.nss` is the list of functions of KOTOR I, a file of BioWare, with a few functions of KOTOR II at the end. kjk needs it to build the scripts. Take it out if you publish this folder.
 

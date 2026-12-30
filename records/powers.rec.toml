@@ -1,0 +1,386 @@
+# The Force powers of the game. Written by src/saga_powers.py. Those that make a Use the Force check
+# have the script sge_power, and with the setting "Original Force powers" that starts the script of the game.
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_LIGHT_SABER_THROW_ADVANCED"
+[records.fields]
+spelldesc = "@saga-edition.g_4"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_AFFECT_MIND"
+[records.fields]
+spelldesc = "@saga-edition.g_6"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_AFFLICTION"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_7"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_SPEED_BURST"
+[records.fields]
+spelldesc = "@saga-edition.g_8"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_CHOKE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_9"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_CURE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_10"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DEATH_FIELD"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_11"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DROID_DISABLE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_12"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DROID_DESTROY"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_13"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DOMINATE"
+[records.fields]
+spelldesc = "@saga-edition.g_14"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DRAIN_LIFE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_15"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FEAR"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_16"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_ARMOR"
+[records.fields]
+spelldesc = "@saga-edition.g_17"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_AURA"
+[records.fields]
+spelldesc = "@saga-edition.g_18"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_BREACH"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_19"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_IMMUNITY"
+[records.fields]
+spelldesc = "@saga-edition.g_20"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_VALOR"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_22"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_PUSH"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_23"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_SHIELD"
+[records.fields]
+spelldesc = "@saga-edition.g_24"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_STORM"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_25"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_WAVE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_26"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_WHIRLWIND"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_27"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_HEAL"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_28"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_STASIS"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_29"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_HORROR"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_30"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_INSANITY"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_31"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_KILL"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_32"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_KNIGHT_VALOR"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_33"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_KNIGHT_SPEED"
+[records.fields]
+spelldesc = "@saga-edition.g_34"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_LIGHTNING"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_35"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_VALOR"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_36"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_SPEED_MASTERY"
+[records.fields]
+spelldesc = "@saga-edition.g_37"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_PLAGUE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_38"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_RESIST_ENERGY_2"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_40"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_RESIST_FORCE"
+[records.fields]
+spelldesc = "@saga-edition.g_41"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_RESIST_ENERGY_1"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_42"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_SHOCK"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_43"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASS_STASIS"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_44"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_SLOW"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_45"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_STUN"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_46"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DROID_STUN"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_47"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_SUPRESS_FORCE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_48"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_LIGHT_SABER_THROW"
+[records.fields]
+spelldesc = "@saga-edition.g_49"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_WOUND"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_50"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_ENERGY_RESISTANCE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_133"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_HEAL"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_134"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_BARRIER"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_135"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_FORCE_BARRIER"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_136"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_FORCE_BARRIER"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_137"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_BATTLE_MEDITATION_PC"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_138"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_BATTLE_MEDITATION_PC"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_139"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_BATTLE_MEDITATION_PC"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_140"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_BODY"
+[records.fields]
+spelldesc = "@saga-edition.g_150"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_FORCE_BODY"
+[records.fields]
+spelldesc = "@saga-edition.g_151"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_FORCE_BODY"
+[records.fields]
+spelldesc = "@saga-edition.g_152"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_DRAIN_FORCE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_153"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_DRAIN_FORCE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_154"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_DRAIN_FORCE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_155"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_SCREAM"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_159"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_FORCE_SCREAM"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_160"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_FORCE_SCREAM"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_161"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_REPULSION"
+[records.fields]
+spelldesc = "@saga-edition.g_162"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_FORCE_REDIRECTION"
+[records.fields]
+spelldesc = "@saga-edition.g_163"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_REVITALIZE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_173"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_IMPROVED_REVITALIZE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_174"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MASTER_REVITALIZE"
+[records.fields]
+impactscript = "sge_power"
+spelldesc = "@saga-edition.g_175"
+
+[[records]]
+record = "k1:2da/spells/FORCE_POWER_MIND_TRICK"
+[records.fields]
+spelldesc = "@saga-edition.g_181"

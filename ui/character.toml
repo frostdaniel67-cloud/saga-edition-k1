@@ -1488,6 +1488,76 @@ bind_strref = "mod:saga-edition:about"
 bind_visible = "mod:saga-edition:m_low"
 
 [[control]]
+tag = "LBL_SGT_P0_0"
+kind = "label"
+left = 92
+top = 349
+width = 624
+height = 13
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p0"
+bind_visible = "mod:saga-edition:m_low"
+
+[[control]]
+tag = "LBL_SGT_P0_1"
+kind = "label"
+left = 92
+top = 362
+width = 624
+height = 13
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p1"
+bind_visible = "mod:saga-edition:m_low"
+
+[[control]]
+tag = "LBL_SGT_P0_2"
+kind = "label"
+left = 92
+top = 375
+width = 624
+height = 13
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p2"
+bind_visible = "mod:saga-edition:m_low"
+
+[[control]]
+tag = "LBL_SGT_P0_3"
+kind = "label"
+left = 92
+top = 388
+width = 624
+height = 13
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p3"
+bind_visible = "mod:saga-edition:m_low"
+
+[[control]]
+tag = "LBL_SGT_P0_4"
+kind = "label"
+left = 92
+top = 401
+width = 624
+height = 13
+font = "font.sentences"
+text_size = 0.8
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p4"
+bind_visible = "mod:saga-edition:m_low"
+
+[[control]]
 tag = "LBL_SGT_NAME1"
 kind = "label"
 left = 92
@@ -1568,6 +1638,76 @@ bind_strref = "mod:saga-edition:about"
 bind_visible = "mod:saga-edition:m_mid"
 
 [[control]]
+tag = "LBL_SGT_P1_0"
+kind = "label"
+left = 92
+top = 298
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p0"
+bind_visible = "mod:saga-edition:m_mid"
+
+[[control]]
+tag = "LBL_SGT_P1_1"
+kind = "label"
+left = 92
+top = 313
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p1"
+bind_visible = "mod:saga-edition:m_mid"
+
+[[control]]
+tag = "LBL_SGT_P1_2"
+kind = "label"
+left = 92
+top = 328
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p2"
+bind_visible = "mod:saga-edition:m_mid"
+
+[[control]]
+tag = "LBL_SGT_P1_3"
+kind = "label"
+left = 92
+top = 343
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p3"
+bind_visible = "mod:saga-edition:m_mid"
+
+[[control]]
+tag = "LBL_SGT_P1_4"
+kind = "label"
+left = 92
+top = 358
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p4"
+bind_visible = "mod:saga-edition:m_mid"
+
+[[control]]
 tag = "LBL_SGT_NAME2"
 kind = "label"
 left = 92
@@ -1645,6 +1785,76 @@ align = "left top"
 text_color = "#cfe8df"
 text = " "
 bind_strref = "mod:saga-edition:about"
+bind_visible = "mod:saga-edition:m_top"
+
+[[control]]
+tag = "LBL_SGT_P2_0"
+kind = "label"
+left = 92
+top = 274
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p0"
+bind_visible = "mod:saga-edition:m_top"
+
+[[control]]
+tag = "LBL_SGT_P2_1"
+kind = "label"
+left = 92
+top = 289
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p1"
+bind_visible = "mod:saga-edition:m_top"
+
+[[control]]
+tag = "LBL_SGT_P2_2"
+kind = "label"
+left = 92
+top = 304
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p2"
+bind_visible = "mod:saga-edition:m_top"
+
+[[control]]
+tag = "LBL_SGT_P2_3"
+kind = "label"
+left = 92
+top = 319
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p3"
+bind_visible = "mod:saga-edition:m_top"
+
+[[control]]
+tag = "LBL_SGT_P2_4"
+kind = "label"
+left = 92
+top = 334
+width = 624
+height = 15
+font = "font.sentences"
+text_size = 0.85
+align = "left middle"
+text_color = "#cfe8df"
+bind_text = "mod:saga-edition:p4"
 bind_visible = "mod:saga-edition:m_top"
 
 [[control]]
@@ -2118,6 +2328,32 @@ align = "left middle"
 text_color = "#ffffff"
 bind_text = "mod:saga-edition:v12"
 bind_visible = "mod:saga-edition:stats"
+
+[[control]]
+tag = "LBL_SGS_N13"
+kind = "label"
+left = 92
+top = 433
+width = 140
+height = 20
+font = "font.sentences"
+align = "left middle"
+text_color = "#33d9b2"
+text = "Use the Force"
+bind_visible = "mod:saga-edition:skill_line"
+
+[[control]]
+tag = "LBL_SGS_V13"
+kind = "label"
+left = 232
+top = 433
+width = 180
+height = 20
+font = "font.sentences"
+align = "left middle"
+text_color = "#ffffff"
+bind_text = "mod:saga-edition:v13"
+bind_visible = "mod:saga-edition:skill_line"
 
 [[control]]
 tag = "LBL_SGS_ICON0"

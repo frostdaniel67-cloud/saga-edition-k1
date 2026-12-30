@@ -50,6 +50,20 @@ text_color = "color.tsl-layout.hilight"
 text = "SECOND WIND READY"
 bind_visible = "mod:saga-edition:wind_on"
 
+# The feat attack that the style of a single blade carries.
+[[control]]
+tag = "LBL_SAGA_FEAT"
+kind = "label"
+left = 200
+top = 412
+width = 400
+height = 18
+font = "font.small"
+align = "centre middle"
+text_color = "#ffd24a"
+bind_text = "mod:saga-edition:fa"
+bind_visible = "mod:saga-edition:fa_on"
+
 # What happened with an ability of the player.
 [[control]]
 tag = "BTN_CLEARSG_SAID"
