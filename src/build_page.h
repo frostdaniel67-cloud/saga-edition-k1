@@ -152,9 +152,11 @@ static void write_build(const Somebody *b)
 #endif
     part_line(x->dex, "Dexterity, as far as the armor allows");
     if (x->flags & BODY_NO_LEVEL) add("   The level does not count: the setting is off."), end_line();
+    else if (x->cut && x->lift == -x->cut) add("   "), add_signed(x->lift), add("  because only "), add_number(x->share), add(" percent of the level counts"), end_line();
     else if (x->lift) {
         add("   "), add_signed(x->lift), add("  level "), add_number(x->counts);
-        if (x->lift != x->counts + x->reflex - x->armor) add(", class and armor talents");
+        if (x->share < 100) add(" at "), add_number(x->share), add(" percent");
+        if (x->lift != (x->counts * x->share + 50) / 100 + x->reflex - x->armor) add(", class and armor talents");
         else { add(" and class "), add_number(x->reflex); if (x->armor) add(", less the "), add_number(x->armor), add(" above"); }
         end_line();
     }

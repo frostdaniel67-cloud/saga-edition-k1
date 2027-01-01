@@ -17,6 +17,7 @@
 - Enemies use abilities of their classes. Bosses have a second wind.
 - LAST FIGHT shows the classes of everybody and what they know.
 - Fixed: Armored Defense and Improved Armored Defense count only the armor that somebody wears. Before, they also counted natural armor, the class bonus of the game, so Defense was up to half a level too high.
+- New setting "How much of the level counts for Defense", from 0% to 100%, on 75% at first. Before, the whole level counted. It works for you, your companions and all others. See Settings in the README.
 - LAST FIGHT has a new page BUILD: the whole build of everybody who fought, with attributes, talents, feats, Force powers, gear, and each defense added up line by line.
 - The setting "Classes for enemies" from 0 (none) to 3 (hard) takes the place of "Enemies have talents".
 

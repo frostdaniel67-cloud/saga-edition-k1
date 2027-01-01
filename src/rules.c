@@ -72,16 +72,16 @@ static int setting(const char *key, int len, int otherwise)
     return s.value;
 }
 // A setting with a list of choices is a text, which follows the numbers. This one is a number with a sign.
-static int signed_setting(const char *key, int len)
+static int signed_setting(const char *key, int len, int otherwise)
 {
     u8 raw[64];
     Setting s;
     int got = read_mod_setting(key, len, raw, sizeof raw), n = 0, minus = 0;
-    if (got < (int)sizeof s) return 0;
+    if (got < (int)sizeof s) return otherwise;
     memcpy(&s, raw, sizeof s);
     for (u32 i = sizeof s; i < sizeof s + s.len && i < sizeof raw; i++) {
         if (raw[i] == '-') minus = 1;
-        if (raw[i] >= '0' && raw[i] <= '9') n = min(n * 10 + raw[i] - '0', 99);
+        if (raw[i] >= '0' && raw[i] <= '9') n = min(n * 10 + raw[i] - '0', 100);
     }
     return minus ? -n : n;
 }
@@ -138,7 +138,7 @@ static int differs(const void *a, const void *b, int bytes)
     return 0;
 }
 
-typedef struct { int track, defenses, half, recover, wind, wind_companions, enemies, companions, window; } Options;
+typedef struct { int track, defenses, share, half, recover, wind, wind_companions, enemies, companions, window; } Options;
 
 static int bit(const u32 *set, int f) { return f < 0 || (set[f >> 5] >> (f & 31) & 1); }
 static int has(const Talents *t, int feat) { return t->has[feat >> 5] >> (feat & 31) & 1; }
@@ -1614,11 +1614,18 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
     if (looking.on) shape.b.count = 0, looking.ac = looking.save = looking.tougher = 0;
     LOOK(WHY_TRACK);
     // Reflex Defense counts the level or the armor, whichever is higher.
-    int armor = max(sheet.defense_base - 10, 0), body = o->defenses ? level + reflex : 0, best = max(armor, body);
+    int armor = max(sheet.defense_base - 10, 0), counts = (level * o->share + 50) / 100, body = o->defenses ? counts + reflex : 0, cut = 0;
     // The talents count only what somebody wears. `armor` also has the natural armor, the class bonus of
     // the game and, in KOTOR II, a part of the player's level. With those the level would count twice.
     int worn = min(max(t.asked_name / WORN_ONE - 1, 0), armor);
-    if (has(&t, F_ARMORED_DEFENSE)) best = max(best, worn + level / 2);
+#ifndef K1
+    // KOTOR II adds a part of the player's level to the Defense of its enemies, which is about as much as their
+    // own level. The setting takes the same share from it. Nobody can read which part of the number that is, but
+    // the fighters of the spawn menu and those who were in the party have none.
+    if (!ours && o->defenses && !(b.version & BUILD_EXACT)) cut = min(own_level - (own_level * o->share + 50) / 100, armor - worn);
+#endif
+    int best = max(armor - cut, body);
+    if (has(&t, F_ARMORED_DEFENSE)) best = max(best, worn + counts / 2);
     if (has(&t, F_IMPROVED_ARMORED_DEFENSE)) best = max(best, body + worn / 2);
     // Only a script can read it, and an opponent has to ask (TAG_NAME). The party can change its armor, so it is asked again.
     u32 beat_of = now / 250 + c->id;
@@ -1785,7 +1792,7 @@ static void update(const Combatant *c, u32 now, u64 now64, const Options *o, con
         else if (built) memcpy(x->kind, b.kind, 3), memcpy(x->levels, b.levels, 3);
         x->id = c->id;
         x->hp = (i16)min(a.hp / 100, 32000), x->max_hp = (i16)min(a.max_hp / 100, 32000), x->fp = (i16)min(a.fp / 100, 32000), x->max_fp = (i16)min(a.max_fp / 100, 32000);
-        x->defense = sheet.defense, x->base = sheet.defense_base, x->dex = sheet.defense_dex, x->effects = sheet.defense_effects;
+        x->defense = sheet.defense, x->base = sheet.defense_base, x->dex = sheet.defense_dex, x->share = (u8)o->share, x->cut = (u8)cut;
         memcpy(x->saves, sheet.saves, sizeof x->saves);
         x->resist = (i16)(sheet.force_resistance ? max(min(sheet.force_resistance - sheet.level - 5, 15), 0) : 0);
         x->own_ac = old.ac, x->own_save = old.save;
@@ -2009,6 +2016,7 @@ EXPORT(kjk_on_action) i32 kjk_on_action(const ActionCtx *in, u32 in_len, EffectC
     seat_of = in->reserved & 255;
     o.track = SETTING("condition_track", 1);
     o.defenses = SETTING("saga_defenses", 1);
+    o.share = max(min(signed_setting("defense_share", 13, 75), 100), 0);
     o.half = SETTING("half_level", 1);
     o.recover = max(SETTING("recover_seconds", 6), 1);
     o.wind = max(SETTING("wind_minutes", 10), 1);
@@ -2016,7 +2024,7 @@ EXPORT(kjk_on_action) i32 kjk_on_action(const ActionCtx *in, u32 in_len, EffectC
     o.enemies = max(min(SETTING("enemy_classes", 2), 3), 0);
     o.companions = SETTING("companions_talents", 1);
     o.window = SETTING("single_hits", 1) ? ONE_HIT : max(min(SETTING("add_up_seconds", 10), 60), 0);
-    npc_shift = max(min(signed_setting("npc_level", 9), MOST_SHIFT), -MOST_SHIFT);
+    npc_shift = max(min(signed_setting("npc_level", 9, 0), MOST_SHIFT), -MOST_SHIFT);
     force_checks = SETTING("use_the_force", 1), vanilla_powers = SETTING("vanilla_powers", 0);
 
     if (in->tag == TAG_NAME && in->len >= 8) {

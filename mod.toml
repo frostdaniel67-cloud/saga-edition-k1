@@ -848,6 +848,14 @@ label = "Defense from the level"
 description = "Defense counts the level or the armor, whichever is higher."
 sim_relevant = true
 
+[settings.defense_share]
+kind = "choice"
+choices = ["0%", "5%", "10%", "15%", "20%", "25%", "30%", "35%", "40%", "45%", "50%", "55%", "60%", "65%", "70%", "75%", "80%", "85%", "90%", "95%", "100%"]
+default = "75%"
+label = "How much of the level counts for Defense"
+description = "Only when \"Defense from the level\" is on. It works for you, your companions and everybody else. At 75% a character of level 20 gets 15 Defense from the level. 100%: the whole level, as in the book. The bonus of the class always counts."
+sim_relevant = true
+
 [settings.half_level]
 kind = "bool"
 default = true

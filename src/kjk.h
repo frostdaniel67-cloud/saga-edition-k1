@@ -193,7 +193,8 @@ enum { MOST_DETAILS = 24, BODY_NO_LEVEL = 4 };  // the flag: the player turned o
 typedef struct {
     u32 id;
     i16 hp, max_hp, fp, max_fp;  // in points
-    i16 defense, base, dex, effects, saves[3], resist;  // the sheet: `base` is 10 with armor, natural armor and class
+    i16 defense, base, dex; u8 share, cut; i16 saves[3], resist;  // the sheet: `base` is 10 with armor, natural armor and class
+    // `share`: how much of the level counts for Defense, in percent. `cut`: what this takes from the level scaling of the game
     i16 own_ac, own_save;    // what this mod adds to Defense and the saving throws at this moment
     u16 threshold, bab;
     u8 kind[5], levels[5];   // KIND_* or 255
@@ -202,7 +203,7 @@ typedef struct {
     u8 level, own_level, counts, flags;  // `own_level` is what the game says, and `counts` are the levels that count for the defenses
     u8 reflex, fortitude, armor, size;   // the bonuses of the classes, and what armor, natural armor and class of the game add
     u8 step, good_evil, race, count;
-    i8 lift;                 // how much this mod adds because the level is better than the armor
+    i8 lift;                 // how much this mod adds because the level is better than the armor, or takes away (`cut`)
     u8 tough;                // Improved Damage Threshold
     Detail detail[MOST_DETAILS];
 } Body;

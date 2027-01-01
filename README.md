@@ -7,7 +7,7 @@ This mod brings rules of the tabletop game Star Wars Saga Edition to the first K
 - **Condition track.** A single hit or power that deals more damage than your damage threshold makes you worse at everything: first by 1, then by 2, 5 and 10. After that you are helpless and stand there stunned for a moment. The same happens to your enemies. There is no pause between two steps. Damage of several hits does not add up, unless you turn off the setting **Only a single hit counts**.
 - **Damage threshold.** It is 10, plus your level, your Constitution modifier and the bonus of your class. Large creatures have 5 more, and larger ones 10.
 - **Recovery.** You get one step better every 6 seconds.
-- **Defense.** It counts your level or your armor, whichever is higher. Talents such as Armored Defense count only the armor that you wear.
+- **Defense.** It counts three quarters of your level or your armor, whichever is higher. You can change how much of the level counts, see Settings. Talents such as Armored Defense count only the armor that you wear.
 - **Saving throws.** They grow with your level, plus the bonus of your class. Force powers are a little harder to resist, to match.
 - **Damage.** Every weapon hit deals half the level of the attacker as extra damage.
 - **Second wind.** At half of your vitality or less, use the ability Second Wind to get back a quarter of it, or your Constitution score if that is more. Everybody in your party has it. It is with the other abilities (see below), it costs nothing, and it is ready again after 10 minutes. Companions do it on their own.
@@ -217,6 +217,8 @@ They appear in front of you and attack after about two seconds. They get classes
 ## Settings
 
 In the game, open Options and then Combat Mode. You can turn off each rule there, and change how long the recovery and the second wind take. The key for starting over is under Controls.
+
+**How much of the level counts for Defense** goes from 0% to 100% in steps of 5, and starts at 75%. It works for you, your companions and everybody else, at once and also in the middle of a game. 100% is the rule of the book. The bonus of the class, armor, attributes, talents and the damage threshold do not change. Whoever has armor that is better than the level keeps it.
 
 ## What you need
 
